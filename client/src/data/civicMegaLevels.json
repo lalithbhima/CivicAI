@@ -1,0 +1,5400 @@
+{
+  "version": 2,
+  "totalLevels": 100,
+  "questionsPerLevel": 3,
+  "totalQuestions": 300,
+  "zones": [
+    {
+      "name": "Resume Ridge",
+      "emoji": "📄",
+      "from": "#f472b6",
+      "to": "#fb923c",
+      "start": 1,
+      "end": 10,
+      "module": "Resume Writing"
+    },
+    {
+      "name": "Time Trail",
+      "emoji": "⏰",
+      "from": "#38bdf8",
+      "to": "#818cf8",
+      "start": 11,
+      "end": 20,
+      "module": "Time Management"
+    },
+    {
+      "name": "Government Grove",
+      "emoji": "🏛️",
+      "from": "#34d399",
+      "to": "#2dd4bf",
+      "start": 21,
+      "end": 30,
+      "module": "Government"
+    },
+    {
+      "name": "Research River",
+      "emoji": "🔍",
+      "from": "#4ade80",
+      "to": "#22d3ee",
+      "start": 31,
+      "end": 40,
+      "module": "Community Research"
+    },
+    {
+      "name": "Capitol Cliffs",
+      "emoji": "📜",
+      "from": "#a78bfa",
+      "to": "#6366f1",
+      "start": 41,
+      "end": 50,
+      "module": "Legislative Literacy"
+    },
+    {
+      "name": "Civic Commons",
+      "emoji": "🗳️",
+      "from": "#fbbf24",
+      "to": "#f97316",
+      "start": 51,
+      "end": 60,
+      "module": "Civic Engagement"
+    },
+    {
+      "name": "School Summit",
+      "emoji": "🎓",
+      "from": "#60a5fa",
+      "to": "#3b82f6",
+      "start": 61,
+      "end": 70,
+      "module": "Education & LCAP"
+    },
+    {
+      "name": "Funding Falls",
+      "emoji": "💰",
+      "from": "#fcd34d",
+      "to": "#eab308",
+      "start": 71,
+      "end": 80,
+      "module": "Funding & Grants"
+    },
+    {
+      "name": "Wellness Way",
+      "emoji": "💚",
+      "from": "#6ee7b7",
+      "to": "#14b8a6",
+      "start": 81,
+      "end": 90,
+      "module": "Wellness & Outreach"
+    },
+    {
+      "name": "Democracy Peak",
+      "emoji": "🏆",
+      "from": "#c084fc",
+      "to": "#e879f9",
+      "start": 91,
+      "end": 100,
+      "module": "Civic Mastery"
+    }
+  ],
+  "levels": [
+    {
+      "id": 1,
+      "title": "Format Focus",
+      "subtitle": "Resume Writing",
+      "zone": "Resume Ridge",
+      "zoneEmoji": "📄",
+      "emoji": "📄",
+      "pathX": 50,
+      "points": 30,
+      "challenge": false,
+      "module": "Resume Writing",
+      "questions": [
+        {
+          "id": "ml1-q1",
+          "type": "multiple-choice",
+          "question": "Why might two students rank the same resumes differently?",
+          "options": [
+            "One student is always wrong",
+            "AI cannot read resumes",
+            "Resumes have one correct format",
+            "Different target roles and industries"
+          ],
+          "correctAnswer": "Different target roles and industries",
+          "explanation": "Resume ranking depends on role, industry, and audience — no single correct order."
+        },
+        {
+          "id": "ml1-q2",
+          "type": "multiple-choice",
+          "question": "What is an Applicant Tracking System (ATS)?",
+          "options": [
+            "Software that scans resumes for keywords before humans read them",
+            "A social media platform",
+            "A type of government form",
+            "A school scheduling tool"
+          ],
+          "correctAnswer": "Software that scans resumes for keywords before humans read them",
+          "explanation": "ATS tools filter applications by keyword match and formatting."
+        },
+        {
+          "id": "ml1-q3",
+          "type": "multiple-choice",
+          "question": "When applying to a city government internship, which resume approach is often safest?",
+          "options": [
+            "Clear headings, conservative format, keywords from the posting",
+            "Only listing hobbies",
+            "A single sentence with no structure",
+            "Bright graphics with no dates"
+          ],
+          "correctAnswer": "Clear headings, conservative format, keywords from the posting",
+          "explanation": "Government HR often prefers parseable, professional formats."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "ATS Keywords",
+      "subtitle": "Resume Writing",
+      "zone": "Resume Ridge",
+      "zoneEmoji": "📄",
+      "emoji": "⏰",
+      "pathX": 78,
+      "points": 30,
+      "challenge": false,
+      "module": "Resume Writing",
+      "questions": [
+        {
+          "id": "ml2-q1",
+          "type": "multiple-choice",
+          "question": "Why should you adapt your resume for each application?",
+          "options": [
+            "Resumes never change after high school",
+            "Colleges ban customized resumes",
+            "Formatting is illegal to change",
+            "Each role uses different keywords and expectations"
+          ],
+          "correctAnswer": "Each role uses different keywords and expectations",
+          "explanation": "Customization improves keyword match and relevance."
+        },
+        {
+          "id": "ml2-q2",
+          "type": "multiple-choice",
+          "question": "Same experiences can appear on resumes in different formats because:",
+          "options": [
+            "Employers require identical layouts",
+            "Experience must be invented each time",
+            "Format and phrasing change; facts can stay the same",
+            "Only design changes, never wording"
+          ],
+          "correctAnswer": "Format and phrasing change; facts can stay the same",
+          "explanation": "Pro Youth emphasizes identical experience with different presentation."
+        },
+        {
+          "id": "ml2-q3",
+          "type": "multiple-choice",
+          "question": "AI screening affects college applications when:",
+          "options": [
+            "Only essays are reviewed",
+            "Systems scan for keywords and required elements in materials",
+            "GPA is the only factor",
+            "Colleges never use technology"
+          ],
+          "correctAnswer": "Systems scan for keywords and required elements in materials",
+          "explanation": "Many institutions use automated first-pass screening."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Action Verbs",
+      "subtitle": "Resume Writing",
+      "zone": "Resume Ridge",
+      "zoneEmoji": "📄",
+      "emoji": "🏛️",
+      "pathX": 22,
+      "points": 30,
+      "challenge": false,
+      "module": "Resume Writing",
+      "questions": [
+        {
+          "id": "ml3-q1",
+          "type": "multiple-choice",
+          "question": "The time management vlog exercise teaches you to:",
+          "options": [
+            "Avoid planning entirely",
+            "Film without reflecting",
+            "Compare planned vs actual time and adjust future plans",
+            "Memorize school schedules only"
+          ],
+          "correctAnswer": "Compare planned vs actual time and adjust future plans",
+          "explanation": "Vlogs reveal gaps between plans and reality."
+        },
+        {
+          "id": "ml3-q2",
+          "type": "multiple-choice",
+          "question": "If you planned 30 minutes to get ready but it took an hour, you should:",
+          "options": [
+            "Skip school",
+            "Add buffer time tomorrow based on real data",
+            "Ignore the difference",
+            "Never plan again"
+          ],
+          "correctAnswer": "Add buffer time tomorrow based on real data",
+          "explanation": "Real data improves future scheduling."
+        },
+        {
+          "id": "ml3-q3",
+          "type": "multiple-choice",
+          "question": "Burnout often follows when:",
+          "options": [
+            "Your schedule repeatedly does not match reality",
+            "You take breaks",
+            "You plan too carefully",
+            "You track time honestly"
+          ],
+          "correctAnswer": "Your schedule repeatedly does not match reality",
+          "explanation": "Unrealistic plans erode trust in planning."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Tailoring",
+      "subtitle": "Resume Writing",
+      "zone": "Resume Ridge",
+      "zoneEmoji": "📄",
+      "emoji": "🔍",
+      "pathX": 28,
+      "points": 30,
+      "challenge": false,
+      "module": "Resume Writing",
+      "questions": [
+        {
+          "id": "ml4-q1",
+          "type": "multiple-choice",
+          "question": "The Pomodoro Method involves:",
+          "options": [
+            "Multitasking everything",
+            "All-day studying without breaks",
+            "Only working at night",
+            "25 minutes focused work, 5 minute break"
+          ],
+          "correctAnswer": "25 minutes focused work, 5 minute break",
+          "explanation": "Pomodoro supports focused work with rest."
+        },
+        {
+          "id": "ml4-q2",
+          "type": "multiple-choice",
+          "question": "Ultimate goal of sample schedule + vlog:",
+          "options": [
+            "Eliminate all free time",
+            "Win a competition by being fastest",
+            "Learn tasks rarely take exactly the time you expect",
+            "Perfect every minute"
+          ],
+          "correctAnswer": "Learn tasks rarely take exactly the time you expect",
+          "explanation": "Planning improves with honest tracking."
+        },
+        {
+          "id": "ml4-q3",
+          "type": "multiple-choice",
+          "question": "The Art of Pivoting includes:",
+          "options": [
+            "Blame others for stress",
+            "Ignore schedule data",
+            "Pause, assess, adjust, restart with one small win",
+            "Quit all activities permanently"
+          ],
+          "correctAnswer": "Pause, assess, adjust, restart with one small win",
+          "explanation": "Pivoting is adaptive replanning."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Pro Youth Experience",
+      "subtitle": "Resume Writing",
+      "zone": "Resume Ridge",
+      "zoneEmoji": "📄",
+      "emoji": "📜",
+      "pathX": 72,
+      "points": 32,
+      "challenge": false,
+      "module": "Resume Writing",
+      "questions": [
+        {
+          "id": "ml5-q1",
+          "type": "multiple-choice",
+          "question": "Approving a statewide education budget is primarily:",
+          "options": [
+            "Federal",
+            "State",
+            "Private sector",
+            "Local"
+          ],
+          "correctAnswer": "State",
+          "explanation": "State legislatures approve statewide education budgets."
+        },
+        {
+          "id": "ml5-q2",
+          "type": "multiple-choice",
+          "question": "A new city park grand opening is primarily a _____ responsibility.",
+          "options": [
+            "Federal",
+            "State",
+            "International",
+            "Local"
+          ],
+          "correctAnswer": "Local",
+          "explanation": "City parks are local government."
+        },
+        {
+          "id": "ml5-q3",
+          "type": "multiple-choice",
+          "question": "Determining federal law constitutionality is done by:",
+          "options": [
+            "City council",
+            "County clerk",
+            "School board",
+            "Federal courts"
+          ],
+          "correctAnswer": "Federal courts",
+          "explanation": "Federal courts interpret the U.S. Constitution."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Screening Smarts",
+      "subtitle": "Resume Writing",
+      "zone": "Resume Ridge",
+      "zoneEmoji": "📄",
+      "emoji": "🗳️",
+      "pathX": 68,
+      "points": 32,
+      "challenge": false,
+      "module": "Resume Writing",
+      "questions": [
+        {
+          "id": "ml6-q1",
+          "type": "multiple-choice",
+          "question": "Issuing a driver's license is a _____ function.",
+          "options": [
+            "Federal",
+            "Local police",
+            "State (DMV)",
+            "Neighborhood"
+          ],
+          "correctAnswer": "State (DMV)",
+          "explanation": "States operate DMVs."
+        },
+        {
+          "id": "ml6-q2",
+          "type": "multiple-choice",
+          "question": "Regulating interstate commerce is primarily:",
+          "options": [
+            "County only",
+            "Local",
+            "School district",
+            "Federal"
+          ],
+          "correctAnswer": "Federal",
+          "explanation": "Commerce Clause is a federal power."
+        },
+        {
+          "id": "ml6-q3",
+          "type": "multiple-choice",
+          "question": "Fixing potholes on residential streets is usually:",
+          "options": [
+            "State supreme court",
+            "Local public works",
+            "Federal EPA",
+            "U.S. Congress"
+          ],
+          "correctAnswer": "Local public works",
+          "explanation": "Cities/counties maintain local roads."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Role Research",
+      "subtitle": "Resume Writing",
+      "zone": "Resume Ridge",
+      "zoneEmoji": "📄",
+      "emoji": "🎓",
+      "pathX": 32,
+      "points": 32,
+      "challenge": false,
+      "module": "Resume Writing",
+      "questions": [
+        {
+          "id": "ml7-q1",
+          "type": "multiple-choice",
+          "question": "Knowing which government level handles an issue helps you:",
+          "options": [
+            "Only vote in presidential elections",
+            "Avoid all civic participation",
+            "Ignore local meetings",
+            "Contact the right office to solve community problems"
+          ],
+          "correctAnswer": "Contact the right office to solve community problems",
+          "explanation": "Effective advocacy targets primary responsibility."
+        },
+        {
+          "id": "ml7-q2",
+          "type": "multiple-choice",
+          "question": "Zoning for new housing is typically decided by:",
+          "options": [
+            "Local planning commission/city council",
+            "State lottery",
+            "Federal DMV",
+            "President alone"
+          ],
+          "correctAnswer": "Local planning commission/city council",
+          "explanation": "Local governments handle zoning."
+        },
+        {
+          "id": "ml7-q3",
+          "type": "multiple-choice",
+          "question": "Drawing congressional districts after census is done by:",
+          "options": [
+            "School principal",
+            "Mayor only",
+            "State legislatures or commissions",
+            "Post office"
+          ],
+          "correctAnswer": "State legislatures or commissions",
+          "explanation": "Redistricting is state-level (with federal law limits)."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Bullet Power",
+      "subtitle": "Resume Writing",
+      "zone": "Resume Ridge",
+      "zoneEmoji": "📄",
+      "emoji": "💰",
+      "pathX": 24,
+      "points": 32,
+      "challenge": false,
+      "module": "Resume Writing",
+      "questions": [
+        {
+          "id": "ml8-q1",
+          "type": "multiple-choice",
+          "question": "Operating the USPS is:",
+          "options": [
+            "Private only",
+            "State",
+            "Federal",
+            "Local"
+          ],
+          "correctAnswer": "Federal",
+          "explanation": "Postal service is federal."
+        },
+        {
+          "id": "ml8-q2",
+          "type": "multiple-choice",
+          "question": "Official City of Rancho Cordova website is best for:",
+          "options": [
+            "Unbiased official policies and data",
+            "Entertainment only",
+            "Replacing all resident voices",
+            "Anonymous gossip only"
+          ],
+          "correctAnswer": "Unbiased official policies and data",
+          "explanation": "Formal .gov sources provide official records."
+        },
+        {
+          "id": "ml8-q3",
+          "type": "multiple-choice",
+          "question": "Resident blogs and council public comment are best for:",
+          "options": [
+            "Avoiding community input",
+            "Legal citations only",
+            "Replacing all statistics",
+            "Understanding stakeholder feelings and lived experience"
+          ],
+          "correctAnswer": "Understanding stakeholder feelings and lived experience",
+          "explanation": "Informal sources capture local voices."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Interview Prep",
+      "subtitle": "Resume Writing",
+      "zone": "Resume Ridge",
+      "zoneEmoji": "📄",
+      "emoji": "💚",
+      "pathX": 58,
+      "points": 32,
+      "challenge": false,
+      "module": "Resume Writing",
+      "questions": [
+        {
+          "id": "ml9-q1",
+          "type": "multiple-choice",
+          "question": "There is no single correct source ranking because:",
+          "options": [
+            "Your research goal determines which sources rank highest",
+            "Only one source ever matters",
+            "All sources are identical",
+            "Ranking is graded pass/fail"
+          ],
+          "correctAnswer": "Your research goal determines which sources rank highest",
+          "explanation": "Like resume ranking — goal matters."
+        },
+        {
+          "id": "ml9-q2",
+          "type": "multiple-choice",
+          "question": "Information relevance means:",
+          "options": [
+            "How many colors on a website",
+            "How directly a source answers YOUR research question",
+            "How long the document is",
+            "How old the author is"
+          ],
+          "correctAnswer": "How directly a source answers YOUR research question",
+          "explanation": "Relevance ties to your specific question."
+        },
+        {
+          "id": "ml9-q3",
+          "type": "multiple-choice",
+          "question": "Thorough community research requires:",
+          "options": [
+            "Only social media",
+            "Both formal unbiased data and informal local voices",
+            "One newspaper article",
+            "Only academic papers with no community input"
+          ],
+          "correctAnswer": "Both formal unbiased data and informal local voices",
+          "explanation": "Balance formal and informal."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Resume Champion",
+      "subtitle": "Resume Writing",
+      "zone": "Resume Ridge",
+      "zoneEmoji": "📄",
+      "emoji": "🏆",
+      "pathX": 44,
+      "points": 34,
+      "challenge": false,
+      "module": "Resume Writing",
+      "questions": [
+        {
+          "id": "ml10-q1",
+          "type": "multiple-choice",
+          "question": "Cross-checking informal claims means:",
+          "options": [
+            "Believing every post",
+            "Deleting formal research",
+            "Ignoring council meetings",
+            "Verifying against official or documented sources"
+          ],
+          "correctAnswer": "Verifying against official or documented sources",
+          "explanation": "Verify informal with formal."
+        },
+        {
+          "id": "ml10-q2",
+          "type": "multiple-choice",
+          "question": "A formal word for \"law\" in legislation is:",
+          "options": [
+            "Homework",
+            "Statute",
+            "Cafeteria",
+            "Parade"
+          ],
+          "correctAnswer": "Statute",
+          "explanation": "Statute = enacted law."
+        },
+        {
+          "id": "ml10-q3",
+          "type": "multiple-choice",
+          "question": "Stakeholder means:",
+          "options": [
+            "Only teachers",
+            "Person or group affected by a decision",
+            "Only journalists",
+            "Only elected officials"
+          ],
+          "correctAnswer": "Person or group affected by a decision",
+          "explanation": "Stakeholders are affected parties."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Plan Your Day",
+      "subtitle": "Time Management",
+      "zone": "Time Trail",
+      "zoneEmoji": "⏰",
+      "emoji": "🌟",
+      "pathX": 62,
+      "points": 34,
+      "challenge": false,
+      "module": "Time Management",
+      "questions": [
+        {
+          "id": "ml11-q1",
+          "type": "multiple-choice",
+          "question": "An Assembly Bill (AB) in California is introduced in the:",
+          "options": [
+            "City council only",
+            "U.S. Senate",
+            "State Assembly",
+            "School club"
+          ],
+          "correctAnswer": "State Assembly",
+          "explanation": "AB = Assembly Bill."
+        },
+        {
+          "id": "ml11-q2",
+          "type": "multiple-choice",
+          "question": "Advocacy means:",
+          "options": [
+            "Supporting or arguing for a cause to decision-makers",
+            "Only voting once",
+            "Silent observation only",
+            "Avoiding all public meetings"
+          ],
+          "correctAnswer": "Supporting or arguing for a cause to decision-makers",
+          "explanation": "Advocacy pushes for change."
+        },
+        {
+          "id": "ml11-q3",
+          "type": "multiple-choice",
+          "question": "Ordinance usually refers to:",
+          "options": [
+            "A local law or regulation",
+            "A federal war declaration",
+            "A sports rulebook only",
+            "A private app terms"
+          ],
+          "correctAnswer": "A local law or regulation",
+          "explanation": "Cities/counties pass ordinances."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Vlog Start",
+      "subtitle": "Time Management",
+      "zone": "Time Trail",
+      "zoneEmoji": "⏰",
+      "emoji": "🎯",
+      "pathX": 36,
+      "points": 34,
+      "challenge": false,
+      "module": "Time Management",
+      "questions": [
+        {
+          "id": "ml12-q1",
+          "type": "multiple-choice",
+          "question": "Lobbying is:",
+          "options": [
+            "Unrelated to government",
+            "Illegal in all cases",
+            "Only done by robots",
+            "Trying to influence decision-makers on policy"
+          ],
+          "correctAnswer": "Trying to influence decision-makers on policy",
+          "explanation": "Lobbying is influencing policy makers."
+        },
+        {
+          "id": "ml12-q2",
+          "type": "multiple-choice",
+          "question": "Professional emails to officials should:",
+          "options": [
+            "State purpose clearly, be respectful, include a specific ask",
+            "Send blank messages",
+            "Use all caps and slang only",
+            "Omit your name"
+          ],
+          "correctAnswer": "State purpose clearly, be respectful, include a specific ask",
+          "explanation": "Clear, respectful asks work best."
+        },
+        {
+          "id": "ml12-q3",
+          "type": "multiple-choice",
+          "question": "Subject lines in official emails should:",
+          "options": [
+            "Be empty",
+            "Hide the topic",
+            "Summarize your request briefly",
+            "Contain only emojis"
+          ],
+          "correctAnswer": "Summarize your request briefly",
+          "explanation": "Subject lines help officials route messages."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Actual vs Planned",
+      "subtitle": "Time Management",
+      "zone": "Time Trail",
+      "zoneEmoji": "⏰",
+      "emoji": "📋",
+      "pathX": 50,
+      "points": 34,
+      "challenge": false,
+      "module": "Time Management",
+      "questions": [
+        {
+          "id": "ml13-q1",
+          "type": "multiple-choice",
+          "question": "Elevator pitch purpose is:",
+          "options": [
+            "Read a full resume aloud for 20 minutes",
+            "Introduce yourself and your goal in under a minute",
+            "Avoid eye contact",
+            "Replace all written communication"
+          ],
+          "correctAnswer": "Introduce yourself and your goal in under a minute",
+          "explanation": "Short, memorable self-introduction."
+        },
+        {
+          "id": "ml13-q2",
+          "type": "multiple-choice",
+          "question": "Active listening in civic conversations means:",
+          "options": [
+            "Hearing others fully before responding",
+            "Only speaking once",
+            "Talking over everyone",
+            "Ignoring questions"
+          ],
+          "correctAnswer": "Hearing others fully before responding",
+          "explanation": "Listen first, then respond thoughtfully."
+        },
+        {
+          "id": "ml13-q3",
+          "type": "multiple-choice",
+          "question": "When emailing a school board member, you should:",
+          "options": [
+            "Attach unrelated files only",
+            "Send anonymous threats",
+            "Identify yourself, state issue, request specific action",
+            "Use fake identity"
+          ],
+          "correctAnswer": "Identify yourself, state issue, request specific action",
+          "explanation": "Transparency and specificity build credibility."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Block Building",
+      "subtitle": "Time Management",
+      "zone": "Time Trail",
+      "zoneEmoji": "⏰",
+      "emoji": "🤝",
+      "pathX": 78,
+      "points": 34,
+      "challenge": false,
+      "module": "Time Management",
+      "questions": [
+        {
+          "id": "ml14-q1",
+          "type": "multiple-choice",
+          "question": "Interviewing local leaders helps you:",
+          "options": [
+            "Skip public meetings",
+            "Learn firsthand how government and community decisions happen",
+            "Avoid primary sources",
+            "Replace all research"
+          ],
+          "correctAnswer": "Learn firsthand how government and community decisions happen",
+          "explanation": "Interviews add primary insight."
+        },
+        {
+          "id": "ml14-q2",
+          "type": "multiple-choice",
+          "question": "Civic engagement includes:",
+          "options": [
+            "Only online gaming",
+            "Only watching TV",
+            "Voting, volunteering, public comment, advocacy",
+            "Avoiding community issues"
+          ],
+          "correctAnswer": "Voting, volunteering, public comment, advocacy",
+          "explanation": "Many forms of participation count."
+        },
+        {
+          "id": "ml14-q3",
+          "type": "multiple-choice",
+          "question": "Public comment at a meeting lets you:",
+          "options": [
+            "Vote on federal war",
+            "Change laws instantly alone",
+            "Voice concerns to decision-makers on the record",
+            "Skip research"
+          ],
+          "correctAnswer": "Voice concerns to decision-makers on the record",
+          "explanation": "Public comment is formal input."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Priority Pick",
+      "subtitle": "Time Management",
+      "zone": "Time Trail",
+      "zoneEmoji": "⏰",
+      "emoji": "⚖️",
+      "pathX": 22,
+      "points": 36,
+      "challenge": false,
+      "module": "Time Management",
+      "questions": [
+        {
+          "id": "ml15-q1",
+          "type": "multiple-choice",
+          "question": "Local elections often affect your daily life through:",
+          "options": [
+            "Only foreign policy",
+            "Only national holidays",
+            "Only space exploration",
+            "Schools, roads, parks, zoning, public safety"
+          ],
+          "correctAnswer": "Schools, roads, parks, zoning, public safety",
+          "explanation": "Local government touches daily services."
+        },
+        {
+          "id": "ml15-q2",
+          "type": "multiple-choice",
+          "question": "Why might youth engage before they can vote?",
+          "options": [
+            "They cannot participate at all",
+            "Only adults may speak",
+            "Civic action is illegal for teens",
+            "Build habits, advocate, volunteer, influence family/community"
+          ],
+          "correctAnswer": "Build habits, advocate, volunteer, influence family/community",
+          "explanation": "Many civic actions do not require voting age."
+        },
+        {
+          "id": "ml15-q3",
+          "type": "multiple-choice",
+          "question": "Voter registration in California is typically handled at the:",
+          "options": [
+            "Private company only",
+            "Middle school cafeteria",
+            "International court",
+            "County/state level"
+          ],
+          "correctAnswer": "County/state level",
+          "explanation": "County registrars handle registration."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Burnout Check",
+      "subtitle": "Time Management",
+      "zone": "Time Trail",
+      "zoneEmoji": "⏰",
+      "emoji": "🌉",
+      "pathX": 28,
+      "points": 36,
+      "challenge": false,
+      "module": "Time Management",
+      "questions": [
+        {
+          "id": "ml16-q1",
+          "type": "multiple-choice",
+          "question": "A civic obligation might include:",
+          "options": [
+            "Refusing jury duty always without reason",
+            "Ignoring all laws",
+            "Never contacting officials",
+            "Staying informed and participating in community life"
+          ],
+          "correctAnswer": "Staying informed and participating in community life",
+          "explanation": "Citizenship involves responsibilities."
+        },
+        {
+          "id": "ml16-q2",
+          "type": "multiple-choice",
+          "question": "School board elections affect:",
+          "options": [
+            "Only federal taxes",
+            "Only postal rates",
+            "District budgets, policies, and leadership",
+            "Only military bases"
+          ],
+          "correctAnswer": "District budgets, policies, and leadership",
+          "explanation": "School boards govern districts."
+        },
+        {
+          "id": "ml16-q3",
+          "type": "multiple-choice",
+          "question": "Petitions and campaigns are forms of:",
+          "options": [
+            "Anti-democratic behavior by definition",
+            "Private shopping",
+            "Only entertainment",
+            "Advocacy and civic action"
+          ],
+          "correctAnswer": "Advocacy and civic action",
+          "explanation": "Organizing is civic participation."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Pivot Practice",
+      "subtitle": "Time Management",
+      "zone": "Time Trail",
+      "zoneEmoji": "⏰",
+      "emoji": "🏫",
+      "pathX": 72,
+      "points": 36,
+      "challenge": false,
+      "module": "Time Management",
+      "questions": [
+        {
+          "id": "ml17-q1",
+          "type": "multiple-choice",
+          "question": "Presidential elections involve _____ processes; states run actual voting.",
+          "options": [
+            "Only city",
+            "Only school club",
+            "Only county sheriff",
+            "Federal constitutional"
+          ],
+          "correctAnswer": "Federal constitutional",
+          "explanation": "Electoral system is federal; administration is state/local."
+        },
+        {
+          "id": "ml17-q2",
+          "type": "multiple-choice",
+          "question": "Attending a city council meeting is:",
+          "options": [
+            "Unrelated to government",
+            "Civic engagement",
+            "Only for elected officials",
+            "Always illegal for students"
+          ],
+          "correctAnswer": "Civic engagement",
+          "explanation": "Meetings are public participation opportunities."
+        },
+        {
+          "id": "ml17-q3",
+          "type": "multiple-choice",
+          "question": "LCAP stands for:",
+          "options": [
+            "Local Control Accountability Plan",
+            "Legal Court Appeal Procedure",
+            "Local Cafeteria Annual Plan",
+            "Long College Application Process"
+          ],
+          "correctAnswer": "Local Control Accountability Plan",
+          "explanation": "LCAP guides district spending in California."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Program Incentive",
+      "subtitle": "Time Management",
+      "zone": "Time Trail",
+      "zoneEmoji": "⏰",
+      "emoji": "📣",
+      "pathX": 68,
+      "points": 36,
+      "challenge": false,
+      "module": "Time Management",
+      "questions": [
+        {
+          "id": "ml18-q1",
+          "type": "multiple-choice",
+          "question": "Students can influence LCAP by:",
+          "options": [
+            "Only waiting until adulthood",
+            "Only social media without research",
+            "Ignoring all district plans",
+            "Public comment, surveys, organizing, speaking to board"
+          ],
+          "correctAnswer": "Public comment, surveys, organizing, speaking to board",
+          "explanation": "Student voice can shape district priorities."
+        },
+        {
+          "id": "ml18-q2",
+          "type": "multiple-choice",
+          "question": "School boards primarily:",
+          "options": [
+            "Operate every classroom daily",
+            "Issue driver licenses",
+            "Declare war",
+            "Set district priorities, approve budgets, hire superintendent"
+          ],
+          "correctAnswer": "Set district priorities, approve budgets, hire superintendent",
+          "explanation": "Boards govern at district level."
+        },
+        {
+          "id": "ml18-q3",
+          "type": "multiple-choice",
+          "question": "County Offices of Education often provide:",
+          "options": [
+            "Federal military command",
+            "Regional support, special ed services, training — not running most K-12 schools directly",
+            "City park maintenance",
+            "All classroom teaching in every school"
+          ],
+          "correctAnswer": "Regional support, special ed services, training — not running most K-12 schools directly",
+          "explanation": "County offices support districts."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "SMART Schedule",
+      "subtitle": "Time Management",
+      "zone": "Time Trail",
+      "zoneEmoji": "⏰",
+      "emoji": "🧠",
+      "pathX": 32,
+      "points": 36,
+      "challenge": false,
+      "module": "Time Management",
+      "questions": [
+        {
+          "id": "ml19-q1",
+          "type": "multiple-choice",
+          "question": "Equity in education means:",
+          "options": [
+            "Treating everyone identically regardless of need",
+            "Only funding athletics",
+            "Eliminating all programs",
+            "Giving each student what they need to succeed, which may differ"
+          ],
+          "correctAnswer": "Giving each student what they need to succeed, which may differ",
+          "explanation": "Equity addresses different needs."
+        },
+        {
+          "id": "ml19-q2",
+          "type": "multiple-choice",
+          "question": "Who typically hires a classroom teacher?",
+          "options": [
+            "U.S. President",
+            "International court",
+            "Federal Supreme Court",
+            "School district (local)"
+          ],
+          "correctAnswer": "School district (local)",
+          "explanation": "Districts hire teachers within state rules."
+        },
+        {
+          "id": "ml19-q3",
+          "type": "multiple-choice",
+          "question": "LCAP connects to funding through:",
+          "options": [
+            "Secret lottery only",
+            "Showing how district funds align with student needs and goals",
+            "Only federal grants with no local input",
+            "Unrelated paperwork"
+          ],
+          "correctAnswer": "Showing how district funds align with student needs and goals",
+          "explanation": "LCAP links dollars to priorities."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Time Master",
+      "subtitle": "Time Management",
+      "zone": "Time Trail",
+      "zoneEmoji": "⏰",
+      "emoji": "✨",
+      "pathX": 24,
+      "points": 38,
+      "challenge": false,
+      "module": "Time Management",
+      "questions": [
+        {
+          "id": "ml20-q1",
+          "type": "multiple-choice",
+          "question": "To advocate for arts funding in your district, you might:",
+          "options": [
+            "Only complain online anonymously",
+            "Contact wrong government level only",
+            "Research LCAP, attend board meeting, organize peers, propose specific ask",
+            "Ignore budget documents"
+          ],
+          "correctAnswer": "Research LCAP, attend board meeting, organize peers, propose specific ask",
+          "explanation": "Target district board and LCAP process."
+        },
+        {
+          "id": "ml20-q2",
+          "type": "multiple-choice",
+          "question": "State sets _____ graduation requirements; districts may add more.",
+          "options": [
+            "Minimum",
+            "Only federal",
+            "Only optional",
+            "Zero"
+          ],
+          "correctAnswer": "Minimum",
+          "explanation": "States set minimums; districts can exceed."
+        },
+        {
+          "id": "ml20-q3",
+          "type": "multiple-choice",
+          "question": "Title I is a _____ program for low-income students.",
+          "options": [
+            "County road",
+            "City zoning",
+            "Local park",
+            "Federal"
+          ],
+          "correctAnswer": "Federal",
+          "explanation": "Title I is federal education funding."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Local First",
+      "subtitle": "Government",
+      "zone": "Government Grove",
+      "zoneEmoji": "🏛️",
+      "emoji": "📄",
+      "pathX": 58,
+      "points": 38,
+      "challenge": false,
+      "module": "Government",
+      "questions": [
+        {
+          "id": "ml21-q1",
+          "type": "multiple-choice",
+          "question": "A district superintendent is hired by:",
+          "options": [
+            "Every student vote",
+            "Mayor automatically",
+            "The school board",
+            "Federal court"
+          ],
+          "correctAnswer": "The school board",
+          "explanation": "Boards hire superintendents."
+        },
+        {
+          "id": "ml21-q2",
+          "type": "multiple-choice",
+          "question": "LCAP public meetings exist so:",
+          "options": [
+            "Only staff may speak",
+            "Students cannot participate",
+            "Community can give input on district spending and goals",
+            "Budgets stay secret"
+          ],
+          "correctAnswer": "Community can give input on district spending and goals",
+          "explanation": "Public input is required in the process."
+        },
+        {
+          "id": "ml21-q3",
+          "type": "multiple-choice",
+          "question": "A policy is:",
+          "options": [
+            "Always the same as a one-day event",
+            "Only a social media post",
+            "Unrelated to government",
+            "A rule or plan guiding decisions"
+          ],
+          "correctAnswer": "A rule or plan guiding decisions",
+          "explanation": "Policies guide action over time."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "State Powers",
+      "subtitle": "Government",
+      "zone": "Government Grove",
+      "zoneEmoji": "🏛️",
+      "emoji": "⏰",
+      "pathX": 44,
+      "points": 38,
+      "challenge": false,
+      "module": "Government",
+      "questions": [
+        {
+          "id": "ml22-q1",
+          "type": "multiple-choice",
+          "question": "A program is often:",
+          "options": [
+            "Never funded",
+            "Identical to every policy",
+            "A specific service or activity implementing goals",
+            "Only a hashtag"
+          ],
+          "correctAnswer": "A specific service or activity implementing goals",
+          "explanation": "Programs carry out policy goals."
+        },
+        {
+          "id": "ml22-q2",
+          "type": "multiple-choice",
+          "question": "SMART goals should be:",
+          "options": [
+            "Simple only",
+            "Specific, Measurable, Achievable, Relevant, Time-bound",
+            "Secret, Massive, Arbitrary, Random, Timed-out",
+            "Never written down"
+          ],
+          "correctAnswer": "Specific, Measurable, Achievable, Relevant, Time-bound",
+          "explanation": "SMART framework structures goals."
+        },
+        {
+          "id": "ml22-q3",
+          "type": "multiple-choice",
+          "question": "Need, Goal, Plan, Call to Action helps you:",
+          "options": [
+            "Skip stakeholders",
+            "Avoid all research",
+            "Only write fiction",
+            "Structure a policy recommendation clearly"
+          ],
+          "correctAnswer": "Structure a policy recommendation clearly",
+          "explanation": "NGPCA is a policy project framework."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Federal Scope",
+      "subtitle": "Government",
+      "zone": "Government Grove",
+      "zoneEmoji": "🏛️",
+      "emoji": "🏛️",
+      "pathX": 62,
+      "points": 38,
+      "challenge": false,
+      "module": "Government",
+      "questions": [
+        {
+          "id": "ml23-q1",
+          "type": "multiple-choice",
+          "question": "Allies in a policy project are:",
+          "options": [
+            "Only AI tools",
+            "People and groups who support or help your cause",
+            "Unrelated strangers required to disagree",
+            "Only opponents"
+          ],
+          "correctAnswer": "People and groups who support or help your cause",
+          "explanation": "Allies strengthen advocacy."
+        },
+        {
+          "id": "ml23-q2",
+          "type": "multiple-choice",
+          "question": "Sustainability in a project means:",
+          "options": [
+            "Ignoring long-term impact",
+            "Refusing all partners",
+            "Ending immediately after one meeting",
+            "Planning how it continues after initial launch"
+          ],
+          "correctAnswer": "Planning how it continues after initial launch",
+          "explanation": "Sustainability = lasting impact."
+        },
+        {
+          "id": "ml23-q3",
+          "type": "multiple-choice",
+          "question": "Effective public comment should include:",
+          "options": [
+            "Reading unrelated text",
+            "Personal attacks",
+            "Rambling with no point",
+            "Who you are, the issue, evidence, specific ask"
+          ],
+          "correctAnswer": "Who you are, the issue, evidence, specific ask",
+          "explanation": "Structure increases impact."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Who Contacts Who",
+      "subtitle": "Government",
+      "zone": "Government Grove",
+      "zoneEmoji": "🏛️",
+      "emoji": "🔍",
+      "pathX": 36,
+      "points": 38,
+      "challenge": false,
+      "module": "Government",
+      "questions": [
+        {
+          "id": "ml24-q1",
+          "type": "multiple-choice",
+          "question": "Public comment at city council is primarily:",
+          "options": [
+            "Federal court procedure",
+            "School lunch menu vote only",
+            "International treaty",
+            "Local civic engagement"
+          ],
+          "correctAnswer": "Local civic engagement",
+          "explanation": "Council comment is local advocacy."
+        },
+        {
+          "id": "ml24-q2",
+          "type": "multiple-choice",
+          "question": "Grants.gov is used to:",
+          "options": [
+            "Order school lunch",
+            "Get driver licenses",
+            "Search federal grant opportunities",
+            "Register to vote"
+          ],
+          "correctAnswer": "Search federal grant opportunities",
+          "explanation": "Grants.gov lists federal funding."
+        },
+        {
+          "id": "ml24-q3",
+          "type": "multiple-choice",
+          "question": "Youth.gov funding search helps find:",
+          "options": [
+            "Only sports tickets",
+            "Unrelated shopping deals",
+            "Only private loans",
+            "Grants and programs for youth projects"
+          ],
+          "correctAnswer": "Grants and programs for youth projects",
+          "explanation": "Youth.gov aggregates youth funding info."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Rancho Cordova",
+      "subtitle": "Government",
+      "zone": "Government Grove",
+      "zoneEmoji": "🏛️",
+      "emoji": "📜",
+      "pathX": 50,
+      "points": 40,
+      "challenge": false,
+      "module": "Government",
+      "questions": [
+        {
+          "id": "ml25-q1",
+          "type": "multiple-choice",
+          "question": "Identifying stakeholders means finding:",
+          "options": [
+            "Nobody outside school",
+            "Only opponents",
+            "Everyone affected by or involved in your issue",
+            "Only your friends"
+          ],
+          "correctAnswer": "Everyone affected by or involved in your issue",
+          "explanation": "Map affected parties."
+        },
+        {
+          "id": "ml25-q2",
+          "type": "multiple-choice",
+          "question": "Policy recommendations should be grounded in:",
+          "options": [
+            "No data",
+            "Evidence plus community voices",
+            "One anonymous post",
+            "Guesses only"
+          ],
+          "correctAnswer": "Evidence plus community voices",
+          "explanation": "Combine research and testimony."
+        },
+        {
+          "id": "ml25-q3",
+          "type": "multiple-choice",
+          "question": "Wellness includes dimensions like:",
+          "options": [
+            "Emotional, social, physical, mental, and more",
+            "Only screen time",
+            "Only sports wins",
+            "Only grades"
+          ],
+          "correctAnswer": "Emotional, social, physical, mental, and more",
+          "explanation": "Holistic wellness has multiple dimensions."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "title": "City Council",
+      "subtitle": "Government",
+      "zone": "Government Grove",
+      "zoneEmoji": "🏛️",
+      "emoji": "🗳️",
+      "pathX": 78,
+      "points": 40,
+      "challenge": false,
+      "module": "Government",
+      "questions": [
+        {
+          "id": "ml26-q1",
+          "type": "multiple-choice",
+          "question": "Healthy stress management might include:",
+          "options": [
+            "Breaks, sleep, talking to someone, adjusting schedule",
+            "Working 24/7",
+            "Ignoring all feelings",
+            "Never asking for help"
+          ],
+          "correctAnswer": "Breaks, sleep, talking to someone, adjusting schedule",
+          "explanation": "Multiple strategies support wellness."
+        },
+        {
+          "id": "ml26-q2",
+          "type": "multiple-choice",
+          "question": "State civic engagement recognition often requires:",
+          "options": [
+            "Only athletics",
+            "No community involvement",
+            "Only perfect grades",
+            "Documented civic project, reflection, and criteria met"
+          ],
+          "correctAnswer": "Documented civic project, reflection, and criteria met",
+          "explanation": "Civic seals reward documented engagement."
+        },
+        {
+          "id": "ml26-q3",
+          "type": "multiple-choice",
+          "question": "A civic seal project should show:",
+          "options": [
+            "Only online quizzes",
+            "Copied work with no participation",
+            "Real community impact and your role",
+            "No reflection"
+          ],
+          "correctAnswer": "Real community impact and your role",
+          "explanation": "Authentic engagement is required."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "title": "County Role",
+      "subtitle": "Government",
+      "zone": "Government Grove",
+      "zoneEmoji": "🏛️",
+      "emoji": "🎓",
+      "pathX": 22,
+      "points": 40,
+      "challenge": false,
+      "module": "Government",
+      "questions": [
+        {
+          "id": "ml27-q1",
+          "type": "multiple-choice",
+          "question": "Active listening in conflict resolution means:",
+          "options": [
+            "Avoiding all discussion",
+            "Interrupting constantly",
+            "Winning every argument",
+            "Understanding the other person before responding"
+          ],
+          "correctAnswer": "Understanding the other person before responding",
+          "explanation": "Listen first to de-escalate."
+        },
+        {
+          "id": "ml27-q2",
+          "type": "multiple-choice",
+          "question": "Compromise in group projects means:",
+          "options": [
+            "Ignoring minority views entirely",
+            "Avoiding all decisions",
+            "Finding solutions everyone can accept",
+            "One person always loses"
+          ],
+          "correctAnswer": "Finding solutions everyone can accept",
+          "explanation": "Compromise seeks workable agreement."
+        },
+        {
+          "id": "ml27-q3",
+          "type": "multiple-choice",
+          "question": "Signs of burnout may include:",
+          "options": [
+            "No stress ever",
+            "Unlimited energy always",
+            "Perfect sleep always",
+            "Fatigue, mood changes, loss of motivation"
+          ],
+          "correctAnswer": "Fatigue, mood changes, loss of motivation",
+          "explanation": "Burnout has recognizable signs."
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "title": "Table Discussion",
+      "subtitle": "Government",
+      "zone": "Government Grove",
+      "zoneEmoji": "🏛️",
+      "emoji": "💰",
+      "pathX": 28,
+      "points": 40,
+      "challenge": false,
+      "module": "Government",
+      "questions": [
+        {
+          "id": "ml28-q1",
+          "type": "multiple-choice",
+          "question": "When teammates disagree on a policy idea, first step is often:",
+          "options": [
+            "Shout louder",
+            "Hide the disagreement",
+            "Pause and clarify each person's concerns",
+            "Quit the team"
+          ],
+          "correctAnswer": "Pause and clarify each person's concerns",
+          "explanation": "Pause and clarify before solving."
+        },
+        {
+          "id": "ml28-q2",
+          "type": "multiple-choice",
+          "question": "A strong elevator pitch includes:",
+          "options": [
+            "No clear ask",
+            "Only jokes",
+            "Who you are, what you care about, what you want",
+            "Your entire life story for 30 minutes"
+          ],
+          "correctAnswer": "Who you are, what you care about, what you want",
+          "explanation": "Brief, clear, memorable."
+        },
+        {
+          "id": "ml28-q3",
+          "type": "multiple-choice",
+          "question": "Networking in civics means:",
+          "options": [
+            "Only collecting business cards without talking",
+            "Avoiding all meetings",
+            "Building relationships with people who can help your goals",
+            "Only online followers"
+          ],
+          "correctAnswer": "Building relationships with people who can help your goals",
+          "explanation": "Relationships support civic goals."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "title": "Level Quiz",
+      "subtitle": "Government",
+      "zone": "Government Grove",
+      "zoneEmoji": "🏛️",
+      "emoji": "💚",
+      "pathX": 72,
+      "points": 40,
+      "challenge": false,
+      "module": "Government",
+      "questions": [
+        {
+          "id": "ml29-q1",
+          "type": "multiple-choice",
+          "question": "When searching youth project funding, you should:",
+          "options": [
+            "Ignore deadlines",
+            "Use Grants.gov, Youth.gov, and local opportunities",
+            "Only ask one friend",
+            "Never read eligibility rules"
+          ],
+          "correctAnswer": "Use Grants.gov, Youth.gov, and local opportunities",
+          "explanation": "Use official funding search tools."
+        },
+        {
+          "id": "ml29-q2",
+          "type": "multiple-choice",
+          "question": "A grant proposal typically needs:",
+          "options": [
+            "Clear project description, budget, outcomes, eligibility match",
+            "Random links",
+            "No timeline",
+            "Only your name"
+          ],
+          "correctAnswer": "Clear project description, budget, outcomes, eligibility match",
+          "explanation": "Funders require structured proposals."
+        },
+        {
+          "id": "ml29-q3",
+          "type": "multiple-choice",
+          "question": "CIVICAI QR codes let you:",
+          "options": [
+            "Share topic resources others can scan and read",
+            "Vote in elections",
+            "Pay taxes",
+            "Replace all curriculum"
+          ],
+          "correctAnswer": "Share topic resources others can scan and read",
+          "explanation": "QR shares civic learning resources."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "title": "Gov Guide",
+      "subtitle": "Government",
+      "zone": "Government Grove",
+      "zoneEmoji": "🏛️",
+      "emoji": "🏆",
+      "pathX": 68,
+      "points": 42,
+      "challenge": false,
+      "module": "Government",
+      "questions": [
+        {
+          "id": "ml30-q1",
+          "type": "multiple-choice",
+          "question": "Youth civic programs help you:",
+          "options": [
+            "Only play games unrelated to civics",
+            "Connect to opportunities, mentors, and community action",
+            "Avoid all leadership",
+            "Skip school"
+          ],
+          "correctAnswer": "Connect to opportunities, mentors, and community action",
+          "explanation": "Programs bridge youth to civic life."
+        },
+        {
+          "id": "ml30-q2",
+          "type": "multiple-choice",
+          "question": "Revenue in government budgeting means:",
+          "options": [
+            "Money collected to fund services",
+            "Unrelated debt",
+            "Private pocket money",
+            "Only sports income"
+          ],
+          "correctAnswer": "Money collected to fund services",
+          "explanation": "Revenue = incoming funds."
+        },
+        {
+          "id": "ml30-q3",
+          "type": "multiple-choice",
+          "question": "Referendum allows voters to:",
+          "options": [
+            "Approve or reject certain laws or measures",
+            "Run postal service",
+            "Issue driver licenses",
+            "Appoint federal judges alone"
+          ],
+          "correctAnswer": "Approve or reject certain laws or measures",
+          "explanation": "Referendum = direct vote on law."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "title": "Source Hunt",
+      "subtitle": "Community Research",
+      "zone": "Research River",
+      "zoneEmoji": "🔍",
+      "emoji": "🌟",
+      "pathX": 32,
+      "points": 42,
+      "challenge": false,
+      "module": "Community Research",
+      "questions": [
+        {
+          "id": "ml31-q1",
+          "type": "multiple-choice",
+          "question": "Rancho Cordova city council meetings are where residents can:",
+          "options": [
+            "Approve federal budgets",
+            "Issue state driver licenses",
+            "Vote for U.S. President officially alone",
+            "Give public comment on local issues"
+          ],
+          "correctAnswer": "Give public comment on local issues",
+          "explanation": "Council meetings include public comment."
+        },
+        {
+          "id": "ml31-q2",
+          "type": "multiple-choice",
+          "question": "For Rancho Cordova research, cityofranchocordova.org provides:",
+          "options": [
+            "State DMV forms only",
+            "Only entertainment gossip",
+            "Federal military orders",
+            "Official local government information"
+          ],
+          "correctAnswer": "Official local government information",
+          "explanation": "Official city site = formal local source."
+        },
+        {
+          "id": "ml31-q3",
+          "type": "multiple-choice",
+          "question": "Think Deeper in CIVICAI helps you:",
+          "options": [
+            "Only generate memes",
+            "Skip assignments",
+            "Replace all teachers",
+            "Get in-depth AI feedback on lessons and your work"
+          ],
+          "correctAnswer": "Get in-depth AI feedback on lessons and your work",
+          "explanation": "Think Deeper reviews slide + student work."
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "title": "Formal Files",
+      "subtitle": "Community Research",
+      "zone": "Research River",
+      "zoneEmoji": "🔍",
+      "emoji": "🎯",
+      "pathX": 24,
+      "points": 42,
+      "challenge": false,
+      "module": "Community Research",
+      "questions": [
+        {
+          "id": "ml32-q1",
+          "type": "multiple-choice",
+          "question": "Civic journal reflections support:",
+          "options": [
+            "Connecting learning to your life and next actions",
+            "Avoiding all writing",
+            "Only grading others",
+            "Skipping curriculum"
+          ],
+          "correctAnswer": "Connecting learning to your life and next actions",
+          "explanation": "Reflection deepens civic learning."
+        },
+        {
+          "id": "ml32-q2",
+          "type": "multiple-choice",
+          "question": "To find how your district spends money, check:",
+          "options": [
+            "District LCAP and board-approved budget",
+            "Only national news",
+            "Only random blogs",
+            "Unrelated apps"
+          ],
+          "correctAnswer": "District LCAP and board-approved budget",
+          "explanation": "LCAP and budgets are public documents."
+        },
+        {
+          "id": "ml32-q3",
+          "type": "multiple-choice",
+          "question": "State lottery funds for schools in California are allocated by:",
+          "options": [
+            "State decisions on distribution",
+            "Federal postal service",
+            "Each classroom teacher alone",
+            "City mayor only"
+          ],
+          "correctAnswer": "State decisions on distribution",
+          "explanation": "States decide lottery education allocation."
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "title": "Informal Voices",
+      "subtitle": "Community Research",
+      "zone": "Research River",
+      "zoneEmoji": "🔍",
+      "emoji": "📋",
+      "pathX": 58,
+      "points": 42,
+      "challenge": false,
+      "module": "Community Research",
+      "questions": [
+        {
+          "id": "ml33-q1",
+          "type": "multiple-choice",
+          "question": "Trustworthiness of a source refers to:",
+          "options": [
+            "Number of images",
+            "Font size on a page",
+            "Track record of accuracy and transparency",
+            "How viral a post is"
+          ],
+          "correctAnswer": "Track record of accuracy and transparency",
+          "explanation": "Trust = credible track record."
+        },
+        {
+          "id": "ml33-q2",
+          "type": "multiple-choice",
+          "question": "A policy brief is:",
+          "options": [
+            "Menu plan",
+            "Sports schedule",
+            "Short document outlining issue and recommendation",
+            "Full novel"
+          ],
+          "correctAnswer": "Short document outlining issue and recommendation",
+          "explanation": "Briefs summarize for decision-makers."
+        },
+        {
+          "id": "ml33-q3",
+          "type": "multiple-choice",
+          "question": "Balancing formal and informal research in Rancho Cordova helps you:",
+          "options": [
+            "Avoid all official sources",
+            "Use only one blog post",
+            "Get impartial facts AND understand community feelings",
+            "Ignore residents completely"
+          ],
+          "correctAnswer": "Get impartial facts AND understand community feelings",
+          "explanation": "Both perspectives complete the picture."
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "title": "Rank Credibility",
+      "subtitle": "Community Research",
+      "zone": "Research River",
+      "zoneEmoji": "🔍",
+      "emoji": "🤝",
+      "pathX": 44,
+      "points": 42,
+      "challenge": false,
+      "module": "Community Research",
+      "questions": [
+        {
+          "id": "ml34-q1",
+          "type": "multiple-choice",
+          "question": "The CIVICAI 100-question game covers topics including:",
+          "options": [
+            "Only sports statistics",
+            "Unrelated trivia",
+            "Government, LCAP, funding, research, policy, resume, time management, and more",
+            "Only one random fact"
+          ],
+          "correctAnswer": "Government, LCAP, funding, research, policy, resume, time management, and more",
+          "explanation": "Mega quiz spans the full Pro Youth civic curriculum."
+        },
+        {
+          "id": "ml34-q2",
+          "type": "multiple-choice",
+          "question": "Why should you mirror keywords from a job posting in your resume?",
+          "options": [
+            "Keywords are only for cover letters",
+            "Keywords replace all experience",
+            "Postings never list requirements",
+            "ATS and recruiters scan for role-specific terms"
+          ],
+          "correctAnswer": "ATS and recruiters scan for role-specific terms",
+          "explanation": "Matching posting language helps pass ATS filters and show fit."
+        },
+        {
+          "id": "ml34-q3",
+          "type": "multiple-choice",
+          "question": "Which bullet style is strongest for a youth internship resume?",
+          "options": [
+            "Led, coordinated, researched + measurable outcome",
+            "See attached",
+            "I think I am a hard worker",
+            "Responsible for stuff"
+          ],
+          "correctAnswer": "Led, coordinated, researched + measurable outcome",
+          "explanation": "Action verbs plus outcomes show impact clearly."
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "title": "Balance Plan",
+      "subtitle": "Community Research",
+      "zone": "Research River",
+      "zoneEmoji": "🔍",
+      "emoji": "⚖️",
+      "pathX": 62,
+      "points": 44,
+      "challenge": false,
+      "module": "Community Research",
+      "questions": [
+        {
+          "id": "ml35-q1",
+          "type": "multiple-choice",
+          "question": "What is a common mistake when students use one resume for every application?",
+          "options": [
+            "Formatting never matters",
+            "It ignores role-specific keywords and priorities",
+            "Employers prefer identical resumes",
+            "ATS rewards generic resumes"
+          ],
+          "correctAnswer": "It ignores role-specific keywords and priorities",
+          "explanation": "Tailoring shows you read the posting and match the role."
+        },
+        {
+          "id": "ml35-q2",
+          "type": "multiple-choice",
+          "question": "How does Pro Youth and Families experience strengthen a civic resume?",
+          "options": [
+            "Only paid jobs count",
+            "Shows leadership, community work, and program skills employers value",
+            "It should be hidden",
+            "Volunteering never belongs on resumes"
+          ],
+          "correctAnswer": "Shows leadership, community work, and program skills employers value",
+          "explanation": "Youth program leadership is real professional experience."
+        },
+        {
+          "id": "ml35-q3",
+          "type": "multiple-choice",
+          "question": "When AI screens resumes, what still matters most after keywords?",
+          "options": [
+            "Removing all dates",
+            "Bright colors only",
+            "Clear structure, honest claims, and readable formatting",
+            "Long paragraphs without headings"
+          ],
+          "correctAnswer": "Clear structure, honest claims, and readable formatting",
+          "explanation": "Human reviewers still need clarity and credibility."
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "title": "Rancho Data",
+      "subtitle": "Community Research",
+      "zone": "Research River",
+      "zoneEmoji": "🔍",
+      "emoji": "🌉",
+      "pathX": 36,
+      "points": 44,
+      "challenge": false,
+      "module": "Community Research",
+      "questions": [
+        {
+          "id": "ml36-q1",
+          "type": "multiple-choice",
+          "question": "What is the main benefit of planned vs. actual time tracking?",
+          "options": [
+            "Actual time should be ignored",
+            "Vlogs replace all planning",
+            "You learn how long tasks really take and adjust future plans",
+            "Planned time is always wrong"
+          ],
+          "correctAnswer": "You learn how long tasks really take and adjust future plans",
+          "explanation": "Comparing plan vs. reality builds realistic scheduling habits."
+        },
+        {
+          "id": "ml36-q2",
+          "type": "multiple-choice",
+          "question": "Why does the time module ask you to film a vlog?",
+          "options": [
+            "Video is required for grades",
+            "Vlogs replace homework",
+            "Only influencers need time logs",
+            "Narrating your day builds self-awareness about time use"
+          ],
+          "correctAnswer": "Narrating your day builds self-awareness about time use",
+          "explanation": "Speaking your plan aloud reinforces reflection."
+        },
+        {
+          "id": "ml36-q3",
+          "type": "multiple-choice",
+          "question": "What is a healthy response when a schedule repeatedly fails?",
+          "options": [
+            "Pivot: adjust blocks, ask for help, protect rest",
+            "Add more tasks without sleep",
+            "Ignore the pattern",
+            "Quit all activities forever"
+          ],
+          "correctAnswer": "Pivot: adjust blocks, ask for help, protect rest",
+          "explanation": "Pivoting is a core time-management skill."
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "title": "Strategy Check",
+      "subtitle": "Community Research",
+      "zone": "Research River",
+      "zoneEmoji": "🔍",
+      "emoji": "🏫",
+      "pathX": 50,
+      "points": 44,
+      "challenge": false,
+      "module": "Community Research",
+      "questions": [
+        {
+          "id": "ml37-q1",
+          "type": "multiple-choice",
+          "question": "How can program incentives support time management goals?",
+          "options": [
+            "They reward consistent planning and reflection habits",
+            "Incentives replace personal goals",
+            "They remove all deadlines",
+            "Only adults need schedules"
+          ],
+          "correctAnswer": "They reward consistent planning and reflection habits",
+          "explanation": "Positive reinforcement helps build routines."
+        },
+        {
+          "id": "ml37-q2",
+          "type": "multiple-choice",
+          "question": "Which goal is SMART for a weekly schedule?",
+          "options": [
+            "Do everything perfectly",
+            "Study sometimes",
+            "Never plan",
+            "Block 45 minutes Mon–Wed for policy research before dinner"
+          ],
+          "correctAnswer": "Block 45 minutes Mon–Wed for policy research before dinner",
+          "explanation": "SMART goals are specific, measurable, and time-bound."
+        },
+        {
+          "id": "ml37-q3",
+          "type": "multiple-choice",
+          "question": "Who typically approves zoning for new housing in your city?",
+          "options": [
+            "Local city council / planning commission",
+            "The President alone",
+            "Your school principal",
+            "The UN"
+          ],
+          "correctAnswer": "Local city council / planning commission",
+          "explanation": "Zoning is a local land-use power."
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "title": "Community Quotes",
+      "subtitle": "Community Research",
+      "zone": "Research River",
+      "zoneEmoji": "🔍",
+      "emoji": "📣",
+      "pathX": 78,
+      "points": 44,
+      "challenge": false,
+      "module": "Community Research",
+      "questions": [
+        {
+          "id": "ml38-q1",
+          "type": "multiple-choice",
+          "question": "Who issues driver's licenses in California?",
+          "options": [
+            "Federal post office",
+            "State DMV",
+            "County library",
+            "City mayor"
+          ],
+          "correctAnswer": "State DMV",
+          "explanation": "States operate motor vehicle departments."
+        },
+        {
+          "id": "ml38-q2",
+          "type": "multiple-choice",
+          "question": "Which level declares war under the U.S. Constitution?",
+          "options": [
+            "City council",
+            "County sheriff",
+            "School board",
+            "Congress (federal legislative branch)"
+          ],
+          "correctAnswer": "Congress (federal legislative branch)",
+          "explanation": "War powers belong to the federal legislature."
+        },
+        {
+          "id": "ml38-q3",
+          "type": "multiple-choice",
+          "question": "If a Rancho Cordova park needs repairs, who is the first level to contact?",
+          "options": [
+            "Supreme Court",
+            "State lottery",
+            "City of Rancho Cordova / local parks department",
+            "European Union"
+          ],
+          "correctAnswer": "City of Rancho Cordova / local parks department",
+          "explanation": "City parks are local government services."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "title": "Research Ethics",
+      "subtitle": "Community Research",
+      "zone": "Research River",
+      "zoneEmoji": "🔍",
+      "emoji": "🧠",
+      "pathX": 22,
+      "points": 44,
+      "challenge": false,
+      "module": "Community Research",
+      "questions": [
+        {
+          "id": "ml39-q1",
+          "type": "multiple-choice",
+          "question": "A state education funding formula change affects your district. Who sets that formula?",
+          "options": [
+            "Neighborhood HOA",
+            "Local fire chief",
+            "One teacher",
+            "State legislature and governor"
+          ],
+          "correctAnswer": "State legislature and governor",
+          "explanation": "State policy shapes district funding formulas."
+        },
+        {
+          "id": "ml39-q2",
+          "type": "multiple-choice",
+          "question": "Which is the most formal source for city budget data?",
+          "options": [
+            "Anonymous forum post",
+            "Official city budget PDF on cityofranchocordova.org",
+            "Random meme",
+            "Unverified group chat rumor"
+          ],
+          "correctAnswer": "Official city budget PDF on cityofranchocordova.org",
+          "explanation": "Official government documents are formal primary sources."
+        },
+        {
+          "id": "ml39-q3",
+          "type": "multiple-choice",
+          "question": "Why include informal sources like community interviews?",
+          "options": [
+            "They capture lived experience formal data may miss",
+            "Informal means false",
+            "Only formal sources exist",
+            "They replace all statistics"
+          ],
+          "correctAnswer": "They capture lived experience formal data may miss",
+          "explanation": "Balanced research mixes formal and community voices."
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "title": "Research Pro",
+      "subtitle": "Community Research",
+      "zone": "Research River",
+      "zoneEmoji": "🔍",
+      "emoji": "✨",
+      "pathX": 28,
+      "points": 46,
+      "challenge": false,
+      "module": "Community Research",
+      "questions": [
+        {
+          "id": "ml40-q1",
+          "type": "multiple-choice",
+          "question": "When ranking sources, what matters most for civic research?",
+          "options": [
+            "Only sources you agree with",
+            "How viral it is on social media",
+            "Longest article wins",
+            "Credibility, relevance, and who produced the information"
+          ],
+          "correctAnswer": "Credibility, relevance, and who produced the information",
+          "explanation": "Source evaluation is core research literacy."
+        },
+        {
+          "id": "ml40-q2",
+          "type": "multiple-choice",
+          "question": "A strong research plan for a local issue should…",
+          "options": [
+            "Ignore opposing views",
+            "Combine official data with community testimony",
+            "Use one blog post only",
+            "Avoid all government sites"
+          ],
+          "correctAnswer": "Combine official data with community testimony",
+          "explanation": "Balance strengthens credibility and nuance."
+        },
+        {
+          "id": "ml40-q3",
+          "type": "multiple-choice",
+          "question": "Researching youth programs in Rancho Cordova should start with…",
+          "options": [
+            "City, county, and school district official pages plus youth voices",
+            "Only social media trends",
+            "Only national news",
+            "No local sources"
+          ],
+          "correctAnswer": "City, county, and school district official pages plus youth voices",
+          "explanation": "Local civic research starts with local institutions."
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "title": "Read a Bill",
+      "subtitle": "Legislative Literacy",
+      "zone": "Capitol Cliffs",
+      "zoneEmoji": "📜",
+      "emoji": "📄",
+      "pathX": 72,
+      "points": 46,
+      "challenge": false,
+      "module": "Legislative Literacy",
+      "questions": [
+        {
+          "id": "ml41-q1",
+          "type": "multiple-choice",
+          "question": "What happens after a committee reviews a bill?",
+          "options": [
+            "Only the governor writes it",
+            "It automatically becomes law",
+            "It may go to the full chamber for debate and vote",
+            "It is deleted always"
+          ],
+          "correctAnswer": "It may go to the full chamber for debate and vote",
+          "explanation": "Committees filter bills before floor votes."
+        },
+        {
+          "id": "ml41-q2",
+          "type": "multiple-choice",
+          "question": "What is a statute?",
+          "options": [
+            "A social media post",
+            "A school schedule",
+            "A written law enacted by a legislature",
+            "A resume section"
+          ],
+          "correctAnswer": "A written law enacted by a legislature",
+          "explanation": "Statutes are formal laws on the books."
+        },
+        {
+          "id": "ml41-q3",
+          "type": "multiple-choice",
+          "question": "An amendment to a bill is…",
+          "options": [
+            "A type of tax",
+            "A final veto",
+            "A proposed change to the bill's text",
+            "A park name"
+          ],
+          "correctAnswer": "A proposed change to the bill's text",
+          "explanation": "Amendments modify legislation during the process."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "title": "Jargon Match",
+      "subtitle": "Legislative Literacy",
+      "zone": "Capitol Cliffs",
+      "zoneEmoji": "📜",
+      "emoji": "⏰",
+      "pathX": 68,
+      "points": 46,
+      "challenge": false,
+      "module": "Legislative Literacy",
+      "questions": [
+        {
+          "id": "ml42-q1",
+          "type": "multiple-choice",
+          "question": "Who is a stakeholder in a youth policy proposal?",
+          "options": [
+            "Anyone affected — students, families, schools, city leaders",
+            "Only reporters",
+            "Only elected officials",
+            "Only out-of-state visitors"
+          ],
+          "correctAnswer": "Anyone affected — students, families, schools, city leaders",
+          "explanation": "Stakeholders are groups impacted by a policy."
+        },
+        {
+          "id": "ml42-q2",
+          "type": "multiple-choice",
+          "question": "Advocacy in civics means…",
+          "options": [
+            "Refusing to vote",
+            "Ignoring all laws",
+            "Only posting anonymously",
+            "Supporting a cause through research, speech, and organized action"
+          ],
+          "correctAnswer": "Supporting a cause through research, speech, and organized action",
+          "explanation": "Advocacy is organized support for community change."
+        },
+        {
+          "id": "ml42-q3",
+          "type": "multiple-choice",
+          "question": "Which is an example of civic action?",
+          "options": [
+            "Refusing all community contact",
+            "Speaking at a city council public comment session",
+            "Destroying public property",
+            "Spreading unverified rumors"
+          ],
+          "correctAnswer": "Speaking at a city council public comment session",
+          "explanation": "Public comment is a core civic participation tool."
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "title": "Statute Basics",
+      "subtitle": "Legislative Literacy",
+      "zone": "Capitol Cliffs",
+      "zoneEmoji": "📜",
+      "emoji": "🏛️",
+      "pathX": 32,
+      "points": 46,
+      "challenge": false,
+      "module": "Legislative Literacy",
+      "questions": [
+        {
+          "id": "ml43-q1",
+          "type": "multiple-choice",
+          "question": "Besides voting, what is a civic responsibility?",
+          "options": [
+            "Staying informed and participating in community decisions",
+            "Breaking laws you dislike",
+            "Only caring about national politics",
+            "Ignoring local news"
+          ],
+          "correctAnswer": "Staying informed and participating in community decisions",
+          "explanation": "Democracy needs informed, active citizens."
+        },
+        {
+          "id": "ml43-q2",
+          "type": "multiple-choice",
+          "question": "How can youth engage before they can vote?",
+          "options": [
+            "Wait until 18 with no involvement",
+            "Only share memes",
+            "Volunteer, advocate, attend meetings, join student government",
+            "Avoid all public spaces"
+          ],
+          "correctAnswer": "Volunteer, advocate, attend meetings, join student government",
+          "explanation": "Youth voice matters before voting age."
+        },
+        {
+          "id": "ml43-q3",
+          "type": "multiple-choice",
+          "question": "A petition to local leaders should…",
+          "options": [
+            "State a clear ask backed by community support",
+            "Include false claims",
+            "Threaten officials",
+            "Use vague anger only"
+          ],
+          "correctAnswer": "State a clear ask backed by community support",
+          "explanation": "Effective petitions are specific and credible."
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "title": "Amendment Alley",
+      "subtitle": "Legislative Literacy",
+      "zone": "Capitol Cliffs",
+      "zoneEmoji": "📜",
+      "emoji": "🔍",
+      "pathX": 24,
+      "points": 46,
+      "challenge": false,
+      "module": "Legislative Literacy",
+      "questions": [
+        {
+          "id": "ml44-q1",
+          "type": "multiple-choice",
+          "question": "Why attend a local government meeting?",
+          "options": [
+            "Decisions about parks, safety, and budgets happen there",
+            "Local government never listens",
+            "Meetings are only for entertainment",
+            "Only adults may enter"
+          ],
+          "correctAnswer": "Decisions about parks, safety, and budgets happen there",
+          "explanation": "Local meetings are where community policy is shaped."
+        },
+        {
+          "id": "ml44-q2",
+          "type": "multiple-choice",
+          "question": "Why do local elections often have lower turnout but high impact?",
+          "options": [
+            "Local offices directly affect schools, roads, and safety near you",
+            "Only federal races matter",
+            "Local votes do not count",
+            "Local ballots are fake"
+          ],
+          "correctAnswer": "Local offices directly affect schools, roads, and safety near you",
+          "explanation": "City and school board races hit daily life."
+        },
+        {
+          "id": "ml44-q3",
+          "type": "multiple-choice",
+          "question": "In California, eligible citizens register to vote through…",
+          "options": [
+            "School cafeteria",
+            "Social media likes",
+            "Only by mail to another state",
+            "Secretary of State / registertovote.ca.gov and county elections offices"
+          ],
+          "correctAnswer": "Secretary of State / registertovote.ca.gov and county elections offices",
+          "explanation": "California offers online and mail registration."
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "title": "Stakeholder Square",
+      "subtitle": "Legislative Literacy",
+      "zone": "Capitol Cliffs",
+      "zoneEmoji": "📜",
+      "emoji": "📜",
+      "pathX": 58,
+      "points": 48,
+      "challenge": false,
+      "module": "Legislative Literacy",
+      "questions": [
+        {
+          "id": "ml45-q1",
+          "type": "multiple-choice",
+          "question": "If you cannot vote yet, you can still…",
+          "options": [
+            "Volunteer, educate peers, and advocate on issues",
+            "Do nothing civic-related",
+            "Ignore all elections",
+            "Only watch TV"
+          ],
+          "correctAnswer": "Volunteer, educate peers, and advocate on issues",
+          "explanation": "Pre-voters shape civic culture and campaigns."
+        },
+        {
+          "id": "ml45-q2",
+          "type": "multiple-choice",
+          "question": "What does LCAP stand for?",
+          "options": [
+            "Long County Academic Program",
+            "Local Classroom Activity Project",
+            "Legal Civic Action Plan",
+            "Local Control and Accountability Plan"
+          ],
+          "correctAnswer": "Local Control and Accountability Plan",
+          "explanation": "LCAP is California's district planning and accountability document."
+        },
+        {
+          "id": "ml45-q3",
+          "type": "multiple-choice",
+          "question": "Who adopts an LCAP?",
+          "options": [
+            "The federal court",
+            "Private companies",
+            "One classroom teacher alone",
+            "The local school district governing board"
+          ],
+          "correctAnswer": "The local school district governing board",
+          "explanation": "School boards approve LCAPs after community input."
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "title": "Policy vs Program",
+      "subtitle": "Legislative Literacy",
+      "zone": "Capitol Cliffs",
+      "zoneEmoji": "📜",
+      "emoji": "🗳️",
+      "pathX": 44,
+      "points": 48,
+      "challenge": false,
+      "module": "Legislative Literacy",
+      "questions": [
+        {
+          "id": "ml46-q1",
+          "type": "multiple-choice",
+          "question": "LCAP funding priorities must align with…",
+          "options": [
+            "State priority areas like student achievement and engagement",
+            "Only sports teams",
+            "Random social media polls",
+            "Out-of-state rules only"
+          ],
+          "correctAnswer": "State priority areas like student achievement and engagement",
+          "explanation": "California sets priority areas districts must address."
+        },
+        {
+          "id": "ml46-q2",
+          "type": "multiple-choice",
+          "question": "Who represents your community on the school board?",
+          "options": [
+            "Appointed celebrities only",
+            "Federal judges",
+            "Elected school board members from your area",
+            "Store managers"
+          ],
+          "correctAnswer": "Elected school board members from your area",
+          "explanation": "School boards are typically elected locally."
+        },
+        {
+          "id": "ml46-q3",
+          "type": "multiple-choice",
+          "question": "How can students influence an LCAP?",
+          "options": [
+            "Join LCAP meetings, surveys, and student advisory groups",
+            "Students never affected",
+            "Only superintendents may speak",
+            "LCAP is secret forever"
+          ],
+          "correctAnswer": "Join LCAP meetings, surveys, and student advisory groups",
+          "explanation": "Districts must gather stakeholder input including youth."
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "title": "Public Comment Prep",
+      "subtitle": "Legislative Literacy",
+      "zone": "Capitol Cliffs",
+      "zoneEmoji": "📜",
+      "emoji": "🎓",
+      "pathX": 62,
+      "points": 48,
+      "challenge": false,
+      "module": "Legislative Literacy",
+      "questions": [
+        {
+          "id": "ml47-q1",
+          "type": "multiple-choice",
+          "question": "The accountability part of LCAP means…",
+          "options": [
+            "Districts report progress on goals and spending",
+            "Only teachers are accountable",
+            "No one reviews district plans",
+            "Grades are private forever"
+          ],
+          "correctAnswer": "Districts report progress on goals and spending",
+          "explanation": "LCAP requires transparent goals and outcomes."
+        },
+        {
+          "id": "ml47-q2",
+          "type": "multiple-choice",
+          "question": "Policy differs from a program because policy…",
+          "options": [
+            "Only exists at the federal level",
+            "Sets rules or goals; programs carry out specific services",
+            "Is always shorter than a tweet",
+            "Never affects youth"
+          ],
+          "correctAnswer": "Sets rules or goals; programs carry out specific services",
+          "explanation": "Policy guides decisions; programs implement them."
+        },
+        {
+          "id": "ml47-q3",
+          "type": "multiple-choice",
+          "question": "A SMART policy project goal includes…",
+          "options": [
+            "Specific, measurable, achievable, relevant, time-bound targets",
+            "No deadline ever",
+            "Vague hopes only",
+            "Only one person's opinion"
+          ],
+          "correctAnswer": "Specific, measurable, achievable, relevant, time-bound targets",
+          "explanation": "SMART framing keeps projects actionable."
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "title": "Legislative Path",
+      "subtitle": "Legislative Literacy",
+      "zone": "Capitol Cliffs",
+      "zoneEmoji": "📜",
+      "emoji": "💰",
+      "pathX": 36,
+      "points": 48,
+      "challenge": false,
+      "module": "Legislative Literacy",
+      "questions": [
+        {
+          "id": "ml48-q1",
+          "type": "multiple-choice",
+          "question": "A needs assessment for a policy project should…",
+          "options": [
+            "Copy unrelated cities blindly",
+            "Assume the problem without evidence",
+            "Ignore affected groups",
+            "Use data and community voices to define the problem"
+          ],
+          "correctAnswer": "Use data and community voices to define the problem",
+          "explanation": "Needs assessments ground proposals in evidence."
+        },
+        {
+          "id": "ml48-q2",
+          "type": "multiple-choice",
+          "question": "Effective public comment usually…",
+          "options": [
+            "Reads unrelated material",
+            "States your name, issue, and a clear request in limited time",
+            "Lasts unlimited hours",
+            "Insults officials personally"
+          ],
+          "correctAnswer": "States your name, issue, and a clear request in limited time",
+          "explanation": "Respectful, focused comments get heard."
+        },
+        {
+          "id": "ml48-q3",
+          "type": "multiple-choice",
+          "question": "Why prepare written notes before public comment?",
+          "options": [
+            "Time limits and nerves make structure essential",
+            "Officials never listen",
+            "Only improv is allowed",
+            "Notes are banned"
+          ],
+          "correctAnswer": "Time limits and nerves make structure essential",
+          "explanation": "Prepared remarks respect the process and your message."
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "title": "Advocacy 101",
+      "subtitle": "Legislative Literacy",
+      "zone": "Capitol Cliffs",
+      "zoneEmoji": "📜",
+      "emoji": "💚",
+      "pathX": 50,
+      "points": 48,
+      "challenge": false,
+      "module": "Legislative Literacy",
+      "questions": [
+        {
+          "id": "ml49-q1",
+          "type": "multiple-choice",
+          "question": "Grants.gov primarily helps you find…",
+          "options": [
+            "Movie tickets",
+            "Local pizza coupons",
+            "Sports scores",
+            "Federal grant opportunities"
+          ],
+          "correctAnswer": "Federal grant opportunities",
+          "explanation": "Grants.gov is the federal grants portal."
+        },
+        {
+          "id": "ml49-q2",
+          "type": "multiple-choice",
+          "question": "A strong grant application aligns your project with…",
+          "options": [
+            "No budget information",
+            "The funder's stated priorities and eligibility rules",
+            "Random unrelated goals",
+            "Only personal hobbies"
+          ],
+          "correctAnswer": "The funder's stated priorities and eligibility rules",
+          "explanation": "Funders award projects that match their mission."
+        },
+        {
+          "id": "ml49-q3",
+          "type": "multiple-choice",
+          "question": "Why include a detailed budget in a funding proposal?",
+          "options": [
+            "Budgets are optional fiction",
+            "Numbers scare all reviewers",
+            "Only large cities need budgets",
+            "Funders need to see realistic costs and impact per dollar"
+          ],
+          "correctAnswer": "Funders need to see realistic costs and impact per dollar",
+          "explanation": "Budgets prove planning and accountability."
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "title": "Capitol Climb",
+      "subtitle": "Legislative Literacy",
+      "zone": "Capitol Cliffs",
+      "zoneEmoji": "📜",
+      "emoji": "🏆",
+      "pathX": 78,
+      "points": 50,
+      "challenge": false,
+      "module": "Legislative Literacy",
+      "questions": [
+        {
+          "id": "ml50-q1",
+          "type": "multiple-choice",
+          "question": "Youth-led programs seeking funding should…",
+          "options": [
+            "Partner with a qualified fiscal sponsor or organization when required",
+            "Ignore eligibility requirements",
+            "Submit blank forms",
+            "Hide all adult support always"
+          ],
+          "correctAnswer": "Partner with a qualified fiscal sponsor or organization when required",
+          "explanation": "Many grants require nonprofit status or fiscal sponsors."
+        },
+        {
+          "id": "ml50-q2",
+          "type": "multiple-choice",
+          "question": "Local government funding for youth may come through…",
+          "options": [
+            "Only lottery tickets sold at school",
+            "Private tips only",
+            "City budgets, county grants, and community benefit agreements",
+            "Foreign aid only"
+          ],
+          "correctAnswer": "City budgets, county grants, and community benefit agreements",
+          "explanation": "Cities and counties fund youth services through public budgets."
+        },
+        {
+          "id": "ml50-q3",
+          "type": "multiple-choice",
+          "question": "Professional outreach email to an official should…",
+          "options": [
+            "Include unrelated attachments",
+            "Be concise, respectful, and state a clear purpose",
+            "Send ten emails per hour",
+            "Use all caps and slang only"
+          ],
+          "correctAnswer": "Be concise, respectful, and state a clear purpose",
+          "explanation": "Clear, polite emails get better responses."
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "title": "Civic Action",
+      "subtitle": "Civic Engagement",
+      "zone": "Civic Commons",
+      "zoneEmoji": "🗳️",
+      "emoji": "🌟",
+      "pathX": 22,
+      "points": 50,
+      "challenge": false,
+      "module": "Civic Engagement",
+      "questions": [
+        {
+          "id": "ml51-q1",
+          "type": "multiple-choice",
+          "question": "When interviewing a community leader, you should…",
+          "options": [
+            "Never take notes",
+            "Prepare questions, record with permission, and listen actively",
+            "Argue throughout",
+            "Share their answers without credit"
+          ],
+          "correctAnswer": "Prepare questions, record with permission, and listen actively",
+          "explanation": "Prepared interviews respect time and produce usable quotes."
+        },
+        {
+          "id": "ml51-q2",
+          "type": "multiple-choice",
+          "question": "An elevator pitch for a civic project should include…",
+          "options": [
+            "Only jokes",
+            "Your entire life story",
+            "No clear ask",
+            "Problem, your idea, and a call to action in under a minute"
+          ],
+          "correctAnswer": "Problem, your idea, and a call to action in under a minute",
+          "explanation": "Short pitches hook listeners and invite next steps."
+        },
+        {
+          "id": "ml51-q3",
+          "type": "multiple-choice",
+          "question": "In civic groups, healthy conflict resolution starts with…",
+          "options": [
+            "Listening to understand all sides before proposing solutions",
+            "Public shaming",
+            "Talking over others",
+            "Quitting immediately"
+          ],
+          "correctAnswer": "Listening to understand all sides before proposing solutions",
+          "explanation": "Listening builds trust needed for compromise."
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "title": "Youth Voice",
+      "subtitle": "Civic Engagement",
+      "zone": "Civic Commons",
+      "zoneEmoji": "🗳️",
+      "emoji": "🎯",
+      "pathX": 28,
+      "points": 50,
+      "challenge": false,
+      "module": "Civic Engagement",
+      "questions": [
+        {
+          "id": "ml52-q1",
+          "type": "multiple-choice",
+          "question": "Why does the wellness module matter for civic leaders?",
+          "options": [
+            "Sustainable advocacy requires rest, boundaries, and stress tools",
+            "Wellness blocks all civic work",
+            "Burnout is a badge of honor",
+            "Only athletes need wellness"
+          ],
+          "correctAnswer": "Sustainable advocacy requires rest, boundaries, and stress tools",
+          "explanation": "Healthy advocates last longer and lead better."
+        },
+        {
+          "id": "ml52-q2",
+          "type": "multiple-choice",
+          "question": "California Civic Seal pathways often require…",
+          "options": [
+            "Paying a private fee only",
+            "Only perfect test scores",
+            "No community involvement",
+            "Demonstrated civic knowledge, skills, and real-world projects"
+          ],
+          "correctAnswer": "Demonstrated civic knowledge, skills, and real-world projects",
+          "explanation": "The seal recognizes applied civic learning."
+        },
+        {
+          "id": "ml52-q3",
+          "type": "multiple-choice",
+          "question": "When using AI for civic research, you should…",
+          "options": [
+            "Submit AI text as official law",
+            "Verify facts with primary sources and cite responsibly",
+            "Hide that you used tools",
+            "Trust AI without checking"
+          ],
+          "correctAnswer": "Verify facts with primary sources and cite responsibly",
+          "explanation": "AI assists research; humans verify civic facts."
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "title": "Meeting Ready",
+      "subtitle": "Civic Engagement",
+      "zone": "Civic Commons",
+      "zoneEmoji": "🗳️",
+      "emoji": "📋",
+      "pathX": 72,
+      "points": 50,
+      "challenge": false,
+      "module": "Civic Engagement",
+      "questions": [
+        {
+          "id": "ml53-q1",
+          "type": "multiple-choice",
+          "question": "CIVICAI QR codes help youth…",
+          "options": [
+            "Share vetted resources with their program and community",
+            "Skip citations",
+            "Replace all homework",
+            "Avoid reading"
+          ],
+          "correctAnswer": "Share vetted resources with their program and community",
+          "explanation": "QR tools spread curated civic resources."
+        },
+        {
+          "id": "ml53-q2",
+          "type": "multiple-choice",
+          "question": "Civic journaling supports learning by…",
+          "options": [
+            "Only writing fiction",
+            "Replacing all research",
+            "Connecting personal experience to policy and community issues",
+            "Avoiding reflection"
+          ],
+          "correctAnswer": "Connecting personal experience to policy and community issues",
+          "explanation": "Reflection deepens civic understanding."
+        },
+        {
+          "id": "ml53-q3",
+          "type": "multiple-choice",
+          "question": "Connecting LCAP, local government, and funding shows…",
+          "options": [
+            "Schools have no budgets",
+            "These topics never relate",
+            "How education, budgets, and policy affect youth daily life",
+            "Only adults need this knowledge"
+          ],
+          "correctAnswer": "How education, budgets, and policy affect youth daily life",
+          "explanation": "Integrated civic literacy sees systems working together."
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "title": "Petition Power",
+      "subtitle": "Civic Engagement",
+      "zone": "Civic Commons",
+      "zoneEmoji": "🗳️",
+      "emoji": "🤝",
+      "pathX": 68,
+      "points": 50,
+      "challenge": false,
+      "module": "Civic Engagement",
+      "questions": [
+        {
+          "id": "ml54-q1",
+          "type": "multiple-choice",
+          "question": "Why should you mirror keywords from a job posting in your resume as a high school civic leader?",
+          "options": [
+            "Keywords replace all experience",
+            "ATS and recruiters scan for role-specific terms",
+            "Postings never list requirements",
+            "Keywords are only for cover letters"
+          ],
+          "correctAnswer": "ATS and recruiters scan for role-specific terms",
+          "explanation": "Matching posting language helps pass ATS filters and show fit."
+        },
+        {
+          "id": "ml54-q2",
+          "type": "multiple-choice",
+          "question": "Which bullet style is strongest for a youth internship resume in a Pro Youth civic program?",
+          "options": [
+            "See attached",
+            "Led, coordinated, researched + measurable outcome",
+            "I think I am a hard worker",
+            "Responsible for stuff"
+          ],
+          "correctAnswer": "Led, coordinated, researched + measurable outcome",
+          "explanation": "Action verbs plus outcomes show impact clearly."
+        },
+        {
+          "id": "ml54-q3",
+          "type": "multiple-choice",
+          "question": "What is a common mistake when students use one resume for every application for Rancho Cordova youth?",
+          "options": [
+            "ATS rewards generic resumes",
+            "Employers prefer identical resumes",
+            "It ignores role-specific keywords and priorities",
+            "Formatting never matters"
+          ],
+          "correctAnswer": "It ignores role-specific keywords and priorities",
+          "explanation": "Tailoring shows you read the posting and match the role."
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "title": "Vote Matters",
+      "subtitle": "Civic Engagement",
+      "zone": "Civic Commons",
+      "zoneEmoji": "🗳️",
+      "emoji": "⚖️",
+      "pathX": 32,
+      "points": 52,
+      "challenge": false,
+      "module": "Civic Engagement",
+      "questions": [
+        {
+          "id": "ml55-q1",
+          "type": "multiple-choice",
+          "question": "How does Pro Youth and Families experience strengthen a civic resume?",
+          "options": [
+            "Volunteering never belongs on resumes",
+            "Only paid jobs count",
+            "Shows leadership, community work, and program skills employers value",
+            "It should be hidden"
+          ],
+          "correctAnswer": "Shows leadership, community work, and program skills employers value",
+          "explanation": "Youth program leadership is real professional experience."
+        },
+        {
+          "id": "ml55-q2",
+          "type": "multiple-choice",
+          "question": "When AI screens resumes, what still matters most after keywords as a high school civic leader?",
+          "options": [
+            "Bright colors only",
+            "Clear structure, honest claims, and readable formatting",
+            "Removing all dates",
+            "Long paragraphs without headings"
+          ],
+          "correctAnswer": "Clear structure, honest claims, and readable formatting",
+          "explanation": "Human reviewers still need clarity and credibility."
+        },
+        {
+          "id": "ml55-q3",
+          "type": "multiple-choice",
+          "question": "What is the main benefit of planned vs. actual time tracking in a Pro Youth civic program?",
+          "options": [
+            "Vlogs replace all planning",
+            "Planned time is always wrong",
+            "You learn how long tasks really take and adjust future plans",
+            "Actual time should be ignored"
+          ],
+          "correctAnswer": "You learn how long tasks really take and adjust future plans",
+          "explanation": "Comparing plan vs. reality builds realistic scheduling habits."
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "title": "Register Ready",
+      "subtitle": "Civic Engagement",
+      "zone": "Civic Commons",
+      "zoneEmoji": "🗳️",
+      "emoji": "🌉",
+      "pathX": 24,
+      "points": 52,
+      "challenge": false,
+      "module": "Civic Engagement",
+      "questions": [
+        {
+          "id": "ml56-q1",
+          "type": "multiple-choice",
+          "question": "Why does the time module ask you to film a vlog for Rancho Cordova youth?",
+          "options": [
+            "Vlogs replace homework",
+            "Narrating your day builds self-awareness about time use",
+            "Only influencers need time logs",
+            "Video is required for grades"
+          ],
+          "correctAnswer": "Narrating your day builds self-awareness about time use",
+          "explanation": "Speaking your plan aloud reinforces reflection."
+        },
+        {
+          "id": "ml56-q2",
+          "type": "multiple-choice",
+          "question": "What is a healthy response when a schedule repeatedly fails when preparing a policy project?",
+          "options": [
+            "Pivot: adjust blocks, ask for help, protect rest",
+            "Quit all activities forever",
+            "Add more tasks without sleep",
+            "Ignore the pattern"
+          ],
+          "correctAnswer": "Pivot: adjust blocks, ask for help, protect rest",
+          "explanation": "Pivoting is a core time-management skill."
+        },
+        {
+          "id": "ml56-q3",
+          "type": "multiple-choice",
+          "question": "How can program incentives support time management goals as a high school civic leader?",
+          "options": [
+            "They remove all deadlines",
+            "They reward consistent planning and reflection habits",
+            "Incentives replace personal goals",
+            "Only adults need schedules"
+          ],
+          "correctAnswer": "They reward consistent planning and reflection habits",
+          "explanation": "Positive reinforcement helps build routines."
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "title": "Local Impact",
+      "subtitle": "Civic Engagement",
+      "zone": "Civic Commons",
+      "zoneEmoji": "🗳️",
+      "emoji": "🏫",
+      "pathX": 58,
+      "points": 52,
+      "challenge": false,
+      "module": "Civic Engagement",
+      "questions": [
+        {
+          "id": "ml57-q1",
+          "type": "multiple-choice",
+          "question": "Which goal is SMART for a weekly schedule in a Pro Youth civic program?",
+          "options": [
+            "Study sometimes",
+            "Block 45 minutes Mon–Wed for policy research before dinner",
+            "Never plan",
+            "Do everything perfectly"
+          ],
+          "correctAnswer": "Block 45 minutes Mon–Wed for policy research before dinner",
+          "explanation": "SMART goals are specific, measurable, and time-bound."
+        },
+        {
+          "id": "ml57-q2",
+          "type": "multiple-choice",
+          "question": "Who typically approves zoning for new housing in your city for Rancho Cordova youth?",
+          "options": [
+            "Local city council / planning commission",
+            "The UN",
+            "The President alone",
+            "Your school principal"
+          ],
+          "correctAnswer": "Local city council / planning commission",
+          "explanation": "Zoning is a local land-use power."
+        },
+        {
+          "id": "ml57-q3",
+          "type": "multiple-choice",
+          "question": "Who issues driver's licenses in California when preparing a policy project?",
+          "options": [
+            "Federal post office",
+            "City mayor",
+            "State DMV",
+            "County library"
+          ],
+          "correctAnswer": "State DMV",
+          "explanation": "States operate motor vehicle departments."
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "title": "Engage Early",
+      "subtitle": "Civic Engagement",
+      "zone": "Civic Commons",
+      "zoneEmoji": "🗳️",
+      "emoji": "📣",
+      "pathX": 44,
+      "points": 52,
+      "challenge": false,
+      "module": "Civic Engagement",
+      "questions": [
+        {
+          "id": "ml58-q1",
+          "type": "multiple-choice",
+          "question": "Which level declares war under the U.S. Constitution as a high school civic leader?",
+          "options": [
+            "School board",
+            "Congress (federal legislative branch)",
+            "County sheriff",
+            "City council"
+          ],
+          "correctAnswer": "Congress (federal legislative branch)",
+          "explanation": "War powers belong to the federal legislature."
+        },
+        {
+          "id": "ml58-q2",
+          "type": "multiple-choice",
+          "question": "If a Rancho Cordova park needs repairs, who is the first level to contact?",
+          "options": [
+            "Supreme Court",
+            "State lottery",
+            "European Union",
+            "City of Rancho Cordova / local parks department"
+          ],
+          "correctAnswer": "City of Rancho Cordova / local parks department",
+          "explanation": "City parks are local government services."
+        },
+        {
+          "id": "ml58-q3",
+          "type": "multiple-choice",
+          "question": "A state education funding formula change affects your district. Who sets that formula for Rancho Cordova youth?",
+          "options": [
+            "State legislature and governor",
+            "Neighborhood HOA",
+            "Local fire chief",
+            "One teacher"
+          ],
+          "correctAnswer": "State legislature and governor",
+          "explanation": "State policy shapes district funding formulas."
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "title": "Community Duty",
+      "subtitle": "Civic Engagement",
+      "zone": "Civic Commons",
+      "zoneEmoji": "🗳️",
+      "emoji": "🧠",
+      "pathX": 62,
+      "points": 52,
+      "challenge": false,
+      "module": "Civic Engagement",
+      "questions": [
+        {
+          "id": "ml59-q1",
+          "type": "multiple-choice",
+          "question": "Which is the most formal source for city budget data when preparing a policy project?",
+          "options": [
+            "Anonymous forum post",
+            "Unverified group chat rumor",
+            "Random meme",
+            "Official city budget PDF on cityofranchocordova.org"
+          ],
+          "correctAnswer": "Official city budget PDF on cityofranchocordova.org",
+          "explanation": "Official government documents are formal primary sources."
+        },
+        {
+          "id": "ml59-q2",
+          "type": "multiple-choice",
+          "question": "Why include informal sources like community interviews as a high school civic leader?",
+          "options": [
+            "Only formal sources exist",
+            "They replace all statistics",
+            "Informal means false",
+            "They capture lived experience formal data may miss"
+          ],
+          "correctAnswer": "They capture lived experience formal data may miss",
+          "explanation": "Balanced research mixes formal and community voices."
+        },
+        {
+          "id": "ml59-q3",
+          "type": "multiple-choice",
+          "question": "When ranking sources, what matters most for civic research in a Pro Youth civic program?",
+          "options": [
+            "Only sources you agree with",
+            "Credibility, relevance, and who produced the information",
+            "How viral it is on social media",
+            "Longest article wins"
+          ],
+          "correctAnswer": "Credibility, relevance, and who produced the information",
+          "explanation": "Source evaluation is core research literacy."
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "title": "Civic Star",
+      "subtitle": "Civic Engagement",
+      "zone": "Civic Commons",
+      "zoneEmoji": "🗳️",
+      "emoji": "✨",
+      "pathX": 36,
+      "points": 54,
+      "challenge": false,
+      "module": "Civic Engagement",
+      "questions": [
+        {
+          "id": "ml60-q1",
+          "type": "multiple-choice",
+          "question": "A strong research plan for a local issue should…",
+          "options": [
+            "Avoid all government sites",
+            "Combine official data with community testimony",
+            "Use one blog post only",
+            "Ignore opposing views"
+          ],
+          "correctAnswer": "Combine official data with community testimony",
+          "explanation": "Balance strengthens credibility and nuance."
+        },
+        {
+          "id": "ml60-q2",
+          "type": "multiple-choice",
+          "question": "Researching youth programs in Rancho Cordova should start with…",
+          "options": [
+            "City, county, and school district official pages plus youth voices",
+            "No local sources",
+            "Only social media trends",
+            "Only national news"
+          ],
+          "correctAnswer": "City, county, and school district official pages plus youth voices",
+          "explanation": "Local civic research starts with local institutions."
+        },
+        {
+          "id": "ml60-q3",
+          "type": "multiple-choice",
+          "question": "What happens after a committee reviews a bill as a high school civic leader?",
+          "options": [
+            "It automatically becomes law",
+            "Only the governor writes it",
+            "It may go to the full chamber for debate and vote",
+            "It is deleted always"
+          ],
+          "correctAnswer": "It may go to the full chamber for debate and vote",
+          "explanation": "Committees filter bills before floor votes."
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "title": "LCAP Intro",
+      "subtitle": "Education & LCAP",
+      "zone": "School Summit",
+      "zoneEmoji": "🎓",
+      "emoji": "📄",
+      "pathX": 50,
+      "points": 54,
+      "challenge": false,
+      "module": "Education & LCAP",
+      "questions": [
+        {
+          "id": "ml61-q1",
+          "type": "multiple-choice",
+          "question": "What is a statute in a Pro Youth civic program?",
+          "options": [
+            "A resume section",
+            "A written law enacted by a legislature",
+            "A social media post",
+            "A school schedule"
+          ],
+          "correctAnswer": "A written law enacted by a legislature",
+          "explanation": "Statutes are formal laws on the books."
+        },
+        {
+          "id": "ml61-q2",
+          "type": "multiple-choice",
+          "question": "An amendment to a bill is…",
+          "options": [
+            "A type of tax",
+            "A park name",
+            "A final veto",
+            "A proposed change to the bill's text"
+          ],
+          "correctAnswer": "A proposed change to the bill's text",
+          "explanation": "Amendments modify legislation during the process."
+        },
+        {
+          "id": "ml61-q3",
+          "type": "multiple-choice",
+          "question": "Who is a stakeholder in a youth policy proposal when preparing a policy project?",
+          "options": [
+            "Only elected officials",
+            "Anyone affected — students, families, schools, city leaders",
+            "Only reporters",
+            "Only out-of-state visitors"
+          ],
+          "correctAnswer": "Anyone affected — students, families, schools, city leaders",
+          "explanation": "Stakeholders are groups impacted by a policy."
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "title": "LCAP Input",
+      "subtitle": "Education & LCAP",
+      "zone": "School Summit",
+      "zoneEmoji": "🎓",
+      "emoji": "⏰",
+      "pathX": 78,
+      "points": 54,
+      "challenge": false,
+      "module": "Education & LCAP",
+      "questions": [
+        {
+          "id": "ml62-q1",
+          "type": "multiple-choice",
+          "question": "Advocacy in civics means…",
+          "options": [
+            "Refusing to vote",
+            "Supporting a cause through research, speech, and organized action",
+            "Ignoring all laws",
+            "Only posting anonymously"
+          ],
+          "correctAnswer": "Supporting a cause through research, speech, and organized action",
+          "explanation": "Advocacy is organized support for community change."
+        },
+        {
+          "id": "ml62-q2",
+          "type": "multiple-choice",
+          "question": "Which is an example of civic action in a Pro Youth civic program?",
+          "options": [
+            "Spreading unverified rumors",
+            "Refusing all community contact",
+            "Speaking at a city council public comment session",
+            "Destroying public property"
+          ],
+          "correctAnswer": "Speaking at a city council public comment session",
+          "explanation": "Public comment is a core civic participation tool."
+        },
+        {
+          "id": "ml62-q3",
+          "type": "multiple-choice",
+          "question": "Besides voting, what is a civic responsibility for Rancho Cordova youth?",
+          "options": [
+            "Breaking laws you dislike",
+            "Staying informed and participating in community decisions",
+            "Only caring about national politics",
+            "Ignoring local news"
+          ],
+          "correctAnswer": "Staying informed and participating in community decisions",
+          "explanation": "Democracy needs informed, active citizens."
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "title": "Board Basics",
+      "subtitle": "Education & LCAP",
+      "zone": "School Summit",
+      "zoneEmoji": "🎓",
+      "emoji": "🏛️",
+      "pathX": 22,
+      "points": 54,
+      "challenge": false,
+      "module": "Education & LCAP",
+      "questions": [
+        {
+          "id": "ml63-q1",
+          "type": "multiple-choice",
+          "question": "How can youth engage before they can vote when preparing a policy project?",
+          "options": [
+            "Only share memes",
+            "Avoid all public spaces",
+            "Wait until 18 with no involvement",
+            "Volunteer, advocate, attend meetings, join student government"
+          ],
+          "correctAnswer": "Volunteer, advocate, attend meetings, join student government",
+          "explanation": "Youth voice matters before voting age."
+        },
+        {
+          "id": "ml63-q2",
+          "type": "multiple-choice",
+          "question": "A petition to local leaders should…",
+          "options": [
+            "Include false claims",
+            "Threaten officials",
+            "State a clear ask backed by community support",
+            "Use vague anger only"
+          ],
+          "correctAnswer": "State a clear ask backed by community support",
+          "explanation": "Effective petitions are specific and credible."
+        },
+        {
+          "id": "ml63-q3",
+          "type": "multiple-choice",
+          "question": "Why attend a local government meeting in a Pro Youth civic program?",
+          "options": [
+            "Meetings are only for entertainment",
+            "Decisions about parks, safety, and budgets happen there",
+            "Only adults may enter",
+            "Local government never listens"
+          ],
+          "correctAnswer": "Decisions about parks, safety, and budgets happen there",
+          "explanation": "Local meetings are where community policy is shaped."
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "title": "Funding Formula",
+      "subtitle": "Education & LCAP",
+      "zone": "School Summit",
+      "zoneEmoji": "🎓",
+      "emoji": "🔍",
+      "pathX": 28,
+      "points": 54,
+      "challenge": false,
+      "module": "Education & LCAP",
+      "questions": [
+        {
+          "id": "ml64-q1",
+          "type": "multiple-choice",
+          "question": "Why do local elections often have lower turnout but high impact for Rancho Cordova youth?",
+          "options": [
+            "Local offices directly affect schools, roads, and safety near you",
+            "Local ballots are fake",
+            "Local votes do not count",
+            "Only federal races matter"
+          ],
+          "correctAnswer": "Local offices directly affect schools, roads, and safety near you",
+          "explanation": "City and school board races hit daily life."
+        },
+        {
+          "id": "ml64-q2",
+          "type": "multiple-choice",
+          "question": "In California, eligible citizens register to vote through…",
+          "options": [
+            "Social media likes",
+            "Only by mail to another state",
+            "School cafeteria",
+            "Secretary of State / registertovote.ca.gov and county elections offices"
+          ],
+          "correctAnswer": "Secretary of State / registertovote.ca.gov and county elections offices",
+          "explanation": "California offers online and mail registration."
+        },
+        {
+          "id": "ml64-q3",
+          "type": "multiple-choice",
+          "question": "If you cannot vote yet, you can still…",
+          "options": [
+            "Only watch TV",
+            "Ignore all elections",
+            "Volunteer, educate peers, and advocate on issues",
+            "Do nothing civic-related"
+          ],
+          "correctAnswer": "Volunteer, educate peers, and advocate on issues",
+          "explanation": "Pre-voters shape civic culture and campaigns."
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "title": "Accountability",
+      "subtitle": "Education & LCAP",
+      "zone": "School Summit",
+      "zoneEmoji": "🎓",
+      "emoji": "📜",
+      "pathX": 72,
+      "points": 56,
+      "challenge": false,
+      "module": "Education & LCAP",
+      "questions": [
+        {
+          "id": "ml65-q1",
+          "type": "multiple-choice",
+          "question": "What does LCAP stand for in a Pro Youth civic program?",
+          "options": [
+            "Legal Civic Action Plan",
+            "Local Control and Accountability Plan",
+            "Local Classroom Activity Project",
+            "Long County Academic Program"
+          ],
+          "correctAnswer": "Local Control and Accountability Plan",
+          "explanation": "LCAP is California's district planning and accountability document."
+        },
+        {
+          "id": "ml65-q2",
+          "type": "multiple-choice",
+          "question": "Who adopts an LCAP for Rancho Cordova youth?",
+          "options": [
+            "One classroom teacher alone",
+            "The local school district governing board",
+            "The federal court",
+            "Private companies"
+          ],
+          "correctAnswer": "The local school district governing board",
+          "explanation": "School boards approve LCAPs after community input."
+        },
+        {
+          "id": "ml65-q3",
+          "type": "multiple-choice",
+          "question": "LCAP funding priorities must align with…",
+          "options": [
+            "Only sports teams",
+            "Out-of-state rules only",
+            "Random social media polls",
+            "State priority areas like student achievement and engagement"
+          ],
+          "correctAnswer": "State priority areas like student achievement and engagement",
+          "explanation": "California sets priority areas districts must address."
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "title": "Student Voice",
+      "subtitle": "Education & LCAP",
+      "zone": "School Summit",
+      "zoneEmoji": "🎓",
+      "emoji": "🗳️",
+      "pathX": 68,
+      "points": 56,
+      "challenge": false,
+      "module": "Education & LCAP",
+      "questions": [
+        {
+          "id": "ml66-q1",
+          "type": "multiple-choice",
+          "question": "Who represents your community on the school board as a high school civic leader?",
+          "options": [
+            "Elected school board members from your area",
+            "Store managers",
+            "Appointed celebrities only",
+            "Federal judges"
+          ],
+          "correctAnswer": "Elected school board members from your area",
+          "explanation": "School boards are typically elected locally."
+        },
+        {
+          "id": "ml66-q2",
+          "type": "multiple-choice",
+          "question": "How can students influence an LCAP in a Pro Youth civic program?",
+          "options": [
+            "Only superintendents may speak",
+            "Join LCAP meetings, surveys, and student advisory groups",
+            "LCAP is secret forever",
+            "Students never affected"
+          ],
+          "correctAnswer": "Join LCAP meetings, surveys, and student advisory groups",
+          "explanation": "Districts must gather stakeholder input including youth."
+        },
+        {
+          "id": "ml66-q3",
+          "type": "multiple-choice",
+          "question": "The accountability part of LCAP means…",
+          "options": [
+            "Grades are private forever",
+            "No one reviews district plans",
+            "Districts report progress on goals and spending",
+            "Only teachers are accountable"
+          ],
+          "correctAnswer": "Districts report progress on goals and spending",
+          "explanation": "LCAP requires transparent goals and outcomes."
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "title": "Edu Governance",
+      "subtitle": "Education & LCAP",
+      "zone": "School Summit",
+      "zoneEmoji": "🎓",
+      "emoji": "🎓",
+      "pathX": 32,
+      "points": 56,
+      "challenge": false,
+      "module": "Education & LCAP",
+      "questions": [
+        {
+          "id": "ml67-q1",
+          "type": "multiple-choice",
+          "question": "Policy differs from a program because policy…",
+          "options": [
+            "Never affects youth",
+            "Is always shorter than a tweet",
+            "Sets rules or goals; programs carry out specific services",
+            "Only exists at the federal level"
+          ],
+          "correctAnswer": "Sets rules or goals; programs carry out specific services",
+          "explanation": "Policy guides decisions; programs implement them."
+        },
+        {
+          "id": "ml67-q2",
+          "type": "multiple-choice",
+          "question": "A SMART policy project goal includes…",
+          "options": [
+            "Specific, measurable, achievable, relevant, time-bound targets",
+            "Only one person's opinion",
+            "No deadline ever",
+            "Vague hopes only"
+          ],
+          "correctAnswer": "Specific, measurable, achievable, relevant, time-bound targets",
+          "explanation": "SMART framing keeps projects actionable."
+        },
+        {
+          "id": "ml67-q3",
+          "type": "multiple-choice",
+          "question": "A needs assessment for a policy project should…",
+          "options": [
+            "Ignore affected groups",
+            "Use data and community voices to define the problem",
+            "Copy unrelated cities blindly",
+            "Assume the problem without evidence"
+          ],
+          "correctAnswer": "Use data and community voices to define the problem",
+          "explanation": "Needs assessments ground proposals in evidence."
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "title": "Priority Areas",
+      "subtitle": "Education & LCAP",
+      "zone": "School Summit",
+      "zoneEmoji": "🎓",
+      "emoji": "💰",
+      "pathX": 24,
+      "points": 56,
+      "challenge": false,
+      "module": "Education & LCAP",
+      "questions": [
+        {
+          "id": "ml68-q1",
+          "type": "multiple-choice",
+          "question": "Effective public comment usually…",
+          "options": [
+            "Insults officials personally",
+            "Reads unrelated material",
+            "States your name, issue, and a clear request in limited time",
+            "Lasts unlimited hours"
+          ],
+          "correctAnswer": "States your name, issue, and a clear request in limited time",
+          "explanation": "Respectful, focused comments get heard."
+        },
+        {
+          "id": "ml68-q2",
+          "type": "multiple-choice",
+          "question": "Why prepare written notes before public comment when preparing a policy project?",
+          "options": [
+            "Time limits and nerves make structure essential",
+            "Officials never listen",
+            "Only improv is allowed",
+            "Notes are banned"
+          ],
+          "correctAnswer": "Time limits and nerves make structure essential",
+          "explanation": "Prepared remarks respect the process and your message."
+        },
+        {
+          "id": "ml68-q3",
+          "type": "multiple-choice",
+          "question": "Grants.gov primarily helps you find…",
+          "options": [
+            "Local pizza coupons",
+            "Federal grant opportunities",
+            "Movie tickets",
+            "Sports scores"
+          ],
+          "correctAnswer": "Federal grant opportunities",
+          "explanation": "Grants.gov is the federal grants portal."
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "title": "District Dollars",
+      "subtitle": "Education & LCAP",
+      "zone": "School Summit",
+      "zoneEmoji": "🎓",
+      "emoji": "💚",
+      "pathX": 58,
+      "points": 56,
+      "challenge": false,
+      "module": "Education & LCAP",
+      "questions": [
+        {
+          "id": "ml69-q1",
+          "type": "multiple-choice",
+          "question": "A strong grant application aligns your project with…",
+          "options": [
+            "The funder's stated priorities and eligibility rules",
+            "Random unrelated goals",
+            "No budget information",
+            "Only personal hobbies"
+          ],
+          "correctAnswer": "The funder's stated priorities and eligibility rules",
+          "explanation": "Funders award projects that match their mission."
+        },
+        {
+          "id": "ml69-q2",
+          "type": "multiple-choice",
+          "question": "Why include a detailed budget in a funding proposal for Rancho Cordova youth?",
+          "options": [
+            "Numbers scare all reviewers",
+            "Budgets are optional fiction",
+            "Only large cities need budgets",
+            "Funders need to see realistic costs and impact per dollar"
+          ],
+          "correctAnswer": "Funders need to see realistic costs and impact per dollar",
+          "explanation": "Budgets prove planning and accountability."
+        },
+        {
+          "id": "ml69-q3",
+          "type": "multiple-choice",
+          "question": "Youth-led programs seeking funding should…",
+          "options": [
+            "Partner with a qualified fiscal sponsor or organization when required",
+            "Ignore eligibility requirements",
+            "Submit blank forms",
+            "Hide all adult support always"
+          ],
+          "correctAnswer": "Partner with a qualified fiscal sponsor or organization when required",
+          "explanation": "Many grants require nonprofit status or fiscal sponsors."
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "title": "School Summit",
+      "subtitle": "Education & LCAP",
+      "zone": "School Summit",
+      "zoneEmoji": "🎓",
+      "emoji": "🏆",
+      "pathX": 44,
+      "points": 58,
+      "challenge": false,
+      "module": "Education & LCAP",
+      "questions": [
+        {
+          "id": "ml70-q1",
+          "type": "multiple-choice",
+          "question": "Local government funding for youth may come through…",
+          "options": [
+            "Private tips only",
+            "Only lottery tickets sold at school",
+            "Foreign aid only",
+            "City budgets, county grants, and community benefit agreements"
+          ],
+          "correctAnswer": "City budgets, county grants, and community benefit agreements",
+          "explanation": "Cities and counties fund youth services through public budgets."
+        },
+        {
+          "id": "ml70-q2",
+          "type": "multiple-choice",
+          "question": "Professional outreach email to an official should…",
+          "options": [
+            "Be concise, respectful, and state a clear purpose",
+            "Use all caps and slang only",
+            "Include unrelated attachments",
+            "Send ten emails per hour"
+          ],
+          "correctAnswer": "Be concise, respectful, and state a clear purpose",
+          "explanation": "Clear, polite emails get better responses."
+        },
+        {
+          "id": "ml70-q3",
+          "type": "multiple-choice",
+          "question": "When interviewing a community leader, you should…",
+          "options": [
+            "Never take notes",
+            "Prepare questions, record with permission, and listen actively",
+            "Argue throughout",
+            "Share their answers without credit"
+          ],
+          "correctAnswer": "Prepare questions, record with permission, and listen actively",
+          "explanation": "Prepared interviews respect time and produce usable quotes."
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "title": "Grants.gov",
+      "subtitle": "Funding & Grants",
+      "zone": "Funding Falls",
+      "zoneEmoji": "💰",
+      "emoji": "🌟",
+      "pathX": 62,
+      "points": 58,
+      "challenge": false,
+      "module": "Funding & Grants",
+      "questions": [
+        {
+          "id": "ml71-q1",
+          "type": "multiple-choice",
+          "question": "An elevator pitch for a civic project should include…",
+          "options": [
+            "Problem, your idea, and a call to action in under a minute",
+            "Only jokes",
+            "Your entire life story",
+            "No clear ask"
+          ],
+          "correctAnswer": "Problem, your idea, and a call to action in under a minute",
+          "explanation": "Short pitches hook listeners and invite next steps."
+        },
+        {
+          "id": "ml71-q2",
+          "type": "multiple-choice",
+          "question": "In civic groups, healthy conflict resolution starts with…",
+          "options": [
+            "Talking over others",
+            "Listening to understand all sides before proposing solutions",
+            "Quitting immediately",
+            "Public shaming"
+          ],
+          "correctAnswer": "Listening to understand all sides before proposing solutions",
+          "explanation": "Listening builds trust needed for compromise."
+        },
+        {
+          "id": "ml71-q3",
+          "type": "multiple-choice",
+          "question": "Why does the wellness module matter for civic leaders in a Pro Youth civic program?",
+          "options": [
+            "Burnout is a badge of honor",
+            "Wellness blocks all civic work",
+            "Only athletes need wellness",
+            "Sustainable advocacy requires rest, boundaries, and stress tools"
+          ],
+          "correctAnswer": "Sustainable advocacy requires rest, boundaries, and stress tools",
+          "explanation": "Healthy advocates last longer and lead better."
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "title": "Eligibility",
+      "subtitle": "Funding & Grants",
+      "zone": "Funding Falls",
+      "zoneEmoji": "💰",
+      "emoji": "🎯",
+      "pathX": 36,
+      "points": 58,
+      "challenge": false,
+      "module": "Funding & Grants",
+      "questions": [
+        {
+          "id": "ml72-q1",
+          "type": "multiple-choice",
+          "question": "California Civic Seal pathways often require…",
+          "options": [
+            "Demonstrated civic knowledge, skills, and real-world projects",
+            "Only perfect test scores",
+            "No community involvement",
+            "Paying a private fee only"
+          ],
+          "correctAnswer": "Demonstrated civic knowledge, skills, and real-world projects",
+          "explanation": "The seal recognizes applied civic learning."
+        },
+        {
+          "id": "ml72-q2",
+          "type": "multiple-choice",
+          "question": "When using AI for civic research, you should…",
+          "options": [
+            "Verify facts with primary sources and cite responsibly",
+            "Submit AI text as official law",
+            "Trust AI without checking",
+            "Hide that you used tools"
+          ],
+          "correctAnswer": "Verify facts with primary sources and cite responsibly",
+          "explanation": "AI assists research; humans verify civic facts."
+        },
+        {
+          "id": "ml72-q3",
+          "type": "multiple-choice",
+          "question": "CIVICAI QR codes help youth…",
+          "options": [
+            "Skip citations",
+            "Share vetted resources with their program and community",
+            "Replace all homework",
+            "Avoid reading"
+          ],
+          "correctAnswer": "Share vetted resources with their program and community",
+          "explanation": "QR tools spread curated civic resources."
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "title": "Budget Build",
+      "subtitle": "Funding & Grants",
+      "zone": "Funding Falls",
+      "zoneEmoji": "💰",
+      "emoji": "📋",
+      "pathX": 50,
+      "points": 58,
+      "challenge": false,
+      "module": "Funding & Grants",
+      "questions": [
+        {
+          "id": "ml73-q1",
+          "type": "multiple-choice",
+          "question": "Civic journaling supports learning by…",
+          "options": [
+            "Avoiding reflection",
+            "Replacing all research",
+            "Connecting personal experience to policy and community issues",
+            "Only writing fiction"
+          ],
+          "correctAnswer": "Connecting personal experience to policy and community issues",
+          "explanation": "Reflection deepens civic understanding."
+        },
+        {
+          "id": "ml73-q2",
+          "type": "multiple-choice",
+          "question": "Connecting LCAP, local government, and funding shows…",
+          "options": [
+            "These topics never relate",
+            "Only adults need this knowledge",
+            "How education, budgets, and policy affect youth daily life",
+            "Schools have no budgets"
+          ],
+          "correctAnswer": "How education, budgets, and policy affect youth daily life",
+          "explanation": "Integrated civic literacy sees systems working together."
+        },
+        {
+          "id": "ml73-q3",
+          "type": "multiple-choice",
+          "question": "Why should you mirror keywords from a job posting in your resume when preparing a policy project?",
+          "options": [
+            "ATS and recruiters scan for role-specific terms",
+            "Keywords are only for cover letters",
+            "Postings never list requirements",
+            "Keywords replace all experience"
+          ],
+          "correctAnswer": "ATS and recruiters scan for role-specific terms",
+          "explanation": "Matching posting language helps pass ATS filters and show fit."
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "title": "Funder Fit",
+      "subtitle": "Funding & Grants",
+      "zone": "Funding Falls",
+      "zoneEmoji": "💰",
+      "emoji": "🤝",
+      "pathX": 78,
+      "points": 58,
+      "challenge": false,
+      "module": "Funding & Grants",
+      "questions": [
+        {
+          "id": "ml74-q1",
+          "type": "multiple-choice",
+          "question": "Which bullet style is strongest for a youth internship resume as a high school civic leader?",
+          "options": [
+            "Led, coordinated, researched + measurable outcome",
+            "See attached",
+            "Responsible for stuff",
+            "I think I am a hard worker"
+          ],
+          "correctAnswer": "Led, coordinated, researched + measurable outcome",
+          "explanation": "Action verbs plus outcomes show impact clearly."
+        },
+        {
+          "id": "ml74-q2",
+          "type": "multiple-choice",
+          "question": "What is a common mistake when students use one resume for every application in a Pro Youth civic program?",
+          "options": [
+            "Employers prefer identical resumes",
+            "It ignores role-specific keywords and priorities",
+            "ATS rewards generic resumes",
+            "Formatting never matters"
+          ],
+          "correctAnswer": "It ignores role-specific keywords and priorities",
+          "explanation": "Tailoring shows you read the posting and match the role."
+        },
+        {
+          "id": "ml74-q3",
+          "type": "multiple-choice",
+          "question": "How does Pro Youth and Families experience strengthen a civic resume?",
+          "options": [
+            "Volunteering never belongs on resumes",
+            "Only paid jobs count",
+            "It should be hidden",
+            "Shows leadership, community work, and program skills employers value"
+          ],
+          "correctAnswer": "Shows leadership, community work, and program skills employers value",
+          "explanation": "Youth program leadership is real professional experience."
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "title": "Youth Grants",
+      "subtitle": "Funding & Grants",
+      "zone": "Funding Falls",
+      "zoneEmoji": "💰",
+      "emoji": "⚖️",
+      "pathX": 22,
+      "points": 60,
+      "challenge": false,
+      "module": "Funding & Grants",
+      "questions": [
+        {
+          "id": "ml75-q1",
+          "type": "multiple-choice",
+          "question": "When AI screens resumes, what still matters most after keywords when preparing a policy project?",
+          "options": [
+            "Clear structure, honest claims, and readable formatting",
+            "Bright colors only",
+            "Removing all dates",
+            "Long paragraphs without headings"
+          ],
+          "correctAnswer": "Clear structure, honest claims, and readable formatting",
+          "explanation": "Human reviewers still need clarity and credibility."
+        },
+        {
+          "id": "ml75-q2",
+          "type": "multiple-choice",
+          "question": "What is the main benefit of planned vs. actual time tracking as a high school civic leader?",
+          "options": [
+            "You learn how long tasks really take and adjust future plans",
+            "Planned time is always wrong",
+            "Vlogs replace all planning",
+            "Actual time should be ignored"
+          ],
+          "correctAnswer": "You learn how long tasks really take and adjust future plans",
+          "explanation": "Comparing plan vs. reality builds realistic scheduling habits."
+        },
+        {
+          "id": "ml75-q3",
+          "type": "multiple-choice",
+          "question": "Why does the time module ask you to film a vlog in a Pro Youth civic program?",
+          "options": [
+            "Vlogs replace homework",
+            "Video is required for grades",
+            "Only influencers need time logs",
+            "Narrating your day builds self-awareness about time use"
+          ],
+          "correctAnswer": "Narrating your day builds self-awareness about time use",
+          "explanation": "Speaking your plan aloud reinforces reflection."
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "title": "Local Budgets",
+      "subtitle": "Funding & Grants",
+      "zone": "Funding Falls",
+      "zoneEmoji": "💰",
+      "emoji": "🌉",
+      "pathX": 28,
+      "points": 60,
+      "challenge": false,
+      "module": "Funding & Grants",
+      "questions": [
+        {
+          "id": "ml76-q1",
+          "type": "multiple-choice",
+          "question": "What is a healthy response when a schedule repeatedly fails for Rancho Cordova youth?",
+          "options": [
+            "Ignore the pattern",
+            "Add more tasks without sleep",
+            "Quit all activities forever",
+            "Pivot: adjust blocks, ask for help, protect rest"
+          ],
+          "correctAnswer": "Pivot: adjust blocks, ask for help, protect rest",
+          "explanation": "Pivoting is a core time-management skill."
+        },
+        {
+          "id": "ml76-q2",
+          "type": "multiple-choice",
+          "question": "How can program incentives support time management goals when preparing a policy project?",
+          "options": [
+            "They remove all deadlines",
+            "Incentives replace personal goals",
+            "Only adults need schedules",
+            "They reward consistent planning and reflection habits"
+          ],
+          "correctAnswer": "They reward consistent planning and reflection habits",
+          "explanation": "Positive reinforcement helps build routines."
+        },
+        {
+          "id": "ml76-q3",
+          "type": "multiple-choice",
+          "question": "Which goal is SMART for a weekly schedule as a high school civic leader?",
+          "options": [
+            "Study sometimes",
+            "Never plan",
+            "Block 45 minutes Mon–Wed for policy research before dinner",
+            "Do everything perfectly"
+          ],
+          "correctAnswer": "Block 45 minutes Mon–Wed for policy research before dinner",
+          "explanation": "SMART goals are specific, measurable, and time-bound."
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "title": "Write to Win",
+      "subtitle": "Funding & Grants",
+      "zone": "Funding Falls",
+      "zoneEmoji": "💰",
+      "emoji": "🏫",
+      "pathX": 72,
+      "points": 60,
+      "challenge": false,
+      "module": "Funding & Grants",
+      "questions": [
+        {
+          "id": "ml77-q1",
+          "type": "multiple-choice",
+          "question": "Who typically approves zoning for new housing in your city in a Pro Youth civic program?",
+          "options": [
+            "Your school principal",
+            "The President alone",
+            "Local city council / planning commission",
+            "The UN"
+          ],
+          "correctAnswer": "Local city council / planning commission",
+          "explanation": "Zoning is a local land-use power."
+        },
+        {
+          "id": "ml77-q2",
+          "type": "multiple-choice",
+          "question": "Who issues driver's licenses in California for Rancho Cordova youth?",
+          "options": [
+            "Federal post office",
+            "State DMV",
+            "City mayor",
+            "County library"
+          ],
+          "correctAnswer": "State DMV",
+          "explanation": "States operate motor vehicle departments."
+        },
+        {
+          "id": "ml77-q3",
+          "type": "multiple-choice",
+          "question": "Which level declares war under the U.S. Constitution when preparing a policy project?",
+          "options": [
+            "City council",
+            "Congress (federal legislative branch)",
+            "County sheriff",
+            "School board"
+          ],
+          "correctAnswer": "Congress (federal legislative branch)",
+          "explanation": "War powers belong to the federal legislature."
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "title": "Partnerships",
+      "subtitle": "Funding & Grants",
+      "zone": "Funding Falls",
+      "zoneEmoji": "💰",
+      "emoji": "📣",
+      "pathX": 68,
+      "points": 60,
+      "challenge": false,
+      "module": "Funding & Grants",
+      "questions": [
+        {
+          "id": "ml78-q1",
+          "type": "multiple-choice",
+          "question": "If a Rancho Cordova park needs repairs, who is the first level to contact?",
+          "options": [
+            "City of Rancho Cordova / local parks department",
+            "State lottery",
+            "European Union",
+            "Supreme Court"
+          ],
+          "correctAnswer": "City of Rancho Cordova / local parks department",
+          "explanation": "City parks are local government services."
+        },
+        {
+          "id": "ml78-q2",
+          "type": "multiple-choice",
+          "question": "A state education funding formula change affects your district. Who sets that formula in a Pro Youth civic program?",
+          "options": [
+            "Neighborhood HOA",
+            "Local fire chief",
+            "State legislature and governor",
+            "One teacher"
+          ],
+          "correctAnswer": "State legislature and governor",
+          "explanation": "State policy shapes district funding formulas."
+        },
+        {
+          "id": "ml78-q3",
+          "type": "multiple-choice",
+          "question": "Which is the most formal source for city budget data for Rancho Cordova youth?",
+          "options": [
+            "Official city budget PDF on cityofranchocordova.org",
+            "Anonymous forum post",
+            "Random meme",
+            "Unverified group chat rumor"
+          ],
+          "correctAnswer": "Official city budget PDF on cityofranchocordova.org",
+          "explanation": "Official government documents are formal primary sources."
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "title": "Report Back",
+      "subtitle": "Funding & Grants",
+      "zone": "Funding Falls",
+      "zoneEmoji": "💰",
+      "emoji": "🧠",
+      "pathX": 32,
+      "points": 60,
+      "challenge": false,
+      "module": "Funding & Grants",
+      "questions": [
+        {
+          "id": "ml79-q1",
+          "type": "multiple-choice",
+          "question": "Why include informal sources like community interviews when preparing a policy project?",
+          "options": [
+            "Only formal sources exist",
+            "They capture lived experience formal data may miss",
+            "Informal means false",
+            "They replace all statistics"
+          ],
+          "correctAnswer": "They capture lived experience formal data may miss",
+          "explanation": "Balanced research mixes formal and community voices."
+        },
+        {
+          "id": "ml79-q2",
+          "type": "multiple-choice",
+          "question": "When ranking sources, what matters most for civic research as a high school civic leader?",
+          "options": [
+            "How viral it is on social media",
+            "Longest article wins",
+            "Only sources you agree with",
+            "Credibility, relevance, and who produced the information"
+          ],
+          "correctAnswer": "Credibility, relevance, and who produced the information",
+          "explanation": "Source evaluation is core research literacy."
+        },
+        {
+          "id": "ml79-q3",
+          "type": "multiple-choice",
+          "question": "A strong research plan for a local issue should…",
+          "options": [
+            "Use one blog post only",
+            "Ignore opposing views",
+            "Combine official data with community testimony",
+            "Avoid all government sites"
+          ],
+          "correctAnswer": "Combine official data with community testimony",
+          "explanation": "Balance strengthens credibility and nuance."
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "title": "Funding Flow",
+      "subtitle": "Funding & Grants",
+      "zone": "Funding Falls",
+      "zoneEmoji": "💰",
+      "emoji": "✨",
+      "pathX": 24,
+      "points": 62,
+      "challenge": false,
+      "module": "Funding & Grants",
+      "questions": [
+        {
+          "id": "ml80-q1",
+          "type": "multiple-choice",
+          "question": "Researching youth programs in Rancho Cordova should start with…",
+          "options": [
+            "Only social media trends",
+            "No local sources",
+            "City, county, and school district official pages plus youth voices",
+            "Only national news"
+          ],
+          "correctAnswer": "City, county, and school district official pages plus youth voices",
+          "explanation": "Local civic research starts with local institutions."
+        },
+        {
+          "id": "ml80-q2",
+          "type": "multiple-choice",
+          "question": "What happens after a committee reviews a bill when preparing a policy project?",
+          "options": [
+            "Only the governor writes it",
+            "It is deleted always",
+            "It automatically becomes law",
+            "It may go to the full chamber for debate and vote"
+          ],
+          "correctAnswer": "It may go to the full chamber for debate and vote",
+          "explanation": "Committees filter bills before floor votes."
+        },
+        {
+          "id": "ml80-q3",
+          "type": "multiple-choice",
+          "question": "What is a statute as a high school civic leader?",
+          "options": [
+            "A written law enacted by a legislature",
+            "A school schedule",
+            "A social media post",
+            "A resume section"
+          ],
+          "correctAnswer": "A written law enacted by a legislature",
+          "explanation": "Statutes are formal laws on the books."
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "title": "Wellness Wheel",
+      "subtitle": "Wellness & Outreach",
+      "zone": "Wellness Way",
+      "zoneEmoji": "💚",
+      "emoji": "📄",
+      "pathX": 58,
+      "points": 62,
+      "challenge": false,
+      "module": "Wellness & Outreach",
+      "questions": [
+        {
+          "id": "ml81-q1",
+          "type": "multiple-choice",
+          "question": "An amendment to a bill is…",
+          "options": [
+            "A proposed change to the bill's text",
+            "A park name",
+            "A final veto",
+            "A type of tax"
+          ],
+          "correctAnswer": "A proposed change to the bill's text",
+          "explanation": "Amendments modify legislation during the process."
+        },
+        {
+          "id": "ml81-q2",
+          "type": "multiple-choice",
+          "question": "Who is a stakeholder in a youth policy proposal for Rancho Cordova youth?",
+          "options": [
+            "Only reporters",
+            "Anyone affected — students, families, schools, city leaders",
+            "Only elected officials",
+            "Only out-of-state visitors"
+          ],
+          "correctAnswer": "Anyone affected — students, families, schools, city leaders",
+          "explanation": "Stakeholders are groups impacted by a policy."
+        },
+        {
+          "id": "ml81-q3",
+          "type": "multiple-choice",
+          "question": "Advocacy in civics means…",
+          "options": [
+            "Supporting a cause through research, speech, and organized action",
+            "Refusing to vote",
+            "Ignoring all laws",
+            "Only posting anonymously"
+          ],
+          "correctAnswer": "Supporting a cause through research, speech, and organized action",
+          "explanation": "Advocacy is organized support for community change."
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "title": "Stress Tools",
+      "subtitle": "Wellness & Outreach",
+      "zone": "Wellness Way",
+      "zoneEmoji": "💚",
+      "emoji": "⏰",
+      "pathX": 44,
+      "points": 62,
+      "challenge": false,
+      "module": "Wellness & Outreach",
+      "questions": [
+        {
+          "id": "ml82-q1",
+          "type": "multiple-choice",
+          "question": "Which is an example of civic action as a high school civic leader?",
+          "options": [
+            "Spreading unverified rumors",
+            "Speaking at a city council public comment session",
+            "Destroying public property",
+            "Refusing all community contact"
+          ],
+          "correctAnswer": "Speaking at a city council public comment session",
+          "explanation": "Public comment is a core civic participation tool."
+        },
+        {
+          "id": "ml82-q2",
+          "type": "multiple-choice",
+          "question": "Besides voting, what is a civic responsibility in a Pro Youth civic program?",
+          "options": [
+            "Ignoring local news",
+            "Staying informed and participating in community decisions",
+            "Only caring about national politics",
+            "Breaking laws you dislike"
+          ],
+          "correctAnswer": "Staying informed and participating in community decisions",
+          "explanation": "Democracy needs informed, active citizens."
+        },
+        {
+          "id": "ml82-q3",
+          "type": "multiple-choice",
+          "question": "How can youth engage before they can vote for Rancho Cordova youth?",
+          "options": [
+            "Only share memes",
+            "Avoid all public spaces",
+            "Volunteer, advocate, attend meetings, join student government",
+            "Wait until 18 with no involvement"
+          ],
+          "correctAnswer": "Volunteer, advocate, attend meetings, join student government",
+          "explanation": "Youth voice matters before voting age."
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "title": "Outreach Email",
+      "subtitle": "Wellness & Outreach",
+      "zone": "Wellness Way",
+      "zoneEmoji": "💚",
+      "emoji": "🏛️",
+      "pathX": 62,
+      "points": 62,
+      "challenge": false,
+      "module": "Wellness & Outreach",
+      "questions": [
+        {
+          "id": "ml83-q1",
+          "type": "multiple-choice",
+          "question": "A petition to local leaders should…",
+          "options": [
+            "Threaten officials",
+            "Include false claims",
+            "State a clear ask backed by community support",
+            "Use vague anger only"
+          ],
+          "correctAnswer": "State a clear ask backed by community support",
+          "explanation": "Effective petitions are specific and credible."
+        },
+        {
+          "id": "ml83-q2",
+          "type": "multiple-choice",
+          "question": "Why attend a local government meeting as a high school civic leader?",
+          "options": [
+            "Meetings are only for entertainment",
+            "Local government never listens",
+            "Decisions about parks, safety, and budgets happen there",
+            "Only adults may enter"
+          ],
+          "correctAnswer": "Decisions about parks, safety, and budgets happen there",
+          "explanation": "Local meetings are where community policy is shaped."
+        },
+        {
+          "id": "ml83-q3",
+          "type": "multiple-choice",
+          "question": "Why do local elections often have lower turnout but high impact in a Pro Youth civic program?",
+          "options": [
+            "Local ballots are fake",
+            "Local votes do not count",
+            "Local offices directly affect schools, roads, and safety near you",
+            "Only federal races matter"
+          ],
+          "correctAnswer": "Local offices directly affect schools, roads, and safety near you",
+          "explanation": "City and school board races hit daily life."
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "title": "Leader Interview",
+      "subtitle": "Wellness & Outreach",
+      "zone": "Wellness Way",
+      "zoneEmoji": "💚",
+      "emoji": "🔍",
+      "pathX": 36,
+      "points": 62,
+      "challenge": false,
+      "module": "Wellness & Outreach",
+      "questions": [
+        {
+          "id": "ml84-q1",
+          "type": "multiple-choice",
+          "question": "In California, eligible citizens register to vote through…",
+          "options": [
+            "Only by mail to another state",
+            "Secretary of State / registertovote.ca.gov and county elections offices",
+            "School cafeteria",
+            "Social media likes"
+          ],
+          "correctAnswer": "Secretary of State / registertovote.ca.gov and county elections offices",
+          "explanation": "California offers online and mail registration."
+        },
+        {
+          "id": "ml84-q2",
+          "type": "multiple-choice",
+          "question": "If you cannot vote yet, you can still…",
+          "options": [
+            "Only watch TV",
+            "Volunteer, educate peers, and advocate on issues",
+            "Do nothing civic-related",
+            "Ignore all elections"
+          ],
+          "correctAnswer": "Volunteer, educate peers, and advocate on issues",
+          "explanation": "Pre-voters shape civic culture and campaigns."
+        },
+        {
+          "id": "ml84-q3",
+          "type": "multiple-choice",
+          "question": "What does LCAP stand for as a high school civic leader?",
+          "options": [
+            "Legal Civic Action Plan",
+            "Local Control and Accountability Plan",
+            "Long County Academic Program",
+            "Local Classroom Activity Project"
+          ],
+          "correctAnswer": "Local Control and Accountability Plan",
+          "explanation": "LCAP is California's district planning and accountability document."
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "title": "Elevator Pitch",
+      "subtitle": "Wellness & Outreach",
+      "zone": "Wellness Way",
+      "zoneEmoji": "💚",
+      "emoji": "📜",
+      "pathX": 50,
+      "points": 64,
+      "challenge": false,
+      "module": "Wellness & Outreach",
+      "questions": [
+        {
+          "id": "ml85-q1",
+          "type": "multiple-choice",
+          "question": "Who adopts an LCAP in a Pro Youth civic program?",
+          "options": [
+            "Private companies",
+            "The federal court",
+            "The local school district governing board",
+            "One classroom teacher alone"
+          ],
+          "correctAnswer": "The local school district governing board",
+          "explanation": "School boards approve LCAPs after community input."
+        },
+        {
+          "id": "ml85-q2",
+          "type": "multiple-choice",
+          "question": "LCAP funding priorities must align with…",
+          "options": [
+            "Only sports teams",
+            "State priority areas like student achievement and engagement",
+            "Out-of-state rules only",
+            "Random social media polls"
+          ],
+          "correctAnswer": "State priority areas like student achievement and engagement",
+          "explanation": "California sets priority areas districts must address."
+        },
+        {
+          "id": "ml85-q3",
+          "type": "multiple-choice",
+          "question": "Who represents your community on the school board when preparing a policy project?",
+          "options": [
+            "Store managers",
+            "Elected school board members from your area",
+            "Federal judges",
+            "Appointed celebrities only"
+          ],
+          "correctAnswer": "Elected school board members from your area",
+          "explanation": "School boards are typically elected locally."
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "title": "Conflict Calm",
+      "subtitle": "Wellness & Outreach",
+      "zone": "Wellness Way",
+      "zoneEmoji": "💚",
+      "emoji": "🗳️",
+      "pathX": 78,
+      "points": 64,
+      "challenge": false,
+      "module": "Wellness & Outreach",
+      "questions": [
+        {
+          "id": "ml86-q1",
+          "type": "multiple-choice",
+          "question": "How can students influence an LCAP as a high school civic leader?",
+          "options": [
+            "Students never affected",
+            "LCAP is secret forever",
+            "Join LCAP meetings, surveys, and student advisory groups",
+            "Only superintendents may speak"
+          ],
+          "correctAnswer": "Join LCAP meetings, surveys, and student advisory groups",
+          "explanation": "Districts must gather stakeholder input including youth."
+        },
+        {
+          "id": "ml86-q2",
+          "type": "multiple-choice",
+          "question": "The accountability part of LCAP means…",
+          "options": [
+            "Only teachers are accountable",
+            "Districts report progress on goals and spending",
+            "No one reviews district plans",
+            "Grades are private forever"
+          ],
+          "correctAnswer": "Districts report progress on goals and spending",
+          "explanation": "LCAP requires transparent goals and outcomes."
+        },
+        {
+          "id": "ml86-q3",
+          "type": "multiple-choice",
+          "question": "Policy differs from a program because policy…",
+          "options": [
+            "Is always shorter than a tweet",
+            "Sets rules or goals; programs carry out specific services",
+            "Only exists at the federal level",
+            "Never affects youth"
+          ],
+          "correctAnswer": "Sets rules or goals; programs carry out specific services",
+          "explanation": "Policy guides decisions; programs implement them."
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "title": "Communication",
+      "subtitle": "Wellness & Outreach",
+      "zone": "Wellness Way",
+      "zoneEmoji": "💚",
+      "emoji": "🎓",
+      "pathX": 22,
+      "points": 64,
+      "challenge": false,
+      "module": "Wellness & Outreach",
+      "questions": [
+        {
+          "id": "ml87-q1",
+          "type": "multiple-choice",
+          "question": "A SMART policy project goal includes…",
+          "options": [
+            "Only one person's opinion",
+            "Vague hopes only",
+            "No deadline ever",
+            "Specific, measurable, achievable, relevant, time-bound targets"
+          ],
+          "correctAnswer": "Specific, measurable, achievable, relevant, time-bound targets",
+          "explanation": "SMART framing keeps projects actionable."
+        },
+        {
+          "id": "ml87-q2",
+          "type": "multiple-choice",
+          "question": "A needs assessment for a policy project should…",
+          "options": [
+            "Assume the problem without evidence",
+            "Ignore affected groups",
+            "Use data and community voices to define the problem",
+            "Copy unrelated cities blindly"
+          ],
+          "correctAnswer": "Use data and community voices to define the problem",
+          "explanation": "Needs assessments ground proposals in evidence."
+        },
+        {
+          "id": "ml87-q3",
+          "type": "multiple-choice",
+          "question": "Effective public comment usually…",
+          "options": [
+            "Insults officials personally",
+            "States your name, issue, and a clear request in limited time",
+            "Reads unrelated material",
+            "Lasts unlimited hours"
+          ],
+          "correctAnswer": "States your name, issue, and a clear request in limited time",
+          "explanation": "Respectful, focused comments get heard."
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "title": "Boundaries",
+      "subtitle": "Wellness & Outreach",
+      "zone": "Wellness Way",
+      "zoneEmoji": "💚",
+      "emoji": "💰",
+      "pathX": 28,
+      "points": 64,
+      "challenge": false,
+      "module": "Wellness & Outreach",
+      "questions": [
+        {
+          "id": "ml88-q1",
+          "type": "multiple-choice",
+          "question": "Why prepare written notes before public comment for Rancho Cordova youth?",
+          "options": [
+            "Time limits and nerves make structure essential",
+            "Officials never listen",
+            "Only improv is allowed",
+            "Notes are banned"
+          ],
+          "correctAnswer": "Time limits and nerves make structure essential",
+          "explanation": "Prepared remarks respect the process and your message."
+        },
+        {
+          "id": "ml88-q2",
+          "type": "multiple-choice",
+          "question": "Grants.gov primarily helps you find…",
+          "options": [
+            "Local pizza coupons",
+            "Movie tickets",
+            "Federal grant opportunities",
+            "Sports scores"
+          ],
+          "correctAnswer": "Federal grant opportunities",
+          "explanation": "Grants.gov is the federal grants portal."
+        },
+        {
+          "id": "ml88-q3",
+          "type": "multiple-choice",
+          "question": "A strong grant application aligns your project with…",
+          "options": [
+            "Only personal hobbies",
+            "No budget information",
+            "The funder's stated priorities and eligibility rules",
+            "Random unrelated goals"
+          ],
+          "correctAnswer": "The funder's stated priorities and eligibility rules",
+          "explanation": "Funders award projects that match their mission."
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "title": "Team Care",
+      "subtitle": "Wellness & Outreach",
+      "zone": "Wellness Way",
+      "zoneEmoji": "💚",
+      "emoji": "💚",
+      "pathX": 72,
+      "points": 64,
+      "challenge": false,
+      "module": "Wellness & Outreach",
+      "questions": [
+        {
+          "id": "ml89-q1",
+          "type": "multiple-choice",
+          "question": "Why include a detailed budget in a funding proposal in a Pro Youth civic program?",
+          "options": [
+            "Budgets are optional fiction",
+            "Funders need to see realistic costs and impact per dollar",
+            "Numbers scare all reviewers",
+            "Only large cities need budgets"
+          ],
+          "correctAnswer": "Funders need to see realistic costs and impact per dollar",
+          "explanation": "Budgets prove planning and accountability."
+        },
+        {
+          "id": "ml89-q2",
+          "type": "multiple-choice",
+          "question": "Youth-led programs seeking funding should…",
+          "options": [
+            "Hide all adult support always",
+            "Partner with a qualified fiscal sponsor or organization when required",
+            "Submit blank forms",
+            "Ignore eligibility requirements"
+          ],
+          "correctAnswer": "Partner with a qualified fiscal sponsor or organization when required",
+          "explanation": "Many grants require nonprofit status or fiscal sponsors."
+        },
+        {
+          "id": "ml89-q3",
+          "type": "multiple-choice",
+          "question": "Local government funding for youth may come through…",
+          "options": [
+            "City budgets, county grants, and community benefit agreements",
+            "Only lottery tickets sold at school",
+            "Private tips only",
+            "Foreign aid only"
+          ],
+          "correctAnswer": "City budgets, county grants, and community benefit agreements",
+          "explanation": "Cities and counties fund youth services through public budgets."
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "title": "Wellness Win",
+      "subtitle": "Wellness & Outreach",
+      "zone": "Wellness Way",
+      "zoneEmoji": "💚",
+      "emoji": "🏆",
+      "pathX": 68,
+      "points": 66,
+      "challenge": false,
+      "module": "Wellness & Outreach",
+      "questions": [
+        {
+          "id": "ml90-q1",
+          "type": "multiple-choice",
+          "question": "Professional outreach email to an official should…",
+          "options": [
+            "Be concise, respectful, and state a clear purpose",
+            "Include unrelated attachments",
+            "Use all caps and slang only",
+            "Send ten emails per hour"
+          ],
+          "correctAnswer": "Be concise, respectful, and state a clear purpose",
+          "explanation": "Clear, polite emails get better responses."
+        },
+        {
+          "id": "ml90-q2",
+          "type": "multiple-choice",
+          "question": "When interviewing a community leader, you should…",
+          "options": [
+            "Share their answers without credit",
+            "Argue throughout",
+            "Prepare questions, record with permission, and listen actively",
+            "Never take notes"
+          ],
+          "correctAnswer": "Prepare questions, record with permission, and listen actively",
+          "explanation": "Prepared interviews respect time and produce usable quotes."
+        },
+        {
+          "id": "ml90-q3",
+          "type": "multiple-choice",
+          "question": "An elevator pitch for a civic project should include…",
+          "options": [
+            "Only jokes",
+            "Your entire life story",
+            "Problem, your idea, and a call to action in under a minute",
+            "No clear ask"
+          ],
+          "correctAnswer": "Problem, your idea, and a call to action in under a minute",
+          "explanation": "Short pitches hook listeners and invite next steps."
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "title": "Civic Seal",
+      "subtitle": "Civic Mastery",
+      "zone": "Democracy Peak",
+      "zoneEmoji": "🏆",
+      "emoji": "🌟",
+      "pathX": 32,
+      "points": 66,
+      "challenge": true,
+      "module": "Civic Mastery",
+      "questions": [
+        {
+          "id": "ml91-q1",
+          "type": "multiple-choice",
+          "question": "In civic groups, healthy conflict resolution starts with…",
+          "options": [
+            "Listening to understand all sides before proposing solutions",
+            "Quitting immediately",
+            "Talking over others",
+            "Public shaming"
+          ],
+          "correctAnswer": "Listening to understand all sides before proposing solutions",
+          "explanation": "Listening builds trust needed for compromise."
+        },
+        {
+          "id": "ml91-q2",
+          "type": "multiple-choice",
+          "question": "Why does the wellness module matter for civic leaders as a high school civic leader?",
+          "options": [
+            "Only athletes need wellness",
+            "Wellness blocks all civic work",
+            "Burnout is a badge of honor",
+            "Sustainable advocacy requires rest, boundaries, and stress tools"
+          ],
+          "correctAnswer": "Sustainable advocacy requires rest, boundaries, and stress tools",
+          "explanation": "Healthy advocates last longer and lead better."
+        },
+        {
+          "id": "ml91-q3",
+          "type": "multiple-choice",
+          "question": "California Civic Seal pathways often require…",
+          "options": [
+            "Paying a private fee only",
+            "Only perfect test scores",
+            "No community involvement",
+            "Demonstrated civic knowledge, skills, and real-world projects"
+          ],
+          "correctAnswer": "Demonstrated civic knowledge, skills, and real-world projects",
+          "explanation": "The seal recognizes applied civic learning."
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "title": "AI Verify",
+      "subtitle": "Civic Mastery",
+      "zone": "Democracy Peak",
+      "zoneEmoji": "🏆",
+      "emoji": "🎯",
+      "pathX": 24,
+      "points": 66,
+      "challenge": true,
+      "module": "Civic Mastery",
+      "questions": [
+        {
+          "id": "ml92-q1",
+          "type": "multiple-choice",
+          "question": "When using AI for civic research, you should…",
+          "options": [
+            "Submit AI text as official law",
+            "Hide that you used tools",
+            "Verify facts with primary sources and cite responsibly",
+            "Trust AI without checking"
+          ],
+          "correctAnswer": "Verify facts with primary sources and cite responsibly",
+          "explanation": "AI assists research; humans verify civic facts."
+        },
+        {
+          "id": "ml92-q2",
+          "type": "multiple-choice",
+          "question": "CIVICAI QR codes help youth…",
+          "options": [
+            "Replace all homework",
+            "Avoid reading",
+            "Skip citations",
+            "Share vetted resources with their program and community"
+          ],
+          "correctAnswer": "Share vetted resources with their program and community",
+          "explanation": "QR tools spread curated civic resources."
+        },
+        {
+          "id": "ml92-q3",
+          "type": "multiple-choice",
+          "question": "Civic journaling supports learning by…",
+          "options": [
+            "Avoiding reflection",
+            "Replacing all research",
+            "Only writing fiction",
+            "Connecting personal experience to policy and community issues"
+          ],
+          "correctAnswer": "Connecting personal experience to policy and community issues",
+          "explanation": "Reflection deepens civic understanding."
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "title": "QR Share",
+      "subtitle": "Civic Mastery",
+      "zone": "Democracy Peak",
+      "zoneEmoji": "🏆",
+      "emoji": "📋",
+      "pathX": 58,
+      "points": 66,
+      "challenge": true,
+      "module": "Civic Mastery",
+      "questions": [
+        {
+          "id": "ml93-q1",
+          "type": "multiple-choice",
+          "question": "Connecting LCAP, local government, and funding shows…",
+          "options": [
+            "These topics never relate",
+            "Schools have no budgets",
+            "Only adults need this knowledge",
+            "How education, budgets, and policy affect youth daily life"
+          ],
+          "correctAnswer": "How education, budgets, and policy affect youth daily life",
+          "explanation": "Integrated civic literacy sees systems working together."
+        },
+        {
+          "id": "ml93-q2",
+          "type": "multiple-choice",
+          "question": "Why should you mirror keywords from a job posting in your resume for Rancho Cordova youth?",
+          "options": [
+            "ATS and recruiters scan for role-specific terms",
+            "Postings never list requirements",
+            "Keywords are only for cover letters",
+            "Keywords replace all experience"
+          ],
+          "correctAnswer": "ATS and recruiters scan for role-specific terms",
+          "explanation": "Matching posting language helps pass ATS filters and show fit."
+        },
+        {
+          "id": "ml93-q3",
+          "type": "multiple-choice",
+          "question": "Which bullet style is strongest for a youth internship resume when preparing a policy project?",
+          "options": [
+            "I think I am a hard worker",
+            "See attached",
+            "Responsible for stuff",
+            "Led, coordinated, researched + measurable outcome"
+          ],
+          "correctAnswer": "Led, coordinated, researched + measurable outcome",
+          "explanation": "Action verbs plus outcomes show impact clearly."
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "title": "Journal Link",
+      "subtitle": "Civic Mastery",
+      "zone": "Democracy Peak",
+      "zoneEmoji": "🏆",
+      "emoji": "🤝",
+      "pathX": 44,
+      "points": 66,
+      "challenge": true,
+      "module": "Civic Mastery",
+      "questions": [
+        {
+          "id": "ml94-q1",
+          "type": "multiple-choice",
+          "question": "What is a common mistake when students use one resume for every application as a high school civic leader?",
+          "options": [
+            "Formatting never matters",
+            "ATS rewards generic resumes",
+            "It ignores role-specific keywords and priorities",
+            "Employers prefer identical resumes"
+          ],
+          "correctAnswer": "It ignores role-specific keywords and priorities",
+          "explanation": "Tailoring shows you read the posting and match the role."
+        },
+        {
+          "id": "ml94-q2",
+          "type": "multiple-choice",
+          "question": "How does Pro Youth and Families experience strengthen a civic resume?",
+          "options": [
+            "Shows leadership, community work, and program skills employers value",
+            "Volunteering never belongs on resumes",
+            "It should be hidden",
+            "Only paid jobs count"
+          ],
+          "correctAnswer": "Shows leadership, community work, and program skills employers value",
+          "explanation": "Youth program leadership is real professional experience."
+        },
+        {
+          "id": "ml94-q3",
+          "type": "multiple-choice",
+          "question": "When AI screens resumes, what still matters most after keywords for Rancho Cordova youth?",
+          "options": [
+            "Long paragraphs without headings",
+            "Removing all dates",
+            "Bright colors only",
+            "Clear structure, honest claims, and readable formatting"
+          ],
+          "correctAnswer": "Clear structure, honest claims, and readable formatting",
+          "explanation": "Human reviewers still need clarity and credibility."
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "title": "Systems Think",
+      "subtitle": "Civic Mastery",
+      "zone": "Democracy Peak",
+      "zoneEmoji": "🏆",
+      "emoji": "⚖️",
+      "pathX": 62,
+      "points": 68,
+      "challenge": true,
+      "module": "Civic Mastery",
+      "questions": [
+        {
+          "id": "ml95-q1",
+          "type": "multiple-choice",
+          "question": "What is the main benefit of planned vs. actual time tracking when preparing a policy project?",
+          "options": [
+            "Vlogs replace all planning",
+            "Planned time is always wrong",
+            "Actual time should be ignored",
+            "You learn how long tasks really take and adjust future plans"
+          ],
+          "correctAnswer": "You learn how long tasks really take and adjust future plans",
+          "explanation": "Comparing plan vs. reality builds realistic scheduling habits."
+        },
+        {
+          "id": "ml95-q2",
+          "type": "multiple-choice",
+          "question": "Why does the time module ask you to film a vlog as a high school civic leader?",
+          "options": [
+            "Only influencers need time logs",
+            "Narrating your day builds self-awareness about time use",
+            "Video is required for grades",
+            "Vlogs replace homework"
+          ],
+          "correctAnswer": "Narrating your day builds self-awareness about time use",
+          "explanation": "Speaking your plan aloud reinforces reflection."
+        },
+        {
+          "id": "ml95-q3",
+          "type": "multiple-choice",
+          "question": "What is a healthy response when a schedule repeatedly fails in a Pro Youth civic program?",
+          "options": [
+            "Add more tasks without sleep",
+            "Pivot: adjust blocks, ask for help, protect rest",
+            "Quit all activities forever",
+            "Ignore the pattern"
+          ],
+          "correctAnswer": "Pivot: adjust blocks, ask for help, protect rest",
+          "explanation": "Pivoting is a core time-management skill."
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "title": "Final Civic Mix",
+      "subtitle": "Civic Mastery",
+      "zone": "Democracy Peak",
+      "zoneEmoji": "🏆",
+      "emoji": "🌉",
+      "pathX": 36,
+      "points": 68,
+      "challenge": true,
+      "module": "Civic Mastery",
+      "questions": [
+        {
+          "id": "ml96-q1",
+          "type": "multiple-choice",
+          "question": "How can program incentives support time management goals for Rancho Cordova youth?",
+          "options": [
+            "Only adults need schedules",
+            "They reward consistent planning and reflection habits",
+            "Incentives replace personal goals",
+            "They remove all deadlines"
+          ],
+          "correctAnswer": "They reward consistent planning and reflection habits",
+          "explanation": "Positive reinforcement helps build routines."
+        },
+        {
+          "id": "ml96-q2",
+          "type": "multiple-choice",
+          "question": "Which goal is SMART for a weekly schedule when preparing a policy project?",
+          "options": [
+            "Block 45 minutes Mon–Wed for policy research before dinner",
+            "Do everything perfectly",
+            "Never plan",
+            "Study sometimes"
+          ],
+          "correctAnswer": "Block 45 minutes Mon–Wed for policy research before dinner",
+          "explanation": "SMART goals are specific, measurable, and time-bound."
+        },
+        {
+          "id": "ml96-q3",
+          "type": "multiple-choice",
+          "question": "Who typically approves zoning for new housing in your city as a high school civic leader?",
+          "options": [
+            "The UN",
+            "Local city council / planning commission",
+            "Your school principal",
+            "The President alone"
+          ],
+          "correctAnswer": "Local city council / planning commission",
+          "explanation": "Zoning is a local land-use power."
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "title": "Mastery Check",
+      "subtitle": "Civic Mastery",
+      "zone": "Democracy Peak",
+      "zoneEmoji": "🏆",
+      "emoji": "🏫",
+      "pathX": 50,
+      "points": 68,
+      "challenge": true,
+      "module": "Civic Mastery",
+      "questions": [
+        {
+          "id": "ml97-q1",
+          "type": "multiple-choice",
+          "question": "Who issues driver's licenses in California in a Pro Youth civic program?",
+          "options": [
+            "State DMV",
+            "City mayor",
+            "Federal post office",
+            "County library"
+          ],
+          "correctAnswer": "State DMV",
+          "explanation": "States operate motor vehicle departments."
+        },
+        {
+          "id": "ml97-q2",
+          "type": "multiple-choice",
+          "question": "Which level declares war under the U.S. Constitution for Rancho Cordova youth?",
+          "options": [
+            "School board",
+            "County sheriff",
+            "City council",
+            "Congress (federal legislative branch)"
+          ],
+          "correctAnswer": "Congress (federal legislative branch)",
+          "explanation": "War powers belong to the federal legislature."
+        },
+        {
+          "id": "ml97-q3",
+          "type": "multiple-choice",
+          "question": "If a Rancho Cordova park needs repairs, who is the first level to contact?",
+          "options": [
+            "State lottery",
+            "City of Rancho Cordova / local parks department",
+            "Supreme Court",
+            "European Union"
+          ],
+          "correctAnswer": "City of Rancho Cordova / local parks department",
+          "explanation": "City parks are local government services."
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "title": "Pro Youth Pride",
+      "subtitle": "Civic Mastery",
+      "zone": "Democracy Peak",
+      "zoneEmoji": "🏆",
+      "emoji": "📣",
+      "pathX": 78,
+      "points": 68,
+      "challenge": true,
+      "module": "Civic Mastery",
+      "questions": [
+        {
+          "id": "ml98-q1",
+          "type": "multiple-choice",
+          "question": "A state education funding formula change affects your district. Who sets that formula as a high school civic leader?",
+          "options": [
+            "One teacher",
+            "Local fire chief",
+            "Neighborhood HOA",
+            "State legislature and governor"
+          ],
+          "correctAnswer": "State legislature and governor",
+          "explanation": "State policy shapes district funding formulas."
+        },
+        {
+          "id": "ml98-q2",
+          "type": "multiple-choice",
+          "question": "Which is the most formal source for city budget data in a Pro Youth civic program?",
+          "options": [
+            "Anonymous forum post",
+            "Random meme",
+            "Official city budget PDF on cityofranchocordova.org",
+            "Unverified group chat rumor"
+          ],
+          "correctAnswer": "Official city budget PDF on cityofranchocordova.org",
+          "explanation": "Official government documents are formal primary sources."
+        },
+        {
+          "id": "ml98-q3",
+          "type": "multiple-choice",
+          "question": "Why include informal sources like community interviews for Rancho Cordova youth?",
+          "options": [
+            "They replace all statistics",
+            "Informal means false",
+            "They capture lived experience formal data may miss",
+            "Only formal sources exist"
+          ],
+          "correctAnswer": "They capture lived experience formal data may miss",
+          "explanation": "Balanced research mixes formal and community voices."
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "title": "Community Champion",
+      "subtitle": "Civic Mastery",
+      "zone": "Democracy Peak",
+      "zoneEmoji": "🏆",
+      "emoji": "🧠",
+      "pathX": 22,
+      "points": 68,
+      "challenge": true,
+      "module": "Civic Mastery",
+      "questions": [
+        {
+          "id": "ml99-q1",
+          "type": "multiple-choice",
+          "question": "When ranking sources, what matters most for civic research when preparing a policy project?",
+          "options": [
+            "How viral it is on social media",
+            "Credibility, relevance, and who produced the information",
+            "Longest article wins",
+            "Only sources you agree with"
+          ],
+          "correctAnswer": "Credibility, relevance, and who produced the information",
+          "explanation": "Source evaluation is core research literacy."
+        },
+        {
+          "id": "ml99-q2",
+          "type": "multiple-choice",
+          "question": "A strong research plan for a local issue should…",
+          "options": [
+            "Ignore opposing views",
+            "Avoid all government sites",
+            "Combine official data with community testimony",
+            "Use one blog post only"
+          ],
+          "correctAnswer": "Combine official data with community testimony",
+          "explanation": "Balance strengthens credibility and nuance."
+        },
+        {
+          "id": "ml99-q3",
+          "type": "multiple-choice",
+          "question": "Researching youth programs in Rancho Cordova should start with…",
+          "options": [
+            "City, county, and school district official pages plus youth voices",
+            "Only social media trends",
+            "Only national news",
+            "No local sources"
+          ],
+          "correctAnswer": "City, county, and school district official pages plus youth voices",
+          "explanation": "Local civic research starts with local institutions."
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "title": "Democracy Peak",
+      "subtitle": "Civic Mastery",
+      "zone": "Democracy Peak",
+      "zoneEmoji": "🏆",
+      "emoji": "✨",
+      "pathX": 28,
+      "points": 70,
+      "challenge": true,
+      "module": "Civic Mastery",
+      "questions": [
+        {
+          "id": "ml100-q1",
+          "type": "multiple-choice",
+          "question": "What happens after a committee reviews a bill for Rancho Cordova youth?",
+          "options": [
+            "It automatically becomes law",
+            "It is deleted always",
+            "It may go to the full chamber for debate and vote",
+            "Only the governor writes it"
+          ],
+          "correctAnswer": "It may go to the full chamber for debate and vote",
+          "explanation": "Committees filter bills before floor votes."
+        },
+        {
+          "id": "ml100-q2",
+          "type": "multiple-choice",
+          "question": "What is a statute when preparing a policy project?",
+          "options": [
+            "A resume section",
+            "A social media post",
+            "A written law enacted by a legislature",
+            "A school schedule"
+          ],
+          "correctAnswer": "A written law enacted by a legislature",
+          "explanation": "Statutes are formal laws on the books."
+        },
+        {
+          "id": "ml100-q3",
+          "type": "multiple-choice",
+          "question": "An amendment to a bill is…",
+          "options": [
+            "A proposed change to the bill's text",
+            "A final veto",
+            "A park name",
+            "A type of tax"
+          ],
+          "correctAnswer": "A proposed change to the bill's text",
+          "explanation": "Amendments modify legislation during the process."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3443 @@
+{
+  "version": 1,
+  "lessons": {
+    "resume-ranking": {
+      "variations": [
+        {
+          "id": "resume-ranking-v1",
+          "label": "Tech Startup Internship",
+          "content": "Same fictional experiences and education on every resume below — only format, phrasing, and design change. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)\n\nFour resumes share the same experience but target a tech startup internship. Rank them from most to least effective for a software or product role.",
+          "rankingItems": [
+            {
+              "id": "r1",
+              "label": "Skills-First GitHub Portfolio",
+              "description": "Links to coding projects, tech stack badges, minimal design. Projects listed before work history. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)"
+            },
+            {
+              "id": "r2",
+              "label": "Traditional One-Page Resume",
+              "description": "Chronological format, serif font, club leadership listed with action-verb bullets. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)"
+            },
+            {
+              "id": "r3",
+              "label": "Infographic Resume",
+              "description": "Colorful skill charts, timeline graphics, heavy visual design with icons. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)"
+            },
+            {
+              "id": "r4",
+              "label": "Project Case Study Format",
+              "description": "Each experience written as problem → action → measurable result. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)"
+            }
+          ],
+          "reflectionPrompts": [
+            "Which specific role did you rank for? How would a different employer rank these differently?",
+            "What research would you do before choosing a format for this organization?",
+            "Which keywords from a real posting would you add so AI screening does not reject you?",
+            "How will you adapt your resume differently for your next application?",
+            "Would a startup recruiter using an ATS favor skills keywords or project links?",
+            "How does a GitHub portfolio change what belongs on page one?"
+          ]
+        },
+        {
+          "id": "resume-ranking-v2",
+          "label": "City Government Internship",
+          "content": "Same fictional experiences and education on every resume below — only format, phrasing, and design change. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)\n\nFour resumes present the same civic volunteer background for a city hall internship. Rank them for a formal government hiring process.",
+          "rankingItems": [
+            {
+              "id": "r1",
+              "label": "Conservative Single-Column",
+              "description": "Black text, clear section headers, no graphics. Emphasizes reliability and public service. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)"
+            },
+            {
+              "id": "r2",
+              "label": "Modern Two-Column",
+              "description": "Sans-serif font, colored sidebar for skills, summary highlighting community engagement. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)"
+            },
+            {
+              "id": "r3",
+              "label": "Creative Design Resume",
+              "description": "Decorative borders, timeline with icons for each volunteer role. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)"
+            },
+            {
+              "id": "r4",
+              "label": "Federal-Style Format",
+              "description": "Detailed entries with full dates, supervisor names, and hours per week. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)"
+            }
+          ],
+          "reflectionPrompts": [
+            "Which specific role did you rank for? How would a different employer rank these differently?",
+            "What research would you do before choosing a format for this organization?",
+            "Which keywords from a real posting would you add so AI screening does not reject you?",
+            "How will you adapt your resume differently for your next application?",
+            "Why might government HR prefer a conservative format?",
+            "What civic experience should appear above unrelated part-time jobs?"
+          ]
+        },
+        {
+          "id": "resume-ranking-v3",
+          "label": "Retail & Customer Service",
+          "content": "Same fictional experiences and education on every resume below — only format, phrasing, and design change. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)\n\nFour resumes highlight the same part-time work for a retail position. Rank them for a store manager reviewing dozens of applications.",
+          "rankingItems": [
+            {
+              "id": "r1",
+              "label": "Availability-Focused",
+              "description": "Schedule availability at top, bullets emphasizing reliability, teamwork, and cash handling. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)"
+            },
+            {
+              "id": "r2",
+              "label": "Achievement-Heavy",
+              "description": "Quantified results (sales goals, customer satisfaction) but no schedule information. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)"
+            },
+            {
+              "id": "r3",
+              "label": "Overdesigned Template",
+              "description": "Decorative fonts, skill progress bars — hard to scan quickly. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)"
+            },
+            {
+              "id": "r4",
+              "label": "Plain Text Style",
+              "description": "No formatting — looks like a pasted email rather than a professional document. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)"
+            }
+          ],
+          "reflectionPrompts": [
+            "Which specific role did you rank for? How would a different employer rank these differently?",
+            "What research would you do before choosing a format for this organization?",
+            "Which keywords from a real posting would you add so AI screening does not reject you?",
+            "How will you adapt your resume differently for your next application?",
+            "What matters more for hourly jobs: design or clarity and availability?",
+            "How quickly does a hiring manager scan a first-time applicant's resume?"
+          ]
+        },
+        {
+          "id": "resume-ranking-v4",
+          "label": "College Application Supplement",
+          "content": "Same fictional experiences and education on every resume below — only format, phrasing, and design change. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)\n\nFour activity resumes accompany a college application for a public policy student. Rank them for an admissions officer.",
+          "rankingItems": [
+            {
+              "id": "r1",
+              "label": "Narrative Activities Resume",
+              "description": "Short paragraphs connecting each activity to personal growth and civic values. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)"
+            },
+            {
+              "id": "r2",
+              "label": "Dense Achievement List",
+              "description": "Every club, award, and service hour listed — impressive but overwhelming. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)"
+            },
+            {
+              "id": "r3",
+              "label": "Themed Around One Issue",
+              "description": "All experiences organized under environmental justice showing depth over breadth. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)"
+            },
+            {
+              "id": "r4",
+              "label": "Generic Template",
+              "description": "Vague bullets like 'helped with events' and 'worked on team projects.' (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)"
+            }
+          ],
+          "reflectionPrompts": [
+            "Which specific role did you rank for? How would a different employer rank these differently?",
+            "What research would you do before choosing a format for this organization?",
+            "Which keywords from a real posting would you add so AI screening does not reject you?",
+            "How will you adapt your resume differently for your next application?",
+            "Should a college activities resume tell a story or list everything?",
+            "How do admissions readers evaluate depth versus breadth?"
+          ]
+        },
+        {
+          "id": "resume-ranking-v5",
+          "label": "Nonprofit Volunteer Coordinator",
+          "content": "Same fictional experiences and education on every resume below — only format, phrasing, and design change. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)\n\nFour resumes target a youth volunteer coordinator role at a local nonprofit. Rank by leadership and community impact shown.",
+          "rankingItems": [
+            {
+              "id": "r1",
+              "label": "Impact Metrics Format",
+              "description": "Each role includes people served, funds raised, or events organized with specific outcomes. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)"
+            },
+            {
+              "id": "r2",
+              "label": "Mission-Aligned Summary",
+              "description": "Opens with values statement connecting to the nonprofit's mission before experience. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)"
+            },
+            {
+              "id": "r3",
+              "label": "Photo & Design Heavy",
+              "description": "Headshot, decorative elements, volunteer photos — visually appealing but content-light. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)"
+            },
+            {
+              "id": "r4",
+              "label": "Skills-Only Resume",
+              "description": "Lists communication skills but omits specific organizations and dates. (Same fictional candidate on all four — identical experience and education; only phrasing and design differ.)"
+            }
+          ],
+          "reflectionPrompts": [
+            "Which specific role did you rank for? How would a different employer rank these differently?",
+            "What research would you do before choosing a format for this organization?",
+            "Which keywords from a real posting would you add so AI screening does not reject you?",
+            "How will you adapt your resume differently for your next application?",
+            "What evidence of impact matters most to a nonprofit?",
+            "When is a mission statement more persuasive than a duty list?"
+          ]
+        }
+      ]
+    },
+    "resume-mad-libs": {
+      "variations": [
+        {
+          "id": "resume-mad-libs-v1",
+          "label": "Summer Internship Resume",
+          "content": "Research the specific role or program first. Mirror keywords from the posting. Adapt format and phrasing — do not reuse one generic resume.\n\nDraft resume sections for a summer internship application. Emphasize what you accomplished, not just your title.",
+          "builderFields": [
+            {
+              "id": "targetRole",
+              "label": "Target role / program (paste keywords from posting)",
+              "placeholder": "Job title or college program + 3 keywords the posting emphasizes"
+            },
+            {
+              "id": "summary",
+              "label": "Professional Summary",
+              "placeholder": "I am a ___ grade student seeking a summer internship in ___ with strengths in ___"
+            },
+            {
+              "id": "experience1",
+              "label": "Internship or Work Experience",
+              "placeholder": "Organization, role, dates, and 3 bullets starting with action verbs (Led, Organized, Researched...)"
+            },
+            {
+              "id": "experience2",
+              "label": "School or Club Leadership",
+              "placeholder": "Club name, your role, and measurable outcomes (members recruited, funds raised, events hosted)"
+            },
+            {
+              "id": "skills",
+              "label": "Relevant Skills",
+              "placeholder": "Technical skills, languages, certifications, and soft skills matching the internship posting"
+            },
+            {
+              "id": "education",
+              "label": "Education",
+              "placeholder": "School name, expected graduation year, relevant coursework or GPA"
+            }
+          ]
+        },
+        {
+          "id": "resume-mad-libs-v2",
+          "label": "Volunteer & Community Service Resume",
+          "content": "Research the specific role or program first. Mirror keywords from the posting. Adapt format and phrasing — do not reuse one generic resume.\n\nBuild a resume highlighting volunteer and civic engagement experience for a community organization.",
+          "builderFields": [
+            {
+              "id": "targetRole",
+              "label": "Target role / program (paste keywords from posting)",
+              "placeholder": "Job title or college program + 3 keywords the posting emphasizes"
+            },
+            {
+              "id": "summary",
+              "label": "Community Focus Summary",
+              "placeholder": "I am passionate about ___ in my community and have volunteered ___ hours with ___"
+            },
+            {
+              "id": "experience1",
+              "label": "Primary Volunteer Role",
+              "placeholder": "Organization, cause, dates, and specific contributions (tutored 15 students, distributed 200 meals...)"
+            },
+            {
+              "id": "experience2",
+              "label": "Civic Engagement Activity",
+              "placeholder": "Town hall attendance, voter registration drive, public comment — what you did and the outcome"
+            },
+            {
+              "id": "skills",
+              "label": "Skills Gained Through Service",
+              "placeholder": "Public speaking, event planning, cultural competency, data collection..."
+            },
+            {
+              "id": "education",
+              "label": "Education & Relevant Courses",
+              "placeholder": "School, civics/government courses, honor roll or relevant awards"
+            }
+          ]
+        },
+        {
+          "id": "resume-mad-libs-v3",
+          "label": "First Job — No Experience Resume",
+          "content": "Research the specific role or program first. Mirror keywords from the posting. Adapt format and phrasing — do not reuse one generic resume.\n\nCreate your first resume when you have no formal work history. Translate school activities into professional language.",
+          "builderFields": [
+            {
+              "id": "targetRole",
+              "label": "Target role / program (paste keywords from posting)",
+              "placeholder": "Job title or college program + 3 keywords the posting emphasizes"
+            },
+            {
+              "id": "summary",
+              "label": "Objective Statement",
+              "placeholder": "Motivated high school student looking for a ___ position where I can apply my skills in ___"
+            },
+            {
+              "id": "experience1",
+              "label": "School Activities as Experience",
+              "placeholder": "Sports team, band, student government — describe responsibilities like a job (coordinated, managed, represented)"
+            },
+            {
+              "id": "experience2",
+              "label": "Informal Work or Babysitting",
+              "placeholder": "Yard work, pet sitting, family business help — include reliability details and references available"
+            },
+            {
+              "id": "skills",
+              "label": "Transferable Skills",
+              "placeholder": "Punctuality, following directions, teamwork, basic computer skills, bilingual abilities"
+            },
+            {
+              "id": "education",
+              "label": "Education",
+              "placeholder": "School, grade level, availability (after school, weekends), work permit status if applicable"
+            }
+          ]
+        },
+        {
+          "id": "resume-mad-libs-v4",
+          "label": "Scholarship Application Resume",
+          "content": "Research the specific role or program first. Mirror keywords from the posting. Adapt format and phrasing — do not reuse one generic resume.\n\nDraft an activities resume for a scholarship emphasizing leadership, academics, and community contribution.",
+          "builderFields": [
+            {
+              "id": "targetRole",
+              "label": "Target role / program (paste keywords from posting)",
+              "placeholder": "Job title or college program + 3 keywords the posting emphasizes"
+            },
+            {
+              "id": "summary",
+              "label": "Personal Statement (2-3 sentences)",
+              "placeholder": "Your background, the challenge you've overcome, and what you hope to study or achieve"
+            },
+            {
+              "id": "experience1",
+              "label": "Academic Achievement",
+              "placeholder": "GPA, AP/honors courses, academic competitions, research projects, tutoring others"
+            },
+            {
+              "id": "experience2",
+              "label": "Leadership & Service",
+              "placeholder": "Officer roles, community projects, hours of service, awards received"
+            },
+            {
+              "id": "skills",
+              "label": "Honors & Awards",
+              "placeholder": "Honor roll, National Honor Society, sports awards, civic recognition, language proficiency"
+            },
+            {
+              "id": "education",
+              "label": "Future Plans",
+              "placeholder": "Intended college major, career goals, how the scholarship connects to your path"
+            }
+          ]
+        },
+        {
+          "id": "resume-mad-libs-v5",
+          "label": "Creative Portfolio Resume",
+          "content": "Research the specific role or program first. Mirror keywords from the posting. Adapt format and phrasing — do not reuse one generic resume.\n\nBuild a resume for a creative field (design, media, performing arts) that balances artistry with professionalism.",
+          "builderFields": [
+            {
+              "id": "targetRole",
+              "label": "Target role / program (paste keywords from posting)",
+              "placeholder": "Job title or college program + 3 keywords the posting emphasizes"
+            },
+            {
+              "id": "summary",
+              "label": "Artist Statement / Summary",
+              "placeholder": "Your creative focus, medium, and what themes or causes your work explores"
+            },
+            {
+              "id": "experience1",
+              "label": "Creative Projects",
+              "placeholder": "Film, design portfolio, performances — include links, audience size, or publication venue"
+            },
+            {
+              "id": "experience2",
+              "label": "Collaborative or Commissioned Work",
+              "placeholder": "Team projects, client work, school publications, social media content created"
+            },
+            {
+              "id": "skills",
+              "label": "Tools & Technical Skills",
+              "placeholder": "Adobe Creative Suite, instruments, coding for interactive art, photography equipment..."
+            },
+            {
+              "id": "education",
+              "label": "Training & Education",
+              "placeholder": "Art classes, workshops, online courses, school arts programs, mentors"
+            }
+          ]
+        }
+      ]
+    },
+    "schedule-builder": {
+      "variations": [
+        {
+          "id": "schedule-builder-v1",
+          "label": "Typical School Week",
+          "content": "PART OF THE TIME MANAGEMENT VLOG CHALLENGE: Build this sample schedule, film a vlog of your day, then log actual times and compare. Example: planned 30 minutes to get ready but it actually took an hour.\n\nPlan a realistic school week including classes, homework, extracurriculars, meals, sleep, and downtime. Use 6 time blocks.\n\nProgram incentive: Best planned-vs-actual match earns a chance to slightly adjust the program schedule on a light day.",
+          "scheduleBlocks": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Weekend"
+          ],
+          "reflectionPrompts": [
+            "Which block had the biggest planned vs. actual gap in your vlog?",
+            "What will you add to tomorrow's schedule based on this data?",
+            "How did filming the vlog change how you noticed time passing?",
+            "Which subjects need the most homework time?",
+            "Where did you forget to include commute or transition time?"
+          ]
+        },
+        {
+          "id": "schedule-builder-v2",
+          "label": "Civic Project Week",
+          "content": "PART OF THE TIME MANAGEMENT VLOG CHALLENGE: Build this sample schedule, film a vlog of your day, then log actual times and compare. Example: planned 30 minutes to get ready but it actually took an hour.\n\nYou are leading a civic engagement project this week (research, meetings, outreach). Block out 6 days of project work alongside school obligations.\n\nProgram incentive: Best planned-vs-actual match earns a chance to slightly adjust the program schedule on a light day.",
+          "scheduleBlocks": [
+            "Research & Reading",
+            "Team Meeting",
+            "Community Outreach",
+            "School Day",
+            "Public Meeting",
+            "Documentation & Reflection"
+          ],
+          "reflectionPrompts": [
+            "Which block had the biggest planned vs. actual gap in your vlog?",
+            "What will you add to tomorrow's schedule based on this data?",
+            "How did filming the vlog change how you noticed time passing?",
+            "How will you protect school deadlines during project crunch time?",
+            "What buffer time did you add before the public meeting?"
+          ]
+        },
+        {
+          "id": "schedule-builder-v3",
+          "label": "Exam & Finals Week",
+          "content": "PART OF THE TIME MANAGEMENT VLOG CHALLENGE: Build this sample schedule, film a vlog of your day, then log actual times and compare. Example: planned 30 minutes to get ready but it actually took an hour.\n\nBuild a study schedule for finals week. Balance review sessions, sleep, meals, and stress breaks across 6 blocks.\n\nProgram incentive: Best planned-vs-actual match earns a chance to slightly adjust the program schedule on a light day.",
+          "scheduleBlocks": [
+            "Day 1 — Math & Science",
+            "Day 2 — English & History",
+            "Day 3 — Mixed Review",
+            "Day 4 — Practice Tests",
+            "Day 5 — Light Review & Rest",
+            "Exam Days"
+          ],
+          "reflectionPrompts": [
+            "Which block had the biggest planned vs. actual gap in your vlog?",
+            "What will you add to tomorrow's schedule based on this data?",
+            "How did filming the vlog change how you noticed time passing?",
+            "Are you studying hardest subjects when you're most alert?",
+            "Did you schedule sleep before early exam days?"
+          ]
+        },
+        {
+          "id": "schedule-builder-v4",
+          "label": "Summer Program Week",
+          "content": "PART OF THE TIME MANAGEMENT VLOG CHALLENGE: Build this sample schedule, film a vlog of your day, then log actual times and compare. Example: planned 30 minutes to get ready but it actually took an hour.\n\nPlan a week at a summer civic leadership program with workshops, field trips, networking, and personal time.\n\nProgram incentive: Best planned-vs-actual match earns a chance to slightly adjust the program schedule on a light day.",
+          "scheduleBlocks": [
+            "Morning Workshop",
+            "Afternoon Activity",
+            "Evening Reflection",
+            "Field Trip Day",
+            "Free Time / Self-Care",
+            "Weekend Catch-Up"
+          ],
+          "reflectionPrompts": [
+            "Which block had the biggest planned vs. actual gap in your vlog?",
+            "What will you add to tomorrow's schedule based on this data?",
+            "How did filming the vlog change how you noticed time passing?",
+            "How will you network without burning out socially?",
+            "What personal time prevents program fatigue?"
+          ]
+        },
+        {
+          "id": "schedule-builder-v5",
+          "label": "Work + School Balance",
+          "content": "PART OF THE TIME MANAGEMENT VLOG CHALLENGE: Build this sample schedule, film a vlog of your day, then log actual times and compare. Example: planned 30 minutes to get ready but it actually took an hour.\n\nYou have a part-time job while taking AP/honors classes. Create a sustainable weekly schedule with 6 key blocks.\n\nProgram incentive: Best planned-vs-actual match earns a chance to slightly adjust the program schedule on a light day.",
+          "scheduleBlocks": [
+            "School Hours",
+            "Work Shifts",
+            "Homework Block",
+            "Family/Chores",
+            "Sleep (8+ hrs)",
+            "One Rest Block"
+          ],
+          "reflectionPrompts": [
+            "Which block had the biggest planned vs. actual gap in your vlog?",
+            "What will you add to tomorrow's schedule based on this data?",
+            "How did filming the vlog change how you noticed time passing?",
+            "What happens to your plan when a shift runs late?",
+            "Which activity gets cut first when you're overloaded — and should it?"
+          ]
+        }
+      ]
+    },
+    "burnout-pivot": {
+      "variations": [
+        {
+          "id": "burnout-pivot-v1",
+          "label": "Academic Overload",
+          "content": "Burnout often starts when school demands outpace recovery time. Signs include irritability, procrastination, and dreading classes you used to enjoy.\n\nPivot framework: Pause → Assess your course load and sleep → Adjust one commitment → Restart with a single manageable task.\n\nConnect to your schedule vlog: unrealistic time estimates can lead to burnout. Use planned vs. actual data to pivot.",
+          "reflectionPrompts": [
+            "Which class or deadline is creating the most dread right now?",
+            "What is one commitment you could pause or reduce this week?",
+            "When did you last get a full night of sleep?"
+          ]
+        },
+        {
+          "id": "burnout-pivot-v2",
+          "label": "Civic Project Fatigue",
+          "content": "Leading a policy project or campaign can be energizing until meetings, research, and outreach pile up. Burnout shows up as cynicism ('nothing will change') or avoiding team messages.\n\nPivot: Pause the project for 48 hours → Assess what's draining you → Delegate or simplify one task → Restart with a 30-minute win.\n\nConnect to your schedule vlog: unrealistic time estimates can lead to burnout. Use planned vs. actual data to pivot.",
+          "reflectionPrompts": [
+            "What part of your civic project feels like an obligation instead of purpose?",
+            "Who on your team could take one task off your plate?",
+            "What would 'good enough' look like instead of perfect?"
+          ]
+        },
+        {
+          "id": "burnout-pivot-v3",
+          "label": "Social & Emotional Exhaustion",
+          "content": "Constant social performance — group projects, friend drama, family expectations — can drain emotional reserves even without heavy workloads.\n\nPivot: Pause social commitments for a day → Assess which relationships refill vs. drain you → Adjust boundaries → Restart with one supportive connection.\n\nConnect to your schedule vlog: unrealistic time estimates can lead to burnout. Use planned vs. actual data to pivot.",
+          "reflectionPrompts": [
+            "Which relationships leave you energized versus depleted?",
+            "What boundary would protect your emotional energy this week?",
+            "What solo activity genuinely refills your cup?"
+          ]
+        },
+        {
+          "id": "burnout-pivot-v4",
+          "label": "Work-School Conflict",
+          "content": "Balancing a job and school can push your body into survival mode: headaches, skipping meals, snapping at people you care about.\n\nPivot: Pause and track actual hours worked vs. planned → Assess whether income goals outweigh health costs → Adjust one shift → Restart with meal prep or a walk.\n\nConnect to your schedule vlog: unrealistic time estimates can lead to burnout. Use planned vs. actual data to pivot.",
+          "reflectionPrompts": [
+            "Are you working more hours than you planned? Why?",
+            "What would happen if you asked for one fewer shift?",
+            "What physical symptom is your body sending as a warning?"
+          ]
+        },
+        {
+          "id": "burnout-pivot-v5",
+          "label": "Post-Event Crash",
+          "content": "After a big event — a rally, presentation, or competition — adrenaline drops and exhaustion hits. This is normal but can feel like failure.\n\nPivot: Pause expectations for 24 hours → Assess what your body needs (sleep, food, quiet) → Adjust your schedule for recovery → Restart with reflection, not new tasks.\n\nConnect to your schedule vlog: unrealistic time estimates can lead to burnout. Use planned vs. actual data to pivot.",
+          "reflectionPrompts": [
+            "What did you accomplish that you're not giving yourself credit for?",
+            "What recovery activity helps you after high-intensity events?",
+            "How can you build recovery time into your next project plan?"
+          ]
+        }
+      ]
+    },
+    "gov-quiz": {
+      "variations": [
+        {
+          "id": "gov-quiz-v1",
+          "label": "Education & Schools",
+          "content": "TABLE GROUP DISCUSSION: Compare answers with your table before submitting — many actions are gray areas where local, state, and federal roles overlap.\n\nFor each action, select whether local, state, or federal government is primarily responsible.\n\nUltimate objective: know which government body is in charge so you know who to contact to solve community issues.",
+          "quizQuestions": [
+            {
+              "id": "q1",
+              "question": "Setting minimum graduation requirements for all public high schools in a state",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 1,
+              "explanation": "States set minimum graduation requirements through their education codes.",
+              "discussNote": "Districts can add requirements but must meet state minimums."
+            },
+            {
+              "id": "q2",
+              "question": "Hiring a specific classroom teacher",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 0,
+              "explanation": "School districts (local) hire teachers, though they follow state credentialing rules."
+            },
+            {
+              "id": "q3",
+              "question": "Providing federal funding for low-income students (Title I)",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 2,
+              "explanation": "Title I is a federal program distributing funds to schools serving low-income students."
+            },
+            {
+              "id": "q4",
+              "question": "Approving a school district's annual budget",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 0,
+              "explanation": "Locally elected school boards approve district budgets."
+            },
+            {
+              "id": "q5",
+              "question": "Certifying teachers through credential requirements",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 1,
+              "explanation": "State commissions on teacher credentialing set certification standards."
+            },
+            {
+              "id": "q6",
+              "question": "Deciding whether to serve chocolate milk in a school cafeteria",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 0,
+              "explanation": "Food service decisions are made at the district or school level."
+            },
+            {
+              "id": "q7",
+              "question": "Enforcing the Individuals with Disabilities Education Act (IDEA)",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 2,
+              "explanation": "IDEA is federal law; states and districts implement it locally."
+            },
+            {
+              "id": "q8",
+              "question": "Allocating state lottery funds to public schools",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 1,
+              "explanation": "States decide how lottery revenue is distributed to education."
+            }
+          ]
+        },
+        {
+          "id": "gov-quiz-v2",
+          "label": "Public Safety & Justice",
+          "content": "TABLE GROUP DISCUSSION: Compare answers with your table before submitting — many actions are gray areas where local, state, and federal roles overlap.\n\nIdentify the government level responsible for each public safety action.\n\nUltimate objective: know which government body is in charge so you know who to contact to solve community issues.",
+          "quizQuestions": [
+            {
+              "id": "q1",
+              "question": "Operating the local police department",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 0,
+              "explanation": "City police departments are funded and overseen by local government.",
+              "discussNote": "Sheriff vs city police can confuse tables — focus on who funds and oversees the department."
+            },
+            {
+              "id": "q2",
+              "question": "Operating the state highway patrol",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 1,
+              "explanation": "State police or highway patrol are state-level agencies.",
+              "discussNote": "State patrol operates on state highways; city police on city streets — context matters."
+            },
+            {
+              "id": "q3",
+              "question": "Investigating federal crimes like bank robbery across state lines",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 2,
+              "explanation": "The FBI handles interstate and federal criminal investigations.",
+              "discussNote": "Local police may respond first, but the FBI leads federal interstate crime."
+            },
+            {
+              "id": "q4",
+              "question": "Running the county jail",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 0,
+              "explanation": "County sheriffs typically operate county jails.",
+              "discussNote": "County sheriff runs the jail even in cities with their own police force."
+            },
+            {
+              "id": "q5",
+              "question": "Operating state prisons",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 1,
+              "explanation": "State departments of corrections manage state prisons.",
+              "discussNote": "People convicted of state crimes go to state prison; federal crimes to federal prison."
+            },
+            {
+              "id": "q6",
+              "question": "Prosecuting violations of federal law in federal court",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 2,
+              "explanation": "U.S. Attorneys prosecute federal crimes.",
+              "discussNote": "District attorneys exist at local and federal levels — this question is about federal prosecution."
+            },
+            {
+              "id": "q7",
+              "question": "Establishing a neighborhood watch program",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 0,
+              "explanation": "Neighborhood watches are community-local initiatives, often coordinated with local police.",
+              "discussNote": "Community-led, but often coordinated with local police — not a state or federal program."
+            },
+            {
+              "id": "q8",
+              "question": "Setting statewide sentencing guidelines",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 1,
+              "explanation": "State legislatures establish criminal codes and sentencing ranges.",
+              "discussNote": "States set the criminal code; federal sentencing is separate for federal crimes."
+            }
+          ]
+        },
+        {
+          "id": "gov-quiz-v3",
+          "label": "Infrastructure & Environment",
+          "content": "TABLE GROUP DISCUSSION: Compare answers with your table before submitting — many actions are gray areas where local, state, and federal roles overlap.\n\nWhich level of government handles these infrastructure and environmental actions?\n\nUltimate objective: know which government body is in charge so you know who to contact to solve community issues.",
+          "quizQuestions": [
+            {
+              "id": "q1",
+              "question": "Fixing potholes on city streets",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 0,
+              "explanation": "City public works departments maintain local roads.",
+              "discussNote": "City streets vs county roads vs state highways — ask which road type."
+            },
+            {
+              "id": "q2",
+              "question": "Maintaining interstate highways",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 2,
+              "explanation": "The federal government funds and sets standards for the interstate highway system.",
+              "discussNote": "States maintain some interstates under federal standards — primary owner is federal."
+            },
+            {
+              "id": "q3",
+              "question": "Regulating air quality standards statewide",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 1,
+              "explanation": "States implement air quality plans under federal Clean Air Act frameworks.",
+              "discussNote": "EPA sets national standards; states implement air plans — table debate on PRIMARY role."
+            },
+            {
+              "id": "q4",
+              "question": "Approving a new housing development's zoning",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 0,
+              "explanation": "City planning commissions and councils handle local zoning.",
+              "discussNote": "Local zoning can be preempted by state housing laws — still primarily local until challenged."
+            },
+            {
+              "id": "q5",
+              "question": "Managing national parks like Yosemite",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 2,
+              "explanation": "The National Park Service is a federal agency.",
+              "discussNote": "State parks exist too — Yosemite is specifically federal National Park Service."
+            },
+            {
+              "id": "q6",
+              "question": "Collecting residential trash and recycling",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 0,
+              "explanation": "Municipal waste collection is a local service.",
+              "discussNote": "Some areas use private haulers under city contract — still a local service decision."
+            },
+            {
+              "id": "q7",
+              "question": "Setting the federal minimum standard for drinking water safety",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 2,
+              "explanation": "The EPA sets national drinking water standards under the Safe Drinking Water Act.",
+              "discussNote": "EPA sets the floor; local water districts may add stricter rules."
+            },
+            {
+              "id": "q8",
+              "question": "Operating public transit buses within a city",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 0,
+              "explanation": "City transit authorities run local bus systems.",
+              "discussNote": "Regional transit authorities blur lines — within one city it is local."
+            }
+          ]
+        },
+        {
+          "id": "gov-quiz-v4",
+          "label": "Health & Social Services",
+          "content": "TABLE GROUP DISCUSSION: Compare answers with your table before submitting — many actions are gray areas where local, state, and federal roles overlap.\n\nMatch each health or social service action to the responsible government level.\n\nUltimate objective: know which government body is in charge so you know who to contact to solve community issues.",
+          "quizQuestions": [
+            {
+              "id": "q1",
+              "question": "Running the county public health department",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 0,
+              "explanation": "County health departments provide local public health services.",
+              "discussNote": "County health departments are local even when following state and federal guidelines."
+            },
+            {
+              "id": "q2",
+              "question": "Administering the federal Medicare program",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 2,
+              "explanation": "Medicare is a federal health insurance program for seniors.",
+              "discussNote": "Medicare is federal; Medicaid is state-administered — compare q3."
+            },
+            {
+              "id": "q3",
+              "question": "Administering state Medicaid programs",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 1,
+              "explanation": "States administer Medicaid with federal funding and guidelines.",
+              "discussNote": "Medicaid is the classic shared-power example — state runs it, federal funds and sets rules."
+            },
+            {
+              "id": "q4",
+              "question": "Inspecting restaurants for food safety",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 0,
+              "explanation": "County or city health inspectors conduct restaurant inspections.",
+              "discussNote": "Inspectors are local; FDA does not visit every restaurant."
+            },
+            {
+              "id": "q5",
+              "question": "Regulating the Food and Drug Administration's approval of new medications",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 2,
+              "explanation": "The FDA is a federal agency.",
+              "discussNote": "Drug approval is federal; local health departments handle outbreaks."
+            },
+            {
+              "id": "q6",
+              "question": "Operating a city homeless shelter",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 0,
+              "explanation": "Cities and counties fund and operate local shelters, sometimes with state/federal grants.",
+              "discussNote": "Shelters may receive state/federal grants but are operated locally."
+            },
+            {
+              "id": "q7",
+              "question": "Setting statewide vaccination requirements for school attendance",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 1,
+              "explanation": "States set school immunization requirements.",
+              "discussNote": "States set school vaccine rules; local districts enforce attendance."
+            },
+            {
+              "id": "q8",
+              "question": "Declaring a federal public health emergency",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 2,
+              "explanation": "The HHS Secretary can declare federal public health emergencies.",
+              "discussNote": "HHS declares emergencies; local health officers respond on the ground."
+            }
+          ]
+        },
+        {
+          "id": "gov-quiz-v5",
+          "label": "Elections & Democracy",
+          "content": "TABLE GROUP DISCUSSION: Compare answers with your table before submitting — many actions are gray areas where local, state, and federal roles overlap.\n\nWhich government level is responsible for each election-related action?\n\nUltimate objective: know which government body is in charge so you know who to contact to solve community issues.",
+          "quizQuestions": [
+            {
+              "id": "q1",
+              "question": "Running local city council elections",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 0,
+              "explanation": "County registrars and city clerks administer local elections.",
+              "discussNote": "County registrars run elections locally even for statewide races."
+            },
+            {
+              "id": "q2",
+              "question": "Drawing congressional district boundaries after the census",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 1,
+              "explanation": "State legislatures (or commissions) redraw congressional and state legislative districts.",
+              "discussNote": "Redistricting is state-level; local boundaries are separate."
+            },
+            {
+              "id": "q3",
+              "question": "Conducting presidential elections and counting electoral votes",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 2,
+              "explanation": "Presidential elections involve federal constitutional processes; states run the actual voting.",
+              "discussNote": "States run the actual voting; the Electoral College process is federal constitutional."
+            },
+            {
+              "id": "q4",
+              "question": "Registering voters at the county level",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 0,
+              "explanation": "County registrars of voters handle voter registration locally.",
+              "discussNote": "Registration is county-level; DMV also registers voters in some states."
+            },
+            {
+              "id": "q5",
+              "question": "Setting the date of the statewide primary election",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 1,
+              "explanation": "States set primary election dates within federal guidelines.",
+              "discussNote": "States set primary dates within federal election law limits."
+            },
+            {
+              "id": "q6",
+              "question": "Overseeing Federal Election Commission campaign finance rules",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 2,
+              "explanation": "The FEC is an independent federal agency.",
+              "discussNote": "FEC is federal; local campaigns have separate finance rules."
+            },
+            {
+              "id": "q7",
+              "question": "Placing a local school bond measure on the ballot",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 0,
+              "explanation": "School boards and local officials place bond measures before local voters.",
+              "discussNote": "School bonds are local ballot measures placed by school boards."
+            },
+            {
+              "id": "q8",
+              "question": "Determining voter ID requirements for state elections",
+              "options": [
+                "Local",
+                "State",
+                "Federal"
+              ],
+              "correctIndex": 1,
+              "explanation": "States set voter identification requirements within federal voting rights laws.",
+              "discussNote": "Voter ID laws are state-set but challenged under federal voting rights law."
+            }
+          ]
+        }
+      ]
+    },
+    "who-to-contact": {
+      "variations": [
+        {
+          "id": "who-to-contact-v1",
+          "label": "Potholes & Road Repair",
+          "content": "Your neighborhood has dangerous potholes on residential streets that damage cars and bikes. Identify who to contact at the local, state, and federal level and what you would ask each to do.\n\nApply your quiz knowledge: name who has PRIMARY responsibility and who you would contact first at each level.",
+          "reflectionPrompts": [
+            "Which potholes are on city streets vs. county roads?",
+            "What evidence (photos, repair requests filed) strengthens your case?"
+          ]
+        },
+        {
+          "id": "who-to-contact-v2",
+          "label": "School Funding Shortfall",
+          "content": "Your school district faces budget cuts threatening arts programs and counselor positions. Write who you would contact at each government level and your specific ask.\n\nApply your quiz knowledge: name who has PRIMARY responsibility and who you would contact first at each level.",
+          "reflectionPrompts": [
+            "How does the Local Control Accountability Plan (LCAP) connect to this issue?",
+            "Who has the most direct power to restore funding — board, county, or state?"
+          ]
+        },
+        {
+          "id": "who-to-contact-v3",
+          "label": "Air Quality Near Industrial Zone",
+          "content": "Residents near a factory report increased asthma rates and strange odors. Map out contacts at local, state, and federal levels and what action you'd request from each.\n\nApply your quiz knowledge: name who has PRIMARY responsibility and who you would contact first at each level.",
+          "reflectionPrompts": [
+            "Would you start with the city council or the county health department?",
+            "What federal agency regulates industrial emissions?"
+          ]
+        },
+        {
+          "id": "who-to-contact-v4",
+          "label": "Public Transit Gaps",
+          "content": "Your community lacks bus routes connecting students to school and workers to jobs. Identify officials at each level who could improve transit and draft your requests.\n\nApply your quiz knowledge: name who has PRIMARY responsibility and who you would contact first at each level.",
+          "reflectionPrompts": [
+            "Is transit primarily a city, county, or regional agency responsibility?",
+            "How could state transportation funding help?"
+          ]
+        },
+        {
+          "id": "who-to-contact-v5",
+          "label": "Youth Homelessness",
+          "content": "You've noticed more unhoused youth in your city. Research and list who to contact locally, at the state level, and federally to advocate for shelter and support services.\n\nApply your quiz knowledge: name who has PRIMARY responsibility and who you would contact first at each level.",
+          "reflectionPrompts": [
+            "Which level funds emergency shelters vs. long-term housing programs?",
+            "What community organizations should be allies in this advocacy?"
+          ]
+        }
+      ]
+    },
+    "source-ranking": {
+      "variations": [
+        {
+          "id": "source-ranking-v1",
+          "label": "School Safety Research",
+          "content": "NO CORRECT RANKING — your order depends on your research goal. Balance formal sources (unbiased facts) with informal sources (Rancho Cordova resident voices).\n\nRank these sources for researching school safety policies in your district. Consider reliability, relevance, and whose voices are represented.\n\nRancho Cordova tie-in: When researching locally, weigh the City of Rancho Cordova website and formal data against resident blogs and City Council public comment.",
+          "rankingItems": [
+            {
+              "id": "s1",
+              "label": "District safety plan (.gov PDF)",
+              "description": "Official district document outlining lockdown procedures, counselor ratios, and incident reporting."
+            },
+            {
+              "id": "s2",
+              "label": "Student Instagram stories",
+              "description": "Anonymous student posts about feeling unsafe, hallway fights, and security guard behavior."
+            },
+            {
+              "id": "s3",
+              "label": "Peer-reviewed journal on school climate",
+              "description": "National study comparing safety outcomes across different policy approaches with methodology."
+            },
+            {
+              "id": "s4",
+              "label": "School board meeting public comment",
+              "description": "Parents and students testifying about their safety concerns at a recorded board meeting."
+            }
+          ],
+          "reflectionPrompts": [
+            "When is an informal source MORE valuable than a formal one for YOUR topic?",
+            "How does this connect to balancing unbiased data with stakeholder feelings in Rancho Cordova?",
+            "When is student social media more current than an official safety plan?",
+            "How would you verify claims from informal sources?"
+          ]
+        },
+        {
+          "id": "source-ranking-v2",
+          "label": "Housing Affordability Research",
+          "content": "NO CORRECT RANKING — your order depends on your research goal. Balance formal sources (unbiased facts) with informal sources (Rancho Cordova resident voices).\n\nRank these sources for understanding housing affordability in your city.\n\nRancho Cordova tie-in: When researching locally, weigh the City of Rancho Cordova website and formal data against resident blogs and City Council public comment.",
+          "rankingItems": [
+            {
+              "id": "s1",
+              "label": "Census Bureau housing data",
+              "description": "Federal statistics on median rent, homeownership rates, and demographic trends."
+            },
+            {
+              "id": "s2",
+              "label": "Local tenant union blog",
+              "description": "First-person accounts of rent increases, eviction notices, and organizing efforts."
+            },
+            {
+              "id": "s3",
+              "label": "City planning commission report",
+              "description": "Local government analysis of zoning, approved developments, and affordable unit requirements."
+            },
+            {
+              "id": "s4",
+              "label": "Real estate industry newsletter",
+              "description": "Market analysis from a realtor association emphasizing property values and investment."
+            }
+          ],
+          "reflectionPrompts": [
+            "When is an informal source MORE valuable than a formal one for YOUR topic?",
+            "How does this connect to balancing unbiased data with stakeholder feelings in Rancho Cordova?",
+            "Which source might have a financial bias?",
+            "How do lived experience and official data complement each other?"
+          ]
+        },
+        {
+          "id": "source-ranking-v3",
+          "label": "Environmental Justice Research",
+          "content": "NO CORRECT RANKING — your order depends on your research goal. Balance formal sources (unbiased facts) with informal sources (Rancho Cordova resident voices).\n\nRank sources for researching environmental justice issues (pollution, green space access) in your community.\n\nRancho Cordova tie-in: When researching locally, weigh the City of Rancho Cordova website and formal data against resident blogs and City Council public comment.",
+          "rankingItems": [
+            {
+              "id": "s1",
+              "label": "EPA environmental justice screening tool",
+              "description": "Federal mapping tool showing pollution burden and demographic vulnerability by census tract."
+            },
+            {
+              "id": "s2",
+              "label": "Community garden volunteer interviews",
+              "description": "Oral histories from residents about lost green space and industrial expansion."
+            },
+            {
+              "id": "s3",
+              "label": "Local newspaper investigative series",
+              "description": "Journalist-reported story with documents, interviews, and editor oversight."
+            },
+            {
+              "id": "s4",
+              "label": "Company press release",
+              "description": "Statement from a polluting company claiming compliance and community investment."
+            }
+          ],
+          "reflectionPrompts": [
+            "When is an informal source MORE valuable than a formal one for YOUR topic?",
+            "How does this connect to balancing unbiased data with stakeholder feelings in Rancho Cordova?",
+            "Why might a company press release rank differently than EPA data?",
+            "Whose voices are missing from official environmental data?"
+          ]
+        },
+        {
+          "id": "source-ranking-v4",
+          "label": "Voting Access Research",
+          "content": "NO CORRECT RANKING — your order depends on your research goal. Balance formal sources (unbiased facts) with informal sources (Rancho Cordova resident voices).\n\nRank sources for researching voting access and turnout in your county.\n\nRancho Cordova tie-in: When researching locally, weigh the City of Rancho Cordova website and formal data against resident blogs and City Council public comment.",
+          "rankingItems": [
+            {
+              "id": "s1",
+              "label": "County registrar of voters website",
+              "description": "Official polling locations, registration stats, and election results."
+            },
+            {
+              "id": "s2",
+              "label": "Civic organization's turnout report",
+              "description": "Nonprofit analysis of youth and minority voter participation with recommendations."
+            },
+            {
+              "id": "s3",
+              "label": "Social media posts about long lines",
+              "description": "Viral posts and videos from voters describing wait times and ballot issues."
+            },
+            {
+              "id": "s4",
+              "label": "State legislative analysis of voting laws",
+              "description": "Nonpartisan legislative staff report on recent changes to voter ID and mail-in rules."
+            }
+          ],
+          "reflectionPrompts": [
+            "When is an informal source MORE valuable than a formal one for YOUR topic?",
+            "How does this connect to balancing unbiased data with stakeholder feelings in Rancho Cordova?",
+            "How do you verify social media claims about election day problems?",
+            "Which source best shows barriers youth voters face?"
+          ]
+        },
+        {
+          "id": "source-ranking-v5",
+          "label": "Mental Health Services Research",
+          "content": "NO CORRECT RANKING — your order depends on your research goal. Balance formal sources (unbiased facts) with informal sources (Rancho Cordova resident voices).\n\nRank sources for researching youth mental health service availability in your area.\n\nRancho Cordova tie-in: When researching locally, weigh the City of Rancho Cordova website and formal data against resident blogs and City Council public comment.",
+          "rankingItems": [
+            {
+              "id": "s1",
+              "label": "County health department resource directory",
+              "description": "Official list of clinics, crisis lines, and sliding-scale providers."
+            },
+            {
+              "id": "s2",
+              "label": "Student survey on mental health needs",
+              "description": "School-administered anonymous survey results on stress, access, and stigma."
+            },
+            {
+              "id": "s3",
+              "label": "National Institute of Mental Health fact sheet",
+              "description": "Federal research summary on adolescent mental health trends and evidence-based treatments."
+            },
+            {
+              "id": "s4",
+              "label": "Parent Facebook group discussions",
+              "description": "Informal recommendations, wait time complaints, and insurance frustrations."
+            }
+          ],
+          "reflectionPrompts": [
+            "When is an informal source MORE valuable than a formal one for YOUR topic?",
+            "How does this connect to balancing unbiased data with stakeholder feelings in Rancho Cordova?",
+            "When is a student survey more actionable than a national fact sheet?",
+            "How would you cross-check informal provider recommendations?"
+          ]
+        }
+      ]
+    },
+    "research-reflection": {
+      "variations": [
+        {
+          "id": "research-reflection-v1",
+          "label": "Food Insecurity Project",
+          "content": "You're researching food insecurity for a policy project. Plan how to balance data with community voices.\n\nApply the Rancho Cordova model: official city sources for impartial facts + resident voices at council meetings and blogs for how the community feels.",
+          "reflectionPrompts": [
+            "What USDA or county health statistics will you use?",
+            "Which community members (food bank volunteers, affected families) must you interview?",
+            "How will you present data without reducing people to numbers?"
+          ]
+        },
+        {
+          "id": "research-reflection-v2",
+          "label": "Climate Action Project",
+          "content": "Your team is researching local climate action. Describe your formal and informal research strategy.\n\nApply the Rancho Cordova model: official city sources for impartial facts + resident voices at council meetings and blogs for how the community feels.",
+          "reflectionPrompts": [
+            "What city climate plan or IPCC data provides your foundation?",
+            "Whose neighborhoods are most affected but least represented in official plans?",
+            "How will you document community priorities alongside scientific data?"
+          ]
+        },
+        {
+          "id": "research-reflection-v3",
+          "label": "Criminal Justice Reform",
+          "content": "Plan research for a project on youth justice reform in your county.\n\nApply the Rancho Cordova model: official city sources for impartial facts + resident voices at council meetings and blogs for how the community feels.",
+          "reflectionPrompts": [
+            "What court records, crime statistics, or policy reports will you consult?",
+            "Who has been directly impacted by the justice system that you need to hear from?",
+            "How do you handle sensitive stories ethically?"
+          ]
+        },
+        {
+          "id": "research-reflection-v4",
+          "label": "Digital Equity Project",
+          "content": "You're investigating internet access gaps for students. Outline your research approach.\n\nApply the Rancho Cordova model: official city sources for impartial facts + resident voices at council meetings and blogs for how the community feels.",
+          "reflectionPrompts": [
+            "What FCC broadband maps or district surveys provide baseline data?",
+            "How will you learn from students who lack reliable Wi-Fi at home?",
+            "What solutions have other districts tried that you should research?"
+          ]
+        },
+        {
+          "id": "research-reflection-v5",
+          "label": "Public Park Access",
+          "content": "Research park access and quality across neighborhoods in your city for an equity-focused project.\n\nApply the Rancho Cordova model: official city sources for impartial facts + resident voices at council meetings and blogs for how the community feels.",
+          "reflectionPrompts": [
+            "What GIS maps or city parks department data will you analyze?",
+            "How will you gather input from residents who use (or can't access) parks?",
+            "What historical factors (redlining, zoning) should inform your research?"
+          ]
+        }
+      ]
+    },
+    "jargon-matching": {
+      "variations": [
+        {
+          "id": "jargon-matching-v1",
+          "label": "Budget & Finance Terms",
+          "content": "Match everyday words with formal terms used in government budgets and fiscal policy.",
+          "matchingPairs": [
+            {
+              "id": "m1",
+              "simple": "Money collected",
+              "formal": "Revenue"
+            },
+            {
+              "id": "m2",
+              "simple": "Money spent",
+              "formal": "Expenditure"
+            },
+            {
+              "id": "m3",
+              "simple": "Yearly spending plan",
+              "formal": "Appropriation"
+            },
+            {
+              "id": "m4",
+              "simple": "Overspending",
+              "formal": "Deficit"
+            },
+            {
+              "id": "m5",
+              "simple": "Extra money saved",
+              "formal": "Surplus"
+            },
+            {
+              "id": "m6",
+              "simple": "Tax income",
+              "formal": "Levy"
+            },
+            {
+              "id": "m7",
+              "simple": "Financial review",
+              "formal": "Audit"
+            },
+            {
+              "id": "m8",
+              "simple": "Spending limit",
+              "formal": "Cap"
+            },
+            {
+              "id": "m9",
+              "simple": "Borrowing money",
+              "formal": "Bond"
+            },
+            {
+              "id": "m10",
+              "simple": "Cost estimate",
+              "formal": "Fiscal Impact Analysis"
+            },
+            {
+              "id": "m11",
+              "simple": "Rainy day savings",
+              "formal": "Reserve Fund"
+            },
+            {
+              "id": "m12",
+              "simple": "Pay for over time",
+              "formal": "Amortization"
+            }
+          ]
+        },
+        {
+          "id": "jargon-matching-v2",
+          "label": "Legislative Process Terms",
+          "content": "Match common words with formal legislative language.",
+          "matchingPairs": [
+            {
+              "id": "m1",
+              "simple": "Proposed law",
+              "formal": "Bill"
+            },
+            {
+              "id": "m2",
+              "simple": "Change to a law",
+              "formal": "Amendment"
+            },
+            {
+              "id": "m3",
+              "simple": "Passed law",
+              "formal": "Statute"
+            },
+            {
+              "id": "m4",
+              "simple": "Committee review",
+              "formal": "Markup"
+            },
+            {
+              "id": "m5",
+              "simple": "Delay a vote",
+              "formal": "Tabling"
+            },
+            {
+              "id": "m6",
+              "simple": "Public vote on a law",
+              "formal": "Referendum"
+            },
+            {
+              "id": "m7",
+              "simple": "Citizen-proposed law",
+              "formal": "Ballot Initiative"
+            },
+            {
+              "id": "m8",
+              "simple": "Veto override",
+              "formal": "Supermajority Vote"
+            },
+            {
+              "id": "m9",
+              "simple": "Final passage",
+              "formal": "Enrollment"
+            },
+            {
+              "id": "m10",
+              "simple": "Try to influence lawmakers",
+              "formal": "Lobbying"
+            },
+            {
+              "id": "m11",
+              "simple": "Official record",
+              "formal": "Legislative History"
+            },
+            {
+              "id": "m12",
+              "simple": "Emergency law",
+              "formal": "Urgency Clause"
+            }
+          ]
+        },
+        {
+          "id": "jargon-matching-v3",
+          "label": "Education Policy Terms",
+          "content": "Match everyday education words with formal policy terminology.",
+          "matchingPairs": [
+            {
+              "id": "m1",
+              "simple": "School spending plan",
+              "formal": "Local Control Accountability Plan (LCAP)"
+            },
+            {
+              "id": "m2",
+              "simple": "Fairness in schools",
+              "formal": "Educational Equity"
+            },
+            {
+              "id": "m3",
+              "simple": "Extra help for struggling students",
+              "formal": "Supplemental Instruction"
+            },
+            {
+              "id": "m4",
+              "simple": "English learners support",
+              "formal": "ELD Program"
+            },
+            {
+              "id": "m5",
+              "simple": "Special education plan",
+              "formal": "Individualized Education Program (IEP)"
+            },
+            {
+              "id": "m6",
+              "simple": "School performance rating",
+              "formal": "Accountability Metric"
+            },
+            {
+              "id": "m7",
+              "simple": "Parent input process",
+              "formal": "Stakeholder Engagement"
+            },
+            {
+              "id": "m8",
+              "simple": "Money for low-income schools",
+              "formal": "Title I Funding"
+            },
+            {
+              "id": "m9",
+              "simple": "Graduation rules",
+              "formal": "Diploma Requirements"
+            },
+            {
+              "id": "m10",
+              "simple": "School takeover",
+              "formal": "State Intervention"
+            },
+            {
+              "id": "m11",
+              "simple": "Teacher qualification",
+              "formal": "Credential"
+            },
+            {
+              "id": "m12",
+              "simple": "Student data privacy",
+              "formal": "FERPA Compliance"
+            }
+          ]
+        },
+        {
+          "id": "jargon-matching-v4",
+          "label": "Civic Engagement Terms",
+          "content": "Match everyday civic action words with formal policy language.",
+          "matchingPairs": [
+            {
+              "id": "m1",
+              "simple": "Support a cause",
+              "formal": "Advocacy"
+            },
+            {
+              "id": "m2",
+              "simple": "Group affected",
+              "formal": "Stakeholder"
+            },
+            {
+              "id": "m3",
+              "simple": "Speaking at a meeting",
+              "formal": "Public Comment"
+            },
+            {
+              "id": "m4",
+              "simple": "Community petition",
+              "formal": "Collective Action"
+            },
+            {
+              "id": "m5",
+              "simple": "Official request",
+              "formal": "Petition for Redress"
+            },
+            {
+              "id": "m6",
+              "simple": "Working together",
+              "formal": "Coalition Building"
+            },
+            {
+              "id": "m7",
+              "simple": "Spreading awareness",
+              "formal": "Public Education Campaign"
+            },
+            {
+              "id": "m8",
+              "simple": "Meeting with officials",
+              "formal": "Constituent Services"
+            },
+            {
+              "id": "m9",
+              "simple": "Organized protest",
+              "formal": "Direct Action"
+            },
+            {
+              "id": "m10",
+              "simple": "Giving advice",
+              "formal": "Advisement"
+            },
+            {
+              "id": "m11",
+              "simple": "Volunteer work",
+              "formal": "Community Service"
+            },
+            {
+              "id": "m12",
+              "simple": "Policy suggestion",
+              "formal": "Recommendation"
+            }
+          ]
+        },
+        {
+          "id": "jargon-matching-v5",
+          "label": "Local Government Terms",
+          "content": "Match everyday words with formal local government terminology.",
+          "matchingPairs": [
+            {
+              "id": "m1",
+              "simple": "Local law",
+              "formal": "Ordinance"
+            },
+            {
+              "id": "m2",
+              "simple": "Land use rule",
+              "formal": "Zoning Regulation"
+            },
+            {
+              "id": "m3",
+              "simple": "Building permission",
+              "formal": "Permit"
+            },
+            {
+              "id": "m4",
+              "simple": "Neighborhood group",
+              "formal": "Advisory Commission"
+            },
+            {
+              "id": "m5",
+              "simple": "City manager's plan",
+              "formal": "Administrative Policy"
+            },
+            {
+              "id": "m6",
+              "simple": "Official statement",
+              "formal": "Resolution"
+            },
+            {
+              "id": "m7",
+              "simple": "Public records request",
+              "formal": "FOIA / Public Records Act Request"
+            },
+            {
+              "id": "m8",
+              "simple": "Emergency order",
+              "formal": "Executive Directive"
+            },
+            {
+              "id": "m9",
+              "simple": "Fee for service",
+              "formal": "User Charge"
+            },
+            {
+              "id": "m10",
+              "simple": "City contract",
+              "formal": "Municipal Agreement"
+            },
+            {
+              "id": "m11",
+              "simple": "Public space rule",
+              "formal": "Municipal Code"
+            },
+            {
+              "id": "m12",
+              "simple": "Neighborhood plan",
+              "formal": "General Plan Amendment"
+            }
+          ]
+        }
+      ]
+    },
+    "read-a-bill": {
+      "variations": [
+        {
+          "id": "read-a-bill-v1",
+          "label": "School Funding Bill",
+          "content": "Read this excerpt from a hypothetical state education funding bill (AB 1234):\n\n'Section 2: The Superintendent of Public Instruction shall allocate supplemental grants to districts where unduplicated pupil counts exceed 55% of enrollment. Funds shall be used for professional development, mental health counselors, and arts education restoration.'\n\nDecode the jargon, identify who benefits, and explain what 'unduplicated pupil counts' likely means.",
+          "reflectionPrompts": [
+            "What groups pushed for this bill and why?",
+            "How would you find the actual bill text for your state?"
+          ]
+        },
+        {
+          "id": "read-a-bill-v2",
+          "label": "Environmental Protection Bill",
+          "content": "Analyze this local ordinance excerpt:\n\n'Ordinance 2024-07: No new industrial facilities shall be permitted within 1,000 feet of residential zoning districts. Existing facilities must submit annual emissions reports to the Air Quality Management District.'\n\nTranslate into plain language, identify stakeholders affected, and predict support/opposition.",
+          "reflectionPrompts": [
+            "Is this a policy or a program? Why?",
+            "What data would you need to evaluate if 1,000 feet is sufficient?"
+          ]
+        },
+        {
+          "id": "read-a-bill-v3",
+          "label": "Voting Rights Bill",
+          "content": "Decode this federal bill section:\n\n'Sec. 4: States shall provide a minimum of 15 days of early in-person voting. No state shall require government-issued photo identification as the sole means of verifying voter eligibility.'\n\nExplain each provision in everyday language and debate which level of government should set voting rules.",
+          "reflectionPrompts": [
+            "What constitutional provisions relate to voting rights?",
+            "How do states currently differ on these requirements?"
+          ]
+        },
+        {
+          "id": "read-a-bill-v4",
+          "label": "Housing Affordability Bill",
+          "content": "Read this city council resolution:\n\n'Resolution R-45: The City Council supports inclusionary zoning requiring 15% affordable units in developments over 10 units. A housing trust fund shall be established with a $5M appropriation from the general fund.'\n\nIdentify the policy (rule) vs. program (action) elements and explain fiscal impact.",
+          "reflectionPrompts": [
+            "Who wins and who might oppose this resolution?",
+            "What does 'inclusionary zoning' mean for renters?"
+          ]
+        },
+        {
+          "id": "read-a-bill-v5",
+          "label": "Youth Civic Engagement Bill",
+          "content": "Analyze this state bill creating a civic seal program:\n\n'SB 789: School districts may award a State Civic Engagement Seal to graduates who complete a civic engagement project, demonstrate knowledge of democratic principles, and submit a reflective portfolio. The Superintendent shall develop guidelines by January 2026.'\n\nBreak down requirements, identify what districts must do, and connect to your own state's programs.",
+          "reflectionPrompts": [
+            "Is this bill creating a policy, a program, or both?",
+            "How would you track whether this bill becomes law in your state?"
+          ]
+        }
+      ]
+    },
+    "email-ranking": {
+      "variations": [
+        {
+          "id": "email-ranking-v1",
+          "label": "Requesting a Meeting with a Councilmember",
+          "content": "Four emails request a 15-minute meeting about park funding. Rank by how likely a busy councilmember's aide is to respond positively.",
+          "rankingItems": [
+            {
+              "id": "e1",
+              "label": "Clear 3-Paragraph Request",
+              "description": "Subject: 'Student Request — 15 Min on Park Funding | [Your Name]'. Greeting, who you are, specific ask with two proposed dates, thank you."
+            },
+            {
+              "id": "e2",
+              "label": "Wall of Text",
+              "description": "Subject: 'IMPORTANT'. Single 400-word paragraph covering your entire life story before mentioning parks."
+            },
+            {
+              "id": "e3",
+              "label": "Over-Fragmented",
+              "description": "Subject: 'Hi'. Every sentence is its own one-line paragraph. Feels like a text message chain."
+            },
+            {
+              "id": "e4",
+              "label": "Demanding Tone",
+              "description": "Subject: 'You Need to Fix Our Parks'. Accusatory language, no introduction, ultimatum to respond within 24 hours."
+            }
+          ],
+          "reflectionPrompts": [
+            "How does subject line specificity affect open rates?",
+            "Why does tone matter as much as formatting?"
+          ]
+        },
+        {
+          "id": "email-ranking-v2",
+          "label": "Following Up After No Response",
+          "content": "Rank four follow-up emails sent two weeks after no response to an internship inquiry.",
+          "rankingItems": [
+            {
+              "id": "e1",
+              "label": "Polite Bump with New Info",
+              "description": "References original email date, adds one new qualification, restates ask briefly, offers flexibility."
+            },
+            {
+              "id": "e2",
+              "label": "Guilt Trip",
+              "description": "'I guess you're too busy for students...' Emotional language that pressures the recipient."
+            },
+            {
+              "id": "e3",
+              "label": "Exact Duplicate Resend",
+              "description": "Forwards the original email with no new content or acknowledgment of the time gap."
+            },
+            {
+              "id": "e4",
+              "label": "Aggressive Third Follow-Up",
+              "description": "Fourth email in two weeks, ALL CAPS subject line, threatens to contact their supervisor."
+            }
+          ],
+          "reflectionPrompts": [
+            "How many follow-ups are professional before it becomes harassment?",
+            "What new value can a follow-up add?"
+          ]
+        },
+        {
+          "id": "email-ranking-v3",
+          "label": "Thank-You After an Interview",
+          "content": "Rank four thank-you emails sent after a informational interview with a community leader.",
+          "rankingItems": [
+            {
+              "id": "e1",
+              "label": "Specific & Grateful",
+              "description": "Mentions one specific insight they shared, expresses gratitude, references a next step discussed."
+            },
+            {
+              "id": "e2",
+              "label": "Generic Template",
+              "description": "'Thank you for your time. It was great meeting you. Best regards.' Could apply to anyone."
+            },
+            {
+              "id": "e3",
+              "label": "Immediate Ask",
+              "description": "Thanks them briefly then immediately asks for three more favors and a job referral."
+            },
+            {
+              "id": "e4",
+              "label": "Late & Long",
+              "description": "Sent three weeks later, 500 words recounting the entire conversation verbatim."
+            }
+          ],
+          "reflectionPrompts": [
+            "When should a thank-you email be sent?",
+            "How does specificity show you were actually listening?"
+          ]
+        },
+        {
+          "id": "email-ranking-v4",
+          "label": "Collaborating with a Nonprofit Partner",
+          "content": "Rank four emails proposing a partnership between your school club and a local nonprofit.",
+          "rankingItems": [
+            {
+              "id": "e1",
+              "label": "Mutual Benefit Proposal",
+              "description": "Explains your club's mission, proposes specific collaboration, asks what the nonprofit needs too."
+            },
+            {
+              "id": "e2",
+              "label": "One-Sided Ask",
+              "description": "Only describes what the nonprofit can do for your club — guest speakers, funding, space — with no offer in return."
+            },
+            {
+              "id": "e3",
+              "label": "Vague Interest",
+              "description": "'We'd love to work together on stuff. Let us know!' No specifics about timeline, goals, or roles."
+            },
+            {
+              "id": "e4",
+              "label": "Overly Formal Legal Tone",
+              "description": "Reads like a contract with 'hereinafter referred to as' language for a simple school club email."
+            }
+          ],
+          "reflectionPrompts": [
+            "Why do nonprofits respond better to mutual benefit proposals?",
+            "What specific details make a collaboration email actionable?"
+          ]
+        },
+        {
+          "id": "email-ranking-v5",
+          "label": "Asking a Teacher for a Recommendation",
+          "content": "Rank four emails requesting a letter of recommendation for a scholarship or program.",
+          "rankingItems": [
+            {
+              "id": "e1",
+              "label": "Organized & Respectful",
+              "description": "States the deadline, provides program details and a resume/brag sheet, offers to meet, thanks them for considering."
+            },
+            {
+              "id": "e2",
+              "label": "Last-Minute Panic",
+              "description": "Sent two days before deadline: 'I need this ASAP!!!' No context about the program."
+            },
+            {
+              "id": "e3",
+              "label": "Assumptive",
+              "description": "'You'll write me a great recommendation, right? Just submit it to this link.' No ask, just expectation."
+            },
+            {
+              "id": "e4",
+              "label": "Wrong Teacher",
+              "description": "Addresses the wrong teacher by name and references a class they don't teach."
+            }
+          ],
+          "reflectionPrompts": [
+            "How far in advance should you request recommendations?",
+            "What materials help a teacher write a stronger letter?"
+          ]
+        }
+      ]
+    },
+    "email-builder": {
+      "variations": [
+        {
+          "id": "email-builder-v1",
+          "label": "School Board — Counselor Ratio",
+          "content": "Draft a professional email to your school board about increasing the student-to-counselor ratio.",
+          "builderFields": [
+            {
+              "id": "subject",
+              "label": "Subject Line",
+              "placeholder": "Student Concern: Counselor-to-Student Ratio at [School Name]"
+            },
+            {
+              "id": "greeting",
+              "label": "Salutation",
+              "placeholder": "Dear Board President [Name] and Members of the [District] Board of Education,"
+            },
+            {
+              "id": "body",
+              "label": "Email Body",
+              "placeholder": "Introduce yourself, cite the current ratio vs. recommended ratio, share a personal impact, request a specific action"
+            },
+            {
+              "id": "signature",
+              "label": "Signature",
+              "placeholder": "[Your Name], [Grade] at [School], [Email], [Phone]"
+            }
+          ]
+        },
+        {
+          "id": "email-builder-v2",
+          "label": "Nonprofit — Volunteer Partnership",
+          "content": "Write an email to a local nonprofit proposing a volunteer partnership with your civic engagement club.",
+          "builderFields": [
+            {
+              "id": "subject",
+              "label": "Subject Line",
+              "placeholder": "Partnership Proposal: [Club Name] × [Nonprofit Name]"
+            },
+            {
+              "id": "greeting",
+              "label": "Salutation",
+              "placeholder": "Dear [Program Director Name],"
+            },
+            {
+              "id": "body",
+              "label": "Email Body",
+              "placeholder": "Describe your club, propose a specific collaboration (event, drive, ongoing service), explain mutual benefits, suggest a meeting"
+            },
+            {
+              "id": "signature",
+              "label": "Signature",
+              "placeholder": "[Your Name], President, [Club Name], [School], [Contact Info]"
+            }
+          ]
+        },
+        {
+          "id": "email-builder-v3",
+          "label": "Mentor — Informational Interview Request",
+          "content": "Draft an email requesting a 20-minute informational interview with a community leader you admire.",
+          "builderFields": [
+            {
+              "id": "subject",
+              "label": "Subject Line",
+              "placeholder": "Student Request: 20-Minute Informational Interview on [Their Field]"
+            },
+            {
+              "id": "greeting",
+              "label": "Salutation",
+              "placeholder": "Dear [Title] [Last Name],"
+            },
+            {
+              "id": "body",
+              "label": "Email Body",
+              "placeholder": "Who you are, why you admire their work, 2-3 specific questions you'd ask, proposed dates/times, flexibility"
+            },
+            {
+              "id": "signature",
+              "label": "Signature",
+              "placeholder": "[Your Name], [Grade] Student, [School], [LinkedIn or Email]"
+            }
+          ]
+        },
+        {
+          "id": "email-builder-v4",
+          "label": "City Council — Public Safety Concern",
+          "content": "Write an email to your city councilmember about a public safety concern in your neighborhood.",
+          "builderFields": [
+            {
+              "id": "subject",
+              "label": "Subject Line",
+              "placeholder": "Constituent Concern: [Specific Issue] in [Neighborhood]"
+            },
+            {
+              "id": "greeting",
+              "label": "Salutation",
+              "placeholder": "Dear Councilmember [Last Name],"
+            },
+            {
+              "id": "body",
+              "label": "Email Body",
+              "placeholder": "Describe the issue with specific location/details, note any prior reports filed, request a specific action or meeting"
+            },
+            {
+              "id": "signature",
+              "label": "Signature",
+              "placeholder": "[Your Name], Resident of [Neighborhood], [Address or ZIP], [Contact]"
+            }
+          ]
+        },
+        {
+          "id": "email-builder-v5",
+          "label": "State Legislator — Youth Voice on Bill",
+          "content": "Draft an email to your state assemblymember sharing your position on a bill affecting youth.",
+          "builderFields": [
+            {
+              "id": "subject",
+              "label": "Subject Line",
+              "placeholder": "Student Position on [Bill Number]: [Support/Oppose]"
+            },
+            {
+              "id": "greeting",
+              "label": "Salutation",
+              "placeholder": "Dear Assemblymember [Last Name],"
+            },
+            {
+              "id": "body",
+              "label": "Email Body",
+              "placeholder": "Identify the bill, state your position with evidence, share personal or community impact, request they vote accordingly"
+            },
+            {
+              "id": "signature",
+              "label": "Signature",
+              "placeholder": "[Your Name], Constituent, [School], [District Address]"
+            }
+          ]
+        }
+      ]
+    },
+    "civic-reflection": {
+      "variations": [
+        {
+          "id": "civic-reflection-v1",
+          "label": "Everyday Civic Choices",
+          "content": "Reflect on the small daily choices that shape your community — recycling, transit, consumption, social media activism.",
+          "reflectionPrompts": [
+            "What everyday action do you already take that supports the public good?",
+            "What habit could you change this month to be more civically engaged?",
+            "Do your lifestyle choices align with the issues you say you care about?"
+          ]
+        },
+        {
+          "id": "civic-reflection-v2",
+          "label": "Your First Civic Memory",
+          "content": "Think about the first time you realized government or community action affected your life.",
+          "reflectionPrompts": [
+            "What event or decision first made you aware of civic power?",
+            "Who helped you understand that moment?",
+            "How did that experience shape what issues you care about today?"
+          ]
+        },
+        {
+          "id": "civic-reflection-v3",
+          "label": "Power & Privilege in Civic Life",
+          "content": "Reflect on how your identity (race, class, immigration status, ability) affects your civic access and influence.",
+          "reflectionPrompts": [
+            "Which civic actions feel safe and accessible to you?",
+            "What barriers might others in your community face that you don't?",
+            "How can you use any privilege you have to amplify others' voices?"
+          ]
+        },
+        {
+          "id": "civic-reflection-v4",
+          "label": "Local vs. National Issues",
+          "content": "Consider which issues you care about most and whether they are best addressed locally or nationally.",
+          "reflectionPrompts": [
+            "What local issue affects your daily life most?",
+            "What national issue do you follow but feel powerless to change?",
+            "How could local action on a national issue build momentum?"
+          ]
+        },
+        {
+          "id": "civic-reflection-v5",
+          "label": "Civic Role Models",
+          "content": "Identify people in your community who model effective civic engagement.",
+          "reflectionPrompts": [
+            "Who in your community makes change happen and how?",
+            "What skills or qualities do they have that you want to develop?",
+            "How could you learn from them directly?"
+          ]
+        }
+      ]
+    },
+    "impact-without-vote": {
+      "variations": [
+        {
+          "id": "impact-without-vote-v1",
+          "label": "School Board Campaign",
+          "content": "Your school board has an election next year. Even though you can't vote, describe three concrete actions you could take to influence the outcome on issues you care about.",
+          "reflectionPrompts": [
+            "Which candidates align with your priorities and how would you research them?",
+            "How could you help register and educate eligible voters (parents, seniors, 18-year-olds)?"
+          ]
+        },
+        {
+          "id": "impact-without-vote-v2",
+          "label": "Climate Action Locally",
+          "content": "You want your city to adopt stronger climate policies. Outline specific actions you can take before you're eligible to vote.",
+          "reflectionPrompts": [
+            "What public comment or petition could you organize?",
+            "Which local officials have the power to change climate policy?"
+          ]
+        },
+        {
+          "id": "impact-without-vote-v3",
+          "label": "Youth Mental Health Advocacy",
+          "content": "Mental health resources at your school are insufficient. Plan non-voting ways to push for change at the district and state level.",
+          "reflectionPrompts": [
+            "How could student surveys and testimony strengthen your case?",
+            "What state funding streams support school mental health?"
+          ]
+        },
+        {
+          "id": "impact-without-vote-v4",
+          "label": "Immigration & Community Support",
+          "content": "Immigration policy affects families in your community. Describe how you can advocate for supportive local policies without voting.",
+          "reflectionPrompts": [
+            "What is within local government control vs. federal immigration enforcement?",
+            "How can you support affected families directly while pushing for policy change?"
+          ]
+        },
+        {
+          "id": "impact-without-vote-v5",
+          "label": "Criminal Justice Reform",
+          "content": "You believe your county's juvenile justice policies need reform. List actions you can take as a youth advocate.",
+          "reflectionPrompts": [
+            "Who on the county board of supervisors oversees juvenile justice?",
+            "How could you partner with existing reform organizations?"
+          ]
+        }
+      ]
+    },
+    "edu-reflection": {
+      "variations": [
+        {
+          "id": "edu-reflection-v1",
+          "label": "Curriculum Changes",
+          "content": "Your district is considering adding an ethnic studies requirement. For each decision-maker below, explain who is responsible and what influence they have:\n\n• Choosing which textbooks to adopt\n• Approving new graduation requirements\n• Allocating funds for teacher training\n• Hearing parent appeals on curriculum complaints",
+          "reflectionPrompts": [
+            "Who should students voice concerns to first?",
+            "How does the LCAP process connect to new course funding?"
+          ]
+        },
+        {
+          "id": "edu-reflection-v2",
+          "label": "School Safety Decisions",
+          "content": "Map who makes these school safety decisions: hiring security staff, lockdown drill policies, counseling after incidents, expulsion for threats, and campus access rules.",
+          "reflectionPrompts": [
+            "Where do students have formal input on safety policies?",
+            "What role does the county office play in safety planning?"
+          ]
+        },
+        {
+          "id": "edu-reflection-v3",
+          "label": "School Lunch & Nutrition",
+          "content": "Identify the governing body responsible for: lunch menu choices, free/reduced lunch eligibility, cafeteria staffing, nutrition education curriculum, and food vendor contracts.",
+          "reflectionPrompts": [
+            "Why might lunch decisions involve multiple governing bodies?",
+            "How could students influence menu changes?"
+          ]
+        },
+        {
+          "id": "edu-reflection-v4",
+          "label": "Teacher Hiring & Assignment",
+          "content": "Who decides: hiring a new science teacher, assigning teachers to specific schools, setting class sizes, evaluating teacher performance, and handling parent complaints about a teacher?",
+          "reflectionPrompts": [
+            "What is the difference between principal and superintendent authority?",
+            "How does the teachers' union affect hiring?"
+          ]
+        },
+        {
+          "id": "edu-reflection-v5",
+          "label": "Special Education Services",
+          "content": "Trace decision-making for: IEP creation, aide assignment, placement in mainstream vs. special classrooms, assistive technology, and expulsion appeals for students with disabilities.",
+          "reflectionPrompts": [
+            "What federal law (IDEA) mandates and who enforces it locally?",
+            "What role do parents and students play in IEP meetings?"
+          ]
+        }
+      ]
+    },
+    "policy-program-reflection": {
+      "variations": [
+        {
+          "id": "policy-program-reflection-v1",
+          "label": "School Dress Code",
+          "content": "Analyze your school's dress code as a policy. What programs exist to enforce or support it? Is the policy itself fair or does it need to change?",
+          "reflectionPrompts": [
+            "What is the stated policy and who wrote it?",
+            "What enforcement program exists and is it enough?",
+            "Does the policy disproportionately affect certain students?"
+          ]
+        },
+        {
+          "id": "policy-program-reflection-v2",
+          "label": "Anti-Bullying Policy",
+          "content": "Identify your school's anti-bullying policy and the programs (assemblies, reporting systems, counseling) created to support it.",
+          "reflectionPrompts": [
+            "Does the policy define bullying clearly?",
+            "Are the programs reducing bullying or just raising awareness?",
+            "What policy change would make programs more effective?"
+          ]
+        },
+        {
+          "id": "policy-program-reflection-v3",
+          "label": "Attendance Requirements",
+          "content": "Examine compulsory attendance laws (policy) and your school's programs (truancy intervention, incentives, online options) to support compliance.",
+          "reflectionPrompts": [
+            "What happens if a student violates the attendance policy?",
+            "Do the support programs address root causes of absenteeism?",
+            "Should the policy itself be more flexible?"
+          ]
+        },
+        {
+          "id": "policy-program-reflection-v4",
+          "label": "Zero Tolerance Discipline",
+          "content": "Reflect on zero-tolerance discipline policies and restorative justice programs in your district.",
+          "reflectionPrompts": [
+            "What behaviors trigger automatic suspension under the policy?",
+            "How do restorative programs change outcomes?",
+            "Is the policy helping or harming students long-term?"
+          ]
+        },
+        {
+          "id": "policy-program-reflection-v5",
+          "label": "Free School Meals",
+          "content": "Consider the policy that students should have access to meals and the programs (free lunch, breakfast after the bell, weekend food bags) that carry it out.",
+          "reflectionPrompts": [
+            "What federal and state policies fund school meals?",
+            "Do current programs reach all hungry students?",
+            "What policy change (universal free meals) would be more effective than adding programs?"
+          ]
+        }
+      ]
+    },
+    "smart-goals": {
+      "variations": [
+        {
+          "id": "smart-goals-v1",
+          "label": "Food Pantry on Campus",
+          "content": "Shape a SMART goal for launching a campus food pantry to address student hunger.",
+          "builderFields": [
+            {
+              "id": "specific",
+              "label": "Specific",
+              "placeholder": "Open a student-run food pantry at [School] serving at least 50 students weekly by December"
+            },
+            {
+              "id": "measurable",
+              "label": "Measurable",
+              "placeholder": "Track: number of students served, pounds of food distributed, donation drives held"
+            },
+            {
+              "id": "attainable",
+              "label": "Attainable",
+              "placeholder": "Partner with local food bank, secure admin approval, recruit 10 volunteers"
+            },
+            {
+              "id": "relevant",
+              "label": "Relevant",
+              "placeholder": "Connect to food insecurity data at your school or district"
+            },
+            {
+              "id": "timebound",
+              "label": "Time-bound",
+              "placeholder": "Pantry operational by [date], first impact report by [date]"
+            }
+          ]
+        },
+        {
+          "id": "smart-goals-v2",
+          "label": "Voter Registration Drive",
+          "content": "Create a SMART goal for a youth-led voter registration drive in your community.",
+          "builderFields": [
+            {
+              "id": "specific",
+              "label": "Specific",
+              "placeholder": "Register 200 eligible voters (18+ and pre-registered 16-17) before the next election"
+            },
+            {
+              "id": "measurable",
+              "label": "Measurable",
+              "placeholder": "Count registrations submitted, events held, social media reach"
+            },
+            {
+              "id": "attainable",
+              "label": "Attainable",
+              "placeholder": "Partner with county registrar, set up at school events and community centers"
+            },
+            {
+              "id": "relevant",
+              "label": "Relevant",
+              "placeholder": "Address low youth turnout rates in your county (cite local data)"
+            },
+            {
+              "id": "timebound",
+              "label": "Time-bound",
+              "placeholder": "Complete drive by [registration deadline date]"
+            }
+          ]
+        },
+        {
+          "id": "smart-goals-v3",
+          "label": "Mental Health Awareness Week",
+          "content": "Draft a SMART goal for organizing a mental health awareness week at your school.",
+          "builderFields": [
+            {
+              "id": "specific",
+              "label": "Specific",
+              "placeholder": "Host a 5-day awareness week with daily activities, speaker panel, and resource fair"
+            },
+            {
+              "id": "measurable",
+              "label": "Measurable",
+              "placeholder": "Attendance at events, pre/post surveys on stigma, resource cards distributed"
+            },
+            {
+              "id": "attainable",
+              "label": "Attainable",
+              "placeholder": "School counselor support, student club backing, $500 budget from PTA"
+            },
+            {
+              "id": "relevant",
+              "label": "Relevant",
+              "placeholder": "Respond to student survey showing ___% report high stress"
+            },
+            {
+              "id": "timebound",
+              "label": "Time-bound",
+              "placeholder": "Week of [date], evaluation report by [date]"
+            }
+          ]
+        },
+        {
+          "id": "smart-goals-v4",
+          "label": "Neighborhood Clean-Up",
+          "content": "Build a SMART goal for a community environmental clean-up project.",
+          "builderFields": [
+            {
+              "id": "specific",
+              "label": "Specific",
+              "placeholder": "Organize a clean-up of [Park/Creek] with 30 volunteers removing trash and planting native species"
+            },
+            {
+              "id": "measurable",
+              "label": "Measurable",
+              "placeholder": "Bags of trash collected, area covered (acres/sq ft), volunteers recruited"
+            },
+            {
+              "id": "attainable",
+              "label": "Attainable",
+              "placeholder": "City parks department permit, supplies from local hardware store donation"
+            },
+            {
+              "id": "relevant",
+              "label": "Relevant",
+              "placeholder": "Address litter and pollution documented in [neighborhood] complaints"
+            },
+            {
+              "id": "timebound",
+              "label": "Time-bound",
+              "placeholder": "Event on [date], follow-up maintenance plan by [date]"
+            }
+          ]
+        },
+        {
+          "id": "smart-goals-v5",
+          "label": "Civic Education Workshop Series",
+          "content": "Create a SMART goal for a student-led civic education workshop series for middle schoolers.",
+          "builderFields": [
+            {
+              "id": "specific",
+              "label": "Specific",
+              "placeholder": "Deliver 4 workshops teaching local government basics to 60 middle school students"
+            },
+            {
+              "id": "measurable",
+              "label": "Measurable",
+              "placeholder": "Workshops held, students reached, pre/post knowledge quiz scores"
+            },
+            {
+              "id": "attainable",
+              "label": "Attainable",
+              "placeholder": "Partner with middle school admin, use existing civics curriculum materials"
+            },
+            {
+              "id": "relevant",
+              "label": "Relevant",
+              "placeholder": "Fill gap in civics knowledge before high school government class"
+            },
+            {
+              "id": "timebound",
+              "label": "Time-bound",
+              "placeholder": "All workshops completed by [end of semester date]"
+            }
+          ]
+        }
+      ]
+    },
+    "need-goal-plan": {
+      "variations": [
+        {
+          "id": "need-goal-plan-v1",
+          "label": "School Counselor Shortage",
+          "content": "Build a policy message advocating for lower student-to-counselor ratios in your district.",
+          "builderFields": [
+            {
+              "id": "need",
+              "label": "The Need",
+              "placeholder": "Current ratio is 1:___ (cite ASCA recommended 1:250). Students report wait times of ___ weeks for appointments. Story: ___"
+            },
+            {
+              "id": "goal",
+              "label": "The Goal",
+              "placeholder": "Reduce ratio to 1:___ by hiring ___ additional counselors through LCAP funding reallocation"
+            },
+            {
+              "id": "plan",
+              "label": "The Plan",
+              "placeholder": "Step 1: Survey students. Step 2: Present data to board. Step 3: Propose LCAP budget amendment. Research: ___"
+            },
+            {
+              "id": "cta",
+              "label": "Call to Action",
+              "placeholder": "Ask board to allocate $___ from LCAP Priority 1 to hire ___ counselors by fall semester"
+            }
+          ]
+        },
+        {
+          "id": "need-goal-plan-v2",
+          "label": "Public Transit for Students",
+          "content": "Craft a policy recommendation for free or discounted student transit passes.",
+          "builderFields": [
+            {
+              "id": "need",
+              "label": "The Need",
+              "placeholder": "___% of students rely on public transit; monthly pass costs $___; absenteeism linked to transportation barriers"
+            },
+            {
+              "id": "goal",
+              "label": "The Goal",
+              "placeholder": "Establish a district-funded student transit pass program for all ___ grade students"
+            },
+            {
+              "id": "plan",
+              "label": "The Plan",
+              "placeholder": "Partner with [transit agency], model after [city] program, cost estimate $___/year, pilot with ___ students"
+            },
+            {
+              "id": "cta",
+              "label": "Call to Action",
+              "placeholder": "Request city council and school board joint funding of $___ for a pilot program starting [date]"
+            }
+          ]
+        },
+        {
+          "id": "need-goal-plan-v3",
+          "label": "Green Space in Urban Schools",
+          "content": "Develop a policy message for increasing green space and outdoor learning areas at urban schools.",
+          "builderFields": [
+            {
+              "id": "need",
+              "label": "The Need",
+              "placeholder": "[School] has ___ sq ft of asphalt per student. Research links green space to ___ outcomes. Heat island effect raises temps by ___°F"
+            },
+            {
+              "id": "goal",
+              "label": "The Goal",
+              "placeholder": "Convert ___ sq ft of asphalt to green space with shade trees and outdoor classroom by [date]"
+            },
+            {
+              "id": "plan",
+              "label": "The Plan",
+              "placeholder": "Apply for [grant], partner with [nonprofit], student design competition, maintenance plan with ___"
+            },
+            {
+              "id": "cta",
+              "label": "Call to Action",
+              "placeholder": "Ask district facilities to allocate $___ and approve design by [date]"
+            }
+          ]
+        },
+        {
+          "id": "need-goal-plan-v4",
+          "label": "Digital Divide",
+          "content": "Build a policy case for closing the digital divide for students without home internet.",
+          "builderFields": [
+            {
+              "id": "need",
+              "label": "The Need",
+              "placeholder": "___% of district students lack reliable home internet. Homework gap affects ___ subjects. FCC map shows ___ dead zones"
+            },
+            {
+              "id": "goal",
+              "label": "The Goal",
+              "placeholder": "Provide free home internet or hotspots to all qualifying students within ___ months"
+            },
+            {
+              "id": "plan",
+              "label": "The Plan",
+              "placeholder": "Leverage E-Rate funding, partner with [ISP], distribute ___ hotspots, train families on usage"
+            },
+            {
+              "id": "cta",
+              "label": "Call to Action",
+              "placeholder": "Board approval of $___ contract with [ISP] and distribution plan by [date]"
+            }
+          ]
+        },
+        {
+          "id": "need-goal-plan-v5",
+          "label": "Restorative Justice in Discipline",
+          "content": "Create a policy recommendation for replacing punitive discipline with restorative practices.",
+          "builderFields": [
+            {
+              "id": "need",
+              "label": "The Need",
+              "placeholder": "___% of suspensions are for non-violent offenses. [Demographic] students suspended at ___x rate. Current policy: ___"
+            },
+            {
+              "id": "goal",
+              "label": "The Goal",
+              "placeholder": "Adopt district-wide restorative justice policy reducing suspensions by ___% within two years"
+            },
+            {
+              "id": "plan",
+              "label": "The Plan",
+              "placeholder": "Train ___ staff in restorative circles, pilot at ___ schools, hire ___ restorative coordinators, track data"
+            },
+            {
+              "id": "cta",
+              "label": "Call to Action",
+              "placeholder": "Vote to adopt restorative justice policy at [date] board meeting and fund $___ for training"
+            }
+          ]
+        }
+      ]
+    },
+    "allies-sustainability": {
+      "variations": [
+        {
+          "id": "allies-sustainability-v1",
+          "label": "Campus Food Pantry Project",
+          "content": "Identify allies and sustainability plans for a student-run campus food pantry.",
+          "builderFields": [
+            {
+              "id": "allies",
+              "label": "Allies & How They Help",
+              "placeholder": "Local food bank (donations), PTA (funding), admin (space), health class (nutrition education)"
+            },
+            {
+              "id": "team",
+              "label": "Team Roles",
+              "placeholder": "Inventory manager, volunteer coordinator, partnership lead, data tracker, publicity"
+            },
+            {
+              "id": "resources",
+              "label": "Resources to Maintain",
+              "placeholder": "Shelving, refrigeration, weekly food deliveries, volunteer schedule, privacy protocols"
+            },
+            {
+              "id": "sustainability",
+              "label": "Long-term Sustainability",
+              "placeholder": "Underclassmen trained as leaders, annual food drive tradition, written operating manual, admin MOU"
+            }
+          ]
+        },
+        {
+          "id": "allies-sustainability-v2",
+          "label": "Youth Voter Registration Drive",
+          "content": "Plan allies and sustainability for an ongoing voter registration effort.",
+          "builderFields": [
+            {
+              "id": "allies",
+              "label": "Allies & How They Help",
+              "placeholder": "County registrar (forms/training), League of Women Voters (expertise), teachers (classroom access)"
+            },
+            {
+              "id": "team",
+              "label": "Team Roles",
+              "placeholder": "Registration captain, event planner, social media, data/compliance, bilingual outreach"
+            },
+            {
+              "id": "resources",
+              "label": "Resources to Maintain",
+              "placeholder": "Registration forms, clipboards, table setup, transportation to events, social media accounts"
+            },
+            {
+              "id": "sustainability",
+              "label": "Long-term Sustainability",
+              "placeholder": "Annual election cycle plan, junior leaders mentored, school club charter, registrar partnership MOU"
+            }
+          ]
+        },
+        {
+          "id": "allies-sustainability-v3",
+          "label": "Community Garden Project",
+          "content": "Map allies and resources to sustain a school-community garden.",
+          "builderFields": [
+            {
+              "id": "allies",
+              "label": "Allies & How They Help",
+              "placeholder": "City parks dept (land), master gardeners (training), cafeteria (produce use), environmental club (labor)"
+            },
+            {
+              "id": "team",
+              "label": "Team Roles",
+              "placeholder": "Garden manager, compost lead, watering schedule, grant writer, community outreach"
+            },
+            {
+              "id": "resources",
+              "label": "Resources to Maintain",
+              "placeholder": "Seeds, tools, water access, compost, fencing, seasonal planting calendar"
+            },
+            {
+              "id": "sustainability",
+              "label": "Long-term Sustainability",
+              "placeholder": "Summer volunteer rotation, alumni advisory board, annual plant sale fundraiser, district land agreement"
+            }
+          ]
+        },
+        {
+          "id": "allies-sustainability-v4",
+          "label": "Mental Health Peer Support Program",
+          "content": "Identify partners and sustainability for a peer mental health support program.",
+          "builderFields": [
+            {
+              "id": "allies",
+              "label": "Allies & How They Help",
+              "placeholder": "School counselor (training/supervision), NAMI chapter (curriculum), admin (policy approval), nurses (referrals)"
+            },
+            {
+              "id": "team",
+              "label": "Team Roles",
+              "placeholder": "Peer counselor lead, training coordinator, crisis protocol manager, stigma campaign lead"
+            },
+            {
+              "id": "resources",
+              "label": "Resources to Maintain",
+              "placeholder": "Training materials, confidential meeting space, crisis hotline info, referral list, supervision hours"
+            },
+            {
+              "id": "sustainability",
+              "label": "Long-term Sustainability",
+              "placeholder": "Annual peer counselor training cohort, counselor liaison role, district policy embedding, evaluation surveys"
+            }
+          ]
+        },
+        {
+          "id": "allies-sustainability-v5",
+          "label": "Neighborhood Safety Walk Audit",
+          "content": "Plan allies and sustainability for recurring neighborhood safety walk audits.",
+          "builderFields": [
+            {
+              "id": "allies",
+              "label": "Allies & How They Help",
+              "placeholder": "City planning dept (data), neighborhood association (participants), police community liaison (safety tips), school (volunteers)"
+            },
+            {
+              "id": "team",
+              "label": "Team Roles",
+              "placeholder": "Walk leader, data recorder, map/GIS analyst, city council presenter, social media documenter"
+            },
+            {
+              "id": "resources",
+              "label": "Resources to Maintain",
+              "placeholder": "Clipboards, safety vests, mapping app, photo documentation, report template"
+            },
+            {
+              "id": "sustainability",
+              "label": "Long-term Sustainability",
+              "placeholder": "Quarterly walk schedule, rotating neighborhoods, annual report to city council, youth commission adoption"
+            }
+          ]
+        }
+      ]
+    },
+    "public-comment-builder": {
+      "variations": [
+        {
+          "id": "public-comment-builder-v1",
+          "label": "Affordable Housing",
+          "content": "Draft a 60-90 second public comment for a city council meeting on affordable housing.",
+          "builderFields": [
+            {
+              "id": "opening",
+              "label": "Opening Statement",
+              "placeholder": "\"Good evening. My name is [Name], a [grade] student at [School] in [Neighborhood]. I'm here to urge the council to support inclusionary zoning.\""
+            },
+            {
+              "id": "evidence",
+              "label": "Evidence or Personal Example",
+              "placeholder": "Cite median rent in your city, families displaced, or a personal story about housing insecurity"
+            },
+            {
+              "id": "credibility",
+              "label": "Credibility / Connection",
+              "placeholder": "Why housing matters to you — a friend displaced, parent commuting hours, research you conducted"
+            },
+            {
+              "id": "action",
+              "label": "Call to Action",
+              "placeholder": "\"I urge you to vote yes on [ordinance] requiring 15% affordable units in new developments.\""
+            }
+          ]
+        },
+        {
+          "id": "public-comment-builder-v2",
+          "label": "Park Funding & Maintenance",
+          "content": "Write a public comment advocating for increased park funding and maintenance.",
+          "builderFields": [
+            {
+              "id": "opening",
+              "label": "Opening Statement",
+              "placeholder": "\"Good evening. I'm [Name], and I'm asking the council to increase park maintenance funding in the FY budget.\""
+            },
+            {
+              "id": "evidence",
+              "label": "Evidence or Personal Example",
+              "placeholder": "Broken equipment, closed restrooms, lack of shade, comparison to parks in wealthier neighborhoods"
+            },
+            {
+              "id": "credibility",
+              "label": "Credibility / Connection",
+              "placeholder": "You use this park daily, organized a clean-up, surveyed peers about park conditions"
+            },
+            {
+              "id": "action",
+              "label": "Call to Action",
+              "placeholder": "\"Please allocate $___ from the general fund to restore [specific park feature] by [date].\""
+            }
+          ]
+        },
+        {
+          "id": "public-comment-builder-v3",
+          "label": "School Funding & LCAP",
+          "content": "Prepare a public comment for a school board meeting about LCAP funding priorities.",
+          "builderFields": [
+            {
+              "id": "opening",
+              "label": "Opening Statement",
+              "placeholder": "\"Good evening, Board members. I'm [Name], a student at [School], commenting on the draft LCAP.\""
+            },
+            {
+              "id": "evidence",
+              "label": "Evidence or Personal Example",
+              "placeholder": "Student survey data, counselor wait times, program cuts, comparison to neighboring districts"
+            },
+            {
+              "id": "credibility",
+              "label": "Credibility / Connection",
+              "placeholder": "You served on the LCAP student advisory committee or documented the issue firsthand"
+            },
+            {
+              "id": "action",
+              "label": "Call to Action",
+              "placeholder": "\"I ask the board to reallocate $___ from Priority ___ to fund [specific program] for [number] students.\""
+            }
+          ]
+        },
+        {
+          "id": "public-comment-builder-v4",
+          "label": "Climate Action Plan",
+          "content": "Draft a public comment supporting or critiquing your city's climate action plan.",
+          "builderFields": [
+            {
+              "id": "opening",
+              "label": "Opening Statement",
+              "placeholder": "\"Good evening. I'm [Name], a youth climate advocate, commenting on the draft Climate Action Plan.\""
+            },
+            {
+              "id": "evidence",
+              "label": "Evidence or Personal Example",
+              "placeholder": "Local temperature data, air quality in your neighborhood, comparison to other cities' targets"
+            },
+            {
+              "id": "credibility",
+              "label": "Credibility / Connection",
+              "placeholder": "You organized a climate walkout, researched the plan, represent a student environmental club"
+            },
+            {
+              "id": "action",
+              "label": "Call to Action",
+              "placeholder": "\"Please strengthen the emissions reduction target to ___% by 2030 and fund the green jobs youth program.\""
+            }
+          ]
+        },
+        {
+          "id": "public-comment-builder-v5",
+          "label": "Public Transit Expansion",
+          "content": "Write a public comment advocating for expanded public transit routes and student passes.",
+          "builderFields": [
+            {
+              "id": "opening",
+              "label": "Opening Statement",
+              "placeholder": "\"Good evening. I'm [Name], a student who relies on public transit to get to school and work.\""
+            },
+            {
+              "id": "evidence",
+              "label": "Evidence or Personal Example",
+              "placeholder": "Routes that don't reach your school, commute time data, cost of monthly passes vs. student budgets"
+            },
+            {
+              "id": "credibility",
+              "label": "Credibility / Connection",
+              "placeholder": "You surveyed ___ students about transit barriers, missed class due to bus delays"
+            },
+            {
+              "id": "action",
+              "label": "Call to Action",
+              "placeholder": "\"I urge the council to approve Route ___ extension and fund a student pass program at $___/year.\""
+            }
+          ]
+        }
+      ]
+    },
+    "interview-worksheet": {
+      "variations": [
+        {
+          "id": "interview-worksheet-v1",
+          "label": "City Councilmember",
+          "content": "Prepare interview questions for a city councilmember about local governance and youth engagement.",
+          "builderFields": [
+            {
+              "id": "purpose",
+              "label": "Your Purpose",
+              "placeholder": "Learn how a councilmember decides on issues affecting youth and how students can influence council votes"
+            },
+            {
+              "id": "leader",
+              "label": "Who Are You Interviewing?",
+              "placeholder": "Councilmember [Name], [District], City of [City]"
+            },
+            {
+              "id": "q1",
+              "label": "Question 1 (Open-ended)",
+              "placeholder": "What issue facing young people in your district do you think gets the least attention at council meetings?"
+            },
+            {
+              "id": "q2",
+              "label": "Question 2 (Stories/Advice)",
+              "placeholder": "Can you describe a time when student testimony changed your vote on an issue?"
+            },
+            {
+              "id": "q3",
+              "label": "Question 3 (Action-focused)",
+              "placeholder": "What are three concrete steps a high school student can take to influence a council decision?"
+            }
+          ]
+        },
+        {
+          "id": "interview-worksheet-v2",
+          "label": "School Board Trustee",
+          "content": "Plan interview questions for a school board trustee about education governance.",
+          "builderFields": [
+            {
+              "id": "purpose",
+              "label": "Your Purpose",
+              "placeholder": "Understand how the board makes budget decisions and how students can participate in the LCAP process"
+            },
+            {
+              "id": "leader",
+              "label": "Who Are You Interviewing?",
+              "placeholder": "Board Trustee [Name], [District] Unified School District"
+            },
+            {
+              "id": "q1",
+              "label": "Question 1 (Open-ended)",
+              "placeholder": "How do you balance competing priorities when the budget can't fund everything students need?"
+            },
+            {
+              "id": "q2",
+              "label": "Question 2 (Stories/Advice)",
+              "placeholder": "What do you wish more students understood about how the board operates?"
+            },
+            {
+              "id": "q3",
+              "label": "Question 3 (Action-focused)",
+              "placeholder": "How can students provide meaningful input before the board votes on the LCAP?"
+            }
+          ]
+        },
+        {
+          "id": "interview-worksheet-v3",
+          "label": "Nonprofit Executive Director",
+          "content": "Draft interview questions for a nonprofit leader working on community issues.",
+          "builderFields": [
+            {
+              "id": "purpose",
+              "label": "Your Purpose",
+              "placeholder": "Learn how nonprofits advocate for policy change and how youth can partner with them"
+            },
+            {
+              "id": "leader",
+              "label": "Who Are You Interviewing?",
+              "placeholder": "[Name], Executive Director, [Nonprofit] working on [issue]"
+            },
+            {
+              "id": "q1",
+              "label": "Question 1 (Open-ended)",
+              "placeholder": "What policy change would most amplify the impact of your organization's work?"
+            },
+            {
+              "id": "q2",
+              "label": "Question 2 (Stories/Advice)",
+              "placeholder": "How did you get started in community advocacy, and what mistakes should young activists avoid?"
+            },
+            {
+              "id": "q3",
+              "label": "Question 3 (Action-focused)",
+              "placeholder": "What volunteer or advocacy roles can high school students fill in your organization?"
+            }
+          ]
+        },
+        {
+          "id": "interview-worksheet-v4",
+          "label": "County Supervisor",
+          "content": "Prepare questions for a county board of supervisors member about regional governance.",
+          "builderFields": [
+            {
+              "id": "purpose",
+              "label": "Your Purpose",
+              "placeholder": "Understand what county government does differently from city and state, especially for youth services"
+            },
+            {
+              "id": "leader",
+              "label": "Who Are You Interviewing?",
+              "placeholder": "Supervisor [Name], [District], [County] Board of Supervisors"
+            },
+            {
+              "id": "q1",
+              "label": "Question 1 (Open-ended)",
+              "placeholder": "What county services do you think young people are least aware of but most likely to need?"
+            },
+            {
+              "id": "q2",
+              "label": "Question 2 (Stories/Advice)",
+              "placeholder": "How do you gather input from communities that historically haven't been heard at the county level?"
+            },
+            {
+              "id": "q3",
+              "label": "Question 3 (Action-focused)",
+              "placeholder": "How can a student group get an item on the board's agenda?"
+            }
+          ]
+        },
+        {
+          "id": "interview-worksheet-v5",
+          "label": "Small Business Owner & Community Leader",
+          "content": "Plan interview questions for a local business owner active in community affairs.",
+          "builderFields": [
+            {
+              "id": "purpose",
+              "label": "Your Purpose",
+              "placeholder": "Learn how local businesses engage with civic life and what role entrepreneurship plays in community development"
+            },
+            {
+              "id": "leader",
+              "label": "Who Are You Interviewing?",
+              "placeholder": "[Name], Owner of [Business], [City] Chamber of Commerce member"
+            },
+            {
+              "id": "q1",
+              "label": "Question 1 (Open-ended)",
+              "placeholder": "How do decisions made at city hall directly affect your business and employees?"
+            },
+            {
+              "id": "q2",
+              "label": "Question 2 (Stories/Advice)",
+              "placeholder": "What community project are you most proud of, and how did you build support for it?"
+            },
+            {
+              "id": "q3",
+              "label": "Question 3 (Action-focused)",
+              "placeholder": "What advice do you have for a young person who wants to start a community-focused project or business?"
+            }
+          ]
+        }
+      ]
+    },
+    "stress-management": {
+      "variations": [
+        {
+          "id": "stress-management-v1",
+          "label": "Finals Week Toolkit",
+          "content": "Build your stress management menu for finals week — distinguish distress from eustress and plan coping strategies.",
+          "builderFields": [
+            {
+              "id": "quick",
+              "label": "Quick Self-Care (battery resets)",
+              "placeholder": "5-minute walk between study sessions, protein snack, splash cold water on face, stretch breaks"
+            },
+            {
+              "id": "soothe",
+              "label": "Self-Soothers (calming)",
+              "placeholder": "Box breathing (4-4-4-4), progressive muscle relaxation, calming playlist, grounding: 5-4-3-2-1 senses"
+            },
+            {
+              "id": "longer",
+              "label": "Longer Self-Care (refill your cup)",
+              "placeholder": "One full study-free evening, exercise session, call a friend, creative hobby for 30+ minutes"
+            },
+            {
+              "id": "treat",
+              "label": "Treat Yourself (occasional fun)",
+              "placeholder": "Favorite meal after last exam, movie night, small purchase you've been saving for"
+            }
+          ],
+          "reflectionPrompts": [
+            "Where does exam stress show up in your body?",
+            "Which strategy will you use first when anxiety spikes during a test?"
+          ]
+        },
+        {
+          "id": "stress-management-v2",
+          "label": "Civic Project Stress",
+          "content": "Create a stress management plan for the demands of leading a civic engagement project.",
+          "builderFields": [
+            {
+              "id": "quick",
+              "label": "Quick Self-Care",
+              "placeholder": "Step away from Slack/group chat for 15 min, drink water, write down one win from today"
+            },
+            {
+              "id": "soothe",
+              "label": "Self-Soothers",
+              "placeholder": "Journal about why the project matters to you, talk to a mentor, practice saying no to one extra task"
+            },
+            {
+              "id": "longer",
+              "label": "Longer Self-Care",
+              "placeholder": "Full day off from project work, nature walk, dinner with non-project friends"
+            },
+            {
+              "id": "treat",
+              "label": "Treat Yourself",
+              "placeholder": "Celebrate a project milestone with your team — pizza party, team photo, shared playlist"
+            }
+          ],
+          "reflectionPrompts": [
+            "What project task creates the most dread?",
+            "How will you delegate before you burn out?"
+          ]
+        },
+        {
+          "id": "stress-management-v3",
+          "label": "Social & Family Stress",
+          "content": "Build a toolkit for managing social pressures and family expectations during a busy semester.",
+          "builderFields": [
+            {
+              "id": "quick",
+              "label": "Quick Self-Care",
+              "placeholder": "Mute notifications for 30 min, step outside, text one trusted friend instead of venting publicly"
+            },
+            {
+              "id": "soothe",
+              "label": "Self-Soothers",
+              "placeholder": "Boundary script: 'I can't commit to that right now', deep breathing before family conversations"
+            },
+            {
+              "id": "longer",
+              "label": "Longer Self-Care",
+              "placeholder": "Solo time with no obligations, therapy/counselor appointment, activity that has nothing to do with school"
+            },
+            {
+              "id": "treat",
+              "label": "Treat Yourself",
+              "placeholder": "Hangout that's just for fun — no homework talk allowed"
+            }
+          ],
+          "reflectionPrompts": [
+            "Which relationships drain you vs. refill you?",
+            "What boundary do you need to set this week?"
+          ]
+        },
+        {
+          "id": "stress-management-v4",
+          "label": "Work-School Balance",
+          "content": "Design a stress management menu for balancing a part-time job with school responsibilities.",
+          "builderFields": [
+            {
+              "id": "quick",
+              "label": "Quick Self-Care",
+              "placeholder": "Eat something between shift and homework, 10-minute nap, change clothes to signal 'off work'"
+            },
+            {
+              "id": "soothe",
+              "label": "Self-Soothers",
+              "placeholder": "Remind yourself why you're working (savings goal), ask manager for schedule adjustment, vent to coworker who gets it"
+            },
+            {
+              "id": "longer",
+              "label": "Longer Self-Care",
+              "placeholder": "One day with zero work or homework, sleep in on a day off, meal prep on Sunday to reduce weekday stress"
+            },
+            {
+              "id": "treat",
+              "label": "Treat Yourself",
+              "placeholder": "Spend a small amount of earned money on something purely enjoyable"
+            }
+          ],
+          "reflectionPrompts": [
+            "Are you working more hours than you planned?",
+            "What would you cut first if you had to reduce stress?"
+          ]
+        },
+        {
+          "id": "stress-management-v5",
+          "label": "Post-Traumatic or Crisis Stress",
+          "content": "Build a gentle stress management plan for coping after a community crisis, loss, or traumatic event.",
+          "builderFields": [
+            {
+              "id": "quick",
+              "label": "Quick Self-Care",
+              "placeholder": "Hold ice cube, name 3 things you see, drink warm tea, step into sunlight"
+            },
+            {
+              "id": "soothe",
+              "label": "Self-Soothers",
+              "placeholder": "Call crisis line (988), talk to counselor, write unsent letter, wrap in heavy blanket"
+            },
+            {
+              "id": "longer",
+              "label": "Longer Self-Care",
+              "placeholder": "Attend support group, create a memory ritual, gentle movement (yoga, walking), art without judgment"
+            },
+            {
+              "id": "treat",
+              "label": "Treat Yourself",
+              "placeholder": "Comfort activity from childhood — favorite movie, baking, time with a pet"
+            }
+          ],
+          "reflectionPrompts": [
+            "Who is your safe person to talk to?",
+            "What professional support is available at your school or in your community?"
+          ]
+        }
+      ]
+    },
+    "seal-project-plan": {
+      "variations": [
+        {
+          "id": "seal-project-plan-v1",
+          "label": "Voter Education Project",
+          "content": "Plan a California Civic Engagement Seal project focused on youth voter education and registration.",
+          "builderFields": [
+            {
+              "id": "issue",
+              "label": "Meaningful Issue",
+              "placeholder": "Low youth voter turnout in [County] — only ___% of 18-24 year olds voted in the last election"
+            },
+            {
+              "id": "research",
+              "label": "Research Plan",
+              "placeholder": "County registrar data, CA Civic Engagement Seal requirements, interview League of Women Voters rep"
+            },
+            {
+              "id": "action",
+              "label": "Informed Action",
+              "placeholder": "Host 3 registration workshops, create bilingual voter guide, register ___ students"
+            },
+            {
+              "id": "documentation",
+              "label": "Documentation Plan",
+              "placeholder": "Photos of events, registration count log, student testimonials, reflection essay (500+ words)"
+            }
+          ]
+        },
+        {
+          "id": "seal-project-plan-v2",
+          "label": "Environmental Justice Project",
+          "content": "Plan a Civic Seal project addressing environmental justice in your community.",
+          "builderFields": [
+            {
+              "id": "issue",
+              "label": "Meaningful Issue",
+              "placeholder": "Air pollution disproportionately affects [neighborhood] — EPA EJ screen shows ___ percentile"
+            },
+            {
+              "id": "research",
+              "label": "Research Plan",
+              "placeholder": "EPA data, city climate plan, interviews with residents, review of industrial permits"
+            },
+            {
+              "id": "action",
+              "label": "Informed Action",
+              "placeholder": "Present findings at city council, organize community air quality monitoring, partner with [environmental org]"
+            },
+            {
+              "id": "documentation",
+              "label": "Documentation Plan",
+              "placeholder": "Research report, public comment video, meeting minutes, before/after awareness survey, portfolio"
+            }
+          ]
+        },
+        {
+          "id": "seal-project-plan-v3",
+          "label": "Mental Health Advocacy Project",
+          "content": "Plan a Civic Seal project advocating for improved student mental health services.",
+          "builderFields": [
+            {
+              "id": "issue",
+              "label": "Meaningful Issue",
+              "placeholder": "Student-to-counselor ratio of 1:___ ; ___% of students report untreated anxiety in school survey"
+            },
+            {
+              "id": "research",
+              "label": "Research Plan",
+              "placeholder": "ASCA ratio recommendations, district LCAP, student survey (n=___), counselor interview"
+            },
+            {
+              "id": "action",
+              "label": "Informed Action",
+              "placeholder": "Present to school board, launch peer support pilot, advocate for LCAP funding reallocation"
+            },
+            {
+              "id": "documentation",
+              "label": "Documentation Plan",
+              "placeholder": "Survey data, board presentation slides, peer program handbook, video reflection on democratic principles"
+            }
+          ]
+        },
+        {
+          "id": "seal-project-plan-v4",
+          "label": "Immigrant Rights & Community Support",
+          "content": "Plan a Civic Seal project supporting immigrant communities and advocating for inclusive local policies.",
+          "builderFields": [
+            {
+              "id": "issue",
+              "label": "Meaningful Issue",
+              "placeholder": "Immigrant families in [City] face barriers to ___ (healthcare, education, legal aid)"
+            },
+            {
+              "id": "research",
+              "label": "Research Plan",
+              "placeholder": "Census immigration data, review city sanctuary policies, interview community org leaders"
+            },
+            {
+              "id": "action",
+              "label": "Informed Action",
+              "placeholder": "Know-your-rights workshop, resource fair, public comment at council on sanctuary policy"
+            },
+            {
+              "id": "documentation",
+              "label": "Documentation Plan",
+              "placeholder": "Workshop attendance records, resource guide created, council testimony recording, reflective journal"
+            }
+          ]
+        },
+        {
+          "id": "seal-project-plan-v5",
+          "label": "Civic Education for Middle Schoolers",
+          "content": "Plan a Civic Seal project teaching local government basics to younger students.",
+          "builderFields": [
+            {
+              "id": "issue",
+              "label": "Meaningful Issue",
+              "placeholder": "Middle school students lack exposure to local government — only ___% can name their councilmember"
+            },
+            {
+              "id": "research",
+              "label": "Research Plan",
+              "placeholder": "Pre-assessment quiz, review civics standards, interview middle school teachers and admin"
+            },
+            {
+              "id": "action",
+              "label": "Informed Action",
+              "placeholder": "Deliver 4 workshops, create student government simulation, field trip to city hall"
+            },
+            {
+              "id": "documentation",
+              "label": "Documentation Plan",
+              "placeholder": "Lesson plans, pre/post quiz results, student feedback forms, video of city hall visit, final reflection"
+            }
+          ]
+        }
+      ]
+    },
+    "pitch-builder": {
+      "variations": [
+        {
+          "id": "pitch-builder-v1",
+          "label": "Networking at a Community Event",
+          "content": "Write a 60-second elevator pitch for introducing yourself at a community town hall or civic fair.",
+          "builderFields": [
+            {
+              "id": "intro",
+              "label": "Introduction",
+              "placeholder": "Hi, I'm [Name], a [grade] student at [School] passionate about [issue]"
+            },
+            {
+              "id": "summary",
+              "label": "What You Do",
+              "placeholder": "I lead [club/project] where we [specific action] to address [community need]"
+            },
+            {
+              "id": "value",
+              "label": "Unique Value",
+              "placeholder": "Last semester we [specific measurable achievement] — e.g., registered 50 voters, planted 100 trees"
+            },
+            {
+              "id": "cta",
+              "label": "Call to Action",
+              "placeholder": "I'd love to learn about your work with [their org] — could we exchange contacts?"
+            }
+          ]
+        },
+        {
+          "id": "pitch-builder-v2",
+          "label": "Internship Fair Pitch",
+          "content": "Draft a pitch for a career or internship fair targeting government or nonprofit employers.",
+          "builderFields": [
+            {
+              "id": "intro",
+              "label": "Introduction",
+              "placeholder": "Hi, I'm [Name]. I'm a [grade] student interested in [field: public policy, community organizing, etc.]"
+            },
+            {
+              "id": "summary",
+              "label": "What You Do",
+              "placeholder": "I've [relevant experience: interned at city hall, led voter drive, researched housing policy]"
+            },
+            {
+              "id": "value",
+              "label": "Unique Value",
+              "placeholder": "What sets me apart: [bilingual skills, data analysis, public speaking, lived experience with issue]"
+            },
+            {
+              "id": "cta",
+              "label": "Call to Action",
+              "placeholder": "I'm looking for a summer internship — could I send you my resume or schedule an informational interview?"
+            }
+          ]
+        },
+        {
+          "id": "pitch-builder-v3",
+          "label": "Grant or Sponsorship Pitch",
+          "content": "Create a pitch to secure funding or sponsorship for your civic project.",
+          "builderFields": [
+            {
+              "id": "intro",
+              "label": "Introduction",
+              "placeholder": "I'm [Name], project lead for [Project Name] at [School/Community]"
+            },
+            {
+              "id": "summary",
+              "label": "What You Do",
+              "placeholder": "We're addressing [problem] by [specific intervention] for [number] community members"
+            },
+            {
+              "id": "value",
+              "label": "Unique Value",
+              "placeholder": "Our approach is unique because [student-led, data-driven, community-partnered] — pilot results show [metric]"
+            },
+            {
+              "id": "cta",
+              "label": "Call to Action",
+              "placeholder": "We're seeking $[amount] for [specific use] — could your organization sponsor us or connect us with funders?"
+            }
+          ]
+        },
+        {
+          "id": "pitch-builder-v4",
+          "label": "Media Interview Pitch",
+          "content": "Write a pitch positioning yourself or your project for a local media interview.",
+          "builderFields": [
+            {
+              "id": "intro",
+              "label": "Introduction",
+              "placeholder": "I'm [Name], a [grade] student organizer with [Project/Club]"
+            },
+            {
+              "id": "summary",
+              "label": "What You Do",
+              "placeholder": "We're [current action] because [urgent community issue] affects [number] people in [area]"
+            },
+            {
+              "id": "value",
+              "label": "Unique Value",
+              "placeholder": "Youth perspective on [issue] — we have [original data, personal stories, upcoming event] that hasn't been covered"
+            },
+            {
+              "id": "cta",
+              "label": "Call to Action",
+              "placeholder": "I'd love to discuss a story — we're available [dates] and can connect you with [number] student voices"
+            }
+          ]
+        },
+        {
+          "id": "pitch-builder-v5",
+          "label": "Mentor Meeting Pitch",
+          "content": "Draft a pitch for the opening of an informational interview with a community leader.",
+          "builderFields": [
+            {
+              "id": "intro",
+              "label": "Introduction",
+              "placeholder": "Thank you for meeting with me. I'm [Name], a [grade] student at [School]"
+            },
+            {
+              "id": "summary",
+              "label": "What You Do",
+              "placeholder": "I'm exploring a career in [field] and currently working on [project related to their work]"
+            },
+            {
+              "id": "value",
+              "label": "Unique Value",
+              "placeholder": "I've already [relevant step: researched their work, started a related project, taken relevant courses]"
+            },
+            {
+              "id": "cta",
+              "label": "Call to Action",
+              "placeholder": "I'd appreciate your advice on [specific question] and whether you'd consider mentoring me going forward"
+            }
+          ]
+        }
+      ]
+    },
+    "conflict-scenario": {
+      "variations": [
+        {
+          "id": "conflict-scenario-v1",
+          "label": "Group Project Dispute",
+          "content": "Scenario: Your civics group project team is split — two members did most of the work while others contributed little, but everyone wants equal credit. One member is now refusing to attend meetings.\n\nApply negotiation, compromise, and active listening. What is each person's goal? What would a win-win look like?",
+          "reflectionPrompts": [
+            "What is each teammate actually afraid of or frustrated about?",
+            "How would you use 'we' language to reframe this as a team problem?",
+            "What compromise on credit and future workload is fair?"
+          ]
+        },
+        {
+          "id": "conflict-scenario-v2",
+          "label": "Student Government Election Tension",
+          "content": "Scenario: You and your friend both ran for student body president. You won, but your friend is spreading rumors that the election was unfair and has stopped speaking to you.\n\nHow would you use conflict resolution strategies to repair the relationship while addressing the rumors?",
+          "reflectionPrompts": [
+            "What does your friend need to feel heard?",
+            "How can you address the public rumor without escalating privately?",
+            "What compromise preserves both the friendship and your leadership credibility?"
+          ]
+        },
+        {
+          "id": "conflict-scenario-v3",
+          "label": "Family vs. Civic Commitment",
+          "content": "Scenario: Your parents want you to reduce extracurriculars and focus on grades, but you're leading a civic project with a public meeting deadline next week. The argument escalated last night.\n\nHow would you negotiate a compromise using active listening and clear communication?",
+          "reflectionPrompts": [
+            "What is your parents' underlying concern — grades, safety, time, something else?",
+            "How can you demonstrate that civic work builds skills they value?",
+            "What specific compromise (limited hours, grade check-in) could work?"
+          ]
+        },
+        {
+          "id": "conflict-scenario-v4",
+          "label": "Social Media Advocacy Backlash",
+          "content": "Scenario: You posted about a controversial local policy on social media. Classmates you considered friends left hostile comments, and someone shared your post in a group chat mocking you.\n\nHow would you de-escalate, listen to opposing views, and decide whether to engage further?",
+          "reflectionPrompts": [
+            "What goal does each side have — persuasion, respect, or just venting?",
+            "When should you respond publicly vs. have a private conversation?",
+            "What would a win-win look like if you still disagree on the policy?"
+          ]
+        },
+        {
+          "id": "conflict-scenario-v5",
+          "label": "Club Funding Disagreement",
+          "content": "Scenario: Your school's civic engagement club received a small grant. Members disagree on spending: half want to fund a voter registration drive, half want to pay for a field trip to the state capitol. The debate has become personal.\n\nApply negotiation and compromise to reach a decision everyone can accept.",
+          "reflectionPrompts": [
+            "What does each faction value most — impact, experience, visibility?",
+            "Could a partial funding split work, or is there a third option?",
+            "How do you prevent this dispute from damaging club cohesion long-term?"
+          ]
+        }
+      ]
+    }
+  }
+}

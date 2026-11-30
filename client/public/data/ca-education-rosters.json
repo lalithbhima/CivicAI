@@ -1,0 +1,412 @@
+{
+  "generatedAt": "2026-08-26T00:21:46.782Z",
+  "countyBoards": {
+    "Napa": {
+      "officials": [
+        {
+          "name": "Don J. Huffman",
+          "title": "County Board of Education — Area 1",
+          "office": "Napa County Board of Education",
+          "website": "https://www.napacoe.org",
+          "source": "County education board (live)"
+        },
+        {
+          "name": "Janna Waldinger",
+          "title": "County Board of Education — Area 2",
+          "office": "Napa County Board of Education",
+          "website": "https://www.napacoe.org",
+          "source": "County education board (live)"
+        },
+        {
+          "name": "Sindy Biederman",
+          "title": "County Board of Education — Area 3",
+          "office": "Napa County Board of Education",
+          "website": "https://www.napacoe.org",
+          "source": "County education board (live)"
+        },
+        {
+          "name": "Nadine Wade-Gravett",
+          "title": "County Board of Education — Area 4",
+          "office": "Napa County Board of Education",
+          "website": "https://www.napacoe.org",
+          "source": "County education board (live)"
+        },
+        {
+          "name": "Gerald Parrott",
+          "title": "County Board of Education — Area 5",
+          "office": "Napa County Board of Education",
+          "website": "https://www.napacoe.org",
+          "source": "County education board (live)"
+        },
+        {
+          "name": "Jean Donaldson",
+          "title": "County Board of Education — Area 6",
+          "office": "Napa County Board of Education",
+          "website": "https://www.napacoe.org",
+          "source": "County education board (live)"
+        },
+        {
+          "name": "Jennifer Kresge",
+          "title": "County Board of Education — Area 7",
+          "office": "Napa County Board of Education",
+          "website": "https://www.napacoe.org",
+          "source": "County education board (live)"
+        }
+      ],
+      "sourceUrl": "https://www.napacoe.org",
+      "fetchedAt": "2026-08-26T00:16:54.195Z"
+    },
+    "Riverside": {
+      "officials": [
+        {
+          "name": "Kim Joseph Cousins",
+          "title": "County Board of Education — Area 1",
+          "office": "Riverside County Board of Education",
+          "website": "https://www.rcoe.us/about-us/board-of-education",
+          "source": "County education board (Internet Archive 20260612)"
+        },
+        {
+          "name": "Vice President",
+          "title": "County Board of Education — Area 2",
+          "office": "Riverside County Board of Education",
+          "website": "https://www.rcoe.us/about-us/board-of-education",
+          "source": "County education board (Internet Archive 20260612)"
+        },
+        {
+          "name": "Jamie Azpeitia-Sachs",
+          "title": "County Board of Education — Area 3",
+          "office": "Riverside County Board of Education",
+          "website": "https://www.rcoe.us/about-us/board-of-education",
+          "source": "County education board (Internet Archive 20260612)"
+        },
+        {
+          "name": "Bruce N. Dennis",
+          "title": "County Board of Education — Area 4",
+          "office": "Riverside County Board of Education",
+          "website": "https://www.rcoe.us/about-us/board-of-education",
+          "source": "County education board (Internet Archive 20260612)"
+        },
+        {
+          "name": "Elizabeth F. Romero",
+          "title": "County Board of Education — Area 6",
+          "office": "Riverside County Board of Education",
+          "website": "https://www.rcoe.us/about-us/board-of-education",
+          "source": "County education board (Internet Archive 20260612)"
+        },
+        {
+          "name": "Jennifer Mejares Pham",
+          "title": "County Board of Education — Area 7",
+          "office": "Riverside County Board of Education",
+          "website": "https://www.rcoe.us/about-us/board-of-education",
+          "source": "County education board (Internet Archive 20260612)"
+        }
+      ],
+      "sourceUrl": "https://www.rcoe.us/about-us/board-of-education",
+      "fetchedAt": "2026-08-26T00:17:54.977Z"
+    },
+    "Sacramento": {
+      "officials": [
+        {
+          "name": "Mariana Corona Sabeniano",
+          "title": "President · County Board of Education — Area 2",
+          "office": "Sacramento County Board of Education",
+          "website": "https://www.scoe.net/About/Board-of-Education/Sacramento-County-Board-of-Education/",
+          "source": "County education board (Internet Archive 20260411)"
+        },
+        {
+          "name": "Paul A. Keefer",
+          "title": "Vice President · County Board of Education — Area 3",
+          "office": "Sacramento County Board of Education",
+          "website": "https://www.scoe.net/About/Board-of-Education/Sacramento-County-Board-of-Education/",
+          "source": "County education board (Internet Archive 20260411)"
+        },
+        {
+          "name": "Bina Lefkovitz",
+          "title": "County Board of Education — Area 1",
+          "office": "Sacramento County Board of Education",
+          "website": "https://www.scoe.net/About/Board-of-Education/Sacramento-County-Board-of-Education/",
+          "source": "County education board (Internet Archive 20260411)"
+        },
+        {
+          "name": "Vanessa D. Caigoy",
+          "title": "County Board of Education — Area 4",
+          "office": "Sacramento County Board of Education",
+          "website": "https://www.scoe.net/About/Board-of-Education/Sacramento-County-Board-of-Education/",
+          "source": "County education board (Internet Archive 20260411)"
+        },
+        {
+          "name": "O. Alfred Brown",
+          "title": "County Board of Education — Area 5",
+          "office": "Sacramento County Board of Education",
+          "website": "https://www.scoe.net/About/Board-of-Education/Sacramento-County-Board-of-Education/",
+          "source": "County education board (Internet Archive 20260411)"
+        },
+        {
+          "name": "Heather Davis",
+          "title": "County Board of Education — Area 6",
+          "office": "Sacramento County Board of Education",
+          "website": "https://www.scoe.net/About/Board-of-Education/Sacramento-County-Board-of-Education/",
+          "source": "County education board (Internet Archive 20260411)"
+        },
+        {
+          "name": "Harold Fong",
+          "title": "County Board of Education — Area 7",
+          "office": "Sacramento County Board of Education",
+          "website": "https://www.scoe.net/About/Board-of-Education/Sacramento-County-Board-of-Education/",
+          "source": "County education board (Internet Archive 20260411)"
+        }
+      ],
+      "sourceUrl": "https://www.scoe.net/About/Board-of-Education/Sacramento-County-Board-of-Education/",
+      "fetchedAt": "2026-08-26T00:17:31.717Z"
+    }
+  },
+  "districtBoards": {
+    "Folsom-Cordova Unified": {
+      "officials": [
+        {
+          "name": "YK Chalamcherla",
+          "title": "School Board Trustee — Area 2",
+          "office": "Folsom-Cordova Unified School District",
+          "website": "https://ballotpedia.org/Folsom-Cordova_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Christopher Clark",
+          "title": "School Board Trustee — Area 4",
+          "office": "Folsom-Cordova Unified School District",
+          "website": "https://ballotpedia.org/Folsom-Cordova_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Jennifer Laret",
+          "title": "School Board Trustee — Area 5",
+          "office": "Folsom-Cordova Unified School District",
+          "website": "https://ballotpedia.org/Folsom-Cordova_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Kara Lofthouse",
+          "title": "School Board Trustee — Area 1",
+          "office": "Folsom-Cordova Unified School District",
+          "website": "https://ballotpedia.org/Folsom-Cordova_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "David Reid",
+          "title": "School Board Trustee — Area 3",
+          "office": "Folsom-Cordova Unified School District",
+          "website": "https://ballotpedia.org/Folsom-Cordova_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        }
+      ],
+      "sourceUrl": "https://ballotpedia.org/Folsom-Cordova_Unified_School_District,_California",
+      "fetchedAt": "2026-08-26T00:18:51.398Z"
+    },
+    "Elk Grove Unified": {
+      "officials": [
+        {
+          "name": "Jennifer Ballerini",
+          "title": "School Board Trustee — Trustee Area 6",
+          "office": "Elk Grove Unified School District",
+          "website": "https://ballotpedia.org/Elk_Grove_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Susan Davis",
+          "title": "School Board Trustee — Trustee Area 1",
+          "office": "Elk Grove Unified School District",
+          "website": "https://ballotpedia.org/Elk_Grove_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Heidi Moore",
+          "title": "School Board Trustee — Trustee Area 7",
+          "office": "Elk Grove Unified School District",
+          "website": "https://ballotpedia.org/Elk_Grove_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Sean Yang",
+          "title": "School Board Trustee — Trustee Area 3",
+          "office": "Elk Grove Unified School District",
+          "website": "https://ballotpedia.org/Elk_Grove_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Delia Baulwin",
+          "title": "School Board Trustee — Trustee Area 4",
+          "office": "Elk Grove Unified School District",
+          "website": "https://ballotpedia.org/Elk_Grove_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Michael Vargas",
+          "title": "School Board Trustee — Trustee Area 2",
+          "office": "Elk Grove Unified School District",
+          "website": "https://ballotpedia.org/Elk_Grove_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Elizabeth Albiani",
+          "title": "School Board Trustee — Trustee Area 5",
+          "office": "Elk Grove Unified School District",
+          "website": "https://ballotpedia.org/Elk_Grove_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        }
+      ],
+      "sourceUrl": "https://ballotpedia.org/Elk_Grove_Unified_School_District,_California",
+      "fetchedAt": "2026-08-26T00:19:07.146Z"
+    },
+    "Los Angeles Unified": {
+      "officials": [
+        {
+          "name": "Karla Griego",
+          "title": "School Board Trustee — District 5",
+          "office": "Los Angeles Unified School District",
+          "website": "https://ballotpedia.org/Los_Angeles_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Sherlett Hendy Newbill",
+          "title": "School Board Trustee — District 1",
+          "office": "Los Angeles Unified School District",
+          "website": "https://ballotpedia.org/Los_Angeles_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Tanya Ortiz Franklin",
+          "title": "School Board Trustee — District 7",
+          "office": "Los Angeles Unified School District",
+          "website": "https://ballotpedia.org/Los_Angeles_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Scott Mark Schmerelson",
+          "title": "School Board Trustee — District 3",
+          "office": "Los Angeles Unified School District",
+          "website": "https://ballotpedia.org/Los_Angeles_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Rocío Rivas",
+          "title": "School Board Trustee — District 2",
+          "office": "Los Angeles Unified School District",
+          "website": "https://ballotpedia.org/Los_Angeles_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Kelly Gonez",
+          "title": "School Board Trustee — District 6",
+          "office": "Los Angeles Unified School District",
+          "website": "https://ballotpedia.org/Los_Angeles_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Nick Melvoin",
+          "title": "School Board Trustee — District 4",
+          "office": "Los Angeles Unified School District",
+          "website": "https://ballotpedia.org/Los_Angeles_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        }
+      ],
+      "sourceUrl": "https://ballotpedia.org/Los_Angeles_Unified_School_District,_California",
+      "fetchedAt": "2026-08-26T00:19:34.105Z"
+    },
+    "San Diego Unified": {
+      "officials": [
+        {
+          "name": "Sabrina Bazzo",
+          "title": "School Board Trustee — District A",
+          "office": "San Diego Unified School District",
+          "website": "https://ballotpedia.org/San_Diego_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Sharon Whitehurst-Payne",
+          "title": "School Board Trustee — District E",
+          "office": "San Diego Unified School District",
+          "website": "https://ballotpedia.org/San_Diego_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Richard Barrera",
+          "title": "School Board Trustee — District D",
+          "office": "San Diego Unified School District",
+          "website": "https://ballotpedia.org/San_Diego_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Shana Hazan",
+          "title": "School Board Trustee — District B",
+          "office": "San Diego Unified School District",
+          "website": "https://ballotpedia.org/San_Diego_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Cody Petterson",
+          "title": "School Board Trustee — District C",
+          "office": "San Diego Unified School District",
+          "website": "https://ballotpedia.org/San_Diego_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        }
+      ],
+      "sourceUrl": "https://ballotpedia.org/San_Diego_Unified_School_District,_California",
+      "fetchedAt": "2026-08-26T00:20:04.995Z"
+    },
+    "Oakland Unified": {
+      "officials": [
+        {
+          "name": "Patrice Berry",
+          "title": "School Board Trustee — District 5",
+          "office": "Oakland Unified School District",
+          "website": "https://ballotpedia.org/Oakland_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Rachel Latta",
+          "title": "School Board Trustee — District 1",
+          "office": "Oakland Unified School District",
+          "website": "https://ballotpedia.org/Oakland_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Clifford Thompson",
+          "title": "School Board Trustee — District 7",
+          "office": "Oakland Unified School District",
+          "website": "https://ballotpedia.org/Oakland_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "VanCedric Williams",
+          "title": "School Board Trustee — District 3",
+          "office": "Oakland Unified School District",
+          "website": "https://ballotpedia.org/Oakland_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Valarie Bachelor",
+          "title": "School Board Trustee — District 6",
+          "office": "Oakland Unified School District",
+          "website": "https://ballotpedia.org/Oakland_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Jennifer Brouhard",
+          "title": "School Board Trustee — District 2",
+          "office": "Oakland Unified School District",
+          "website": "https://ballotpedia.org/Oakland_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        },
+        {
+          "name": "Mike Hutchinson",
+          "title": "School Board Trustee — District 4",
+          "office": "Oakland Unified School District",
+          "website": "https://ballotpedia.org/Oakland_Unified_School_District,_California",
+          "source": "Ballotpedia (live elections table)"
+        }
+      ],
+      "sourceUrl": "https://ballotpedia.org/Oakland_Unified_School_District,_California",
+      "fetchedAt": "2026-08-26T00:21:46.782Z"
+    }
+  }
+}

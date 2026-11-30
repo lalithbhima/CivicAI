@@ -1,0 +1,875 @@
+{
+  "generatedAt": "2026-08-28T23:00:06.515Z",
+  "counties": {
+    "Madera": {
+      "site": "https://www.mcsos.org",
+      "boardUrls": [
+        "https://www.mcsos.org/About/Board-of-Education/Madera-County-Board-of-Education/",
+        "https://www.mcsos.org/About/Board-of-Education/Madera-County-Board-of-Education",
+        "https://www.mcsos.org/About/Board-of-Education",
+        "https://www.mcsos.org/about/board-of-education",
+        "https://www.mcsos.org/governing-board",
+        "https://www.mcsos.org/board-of-education",
+        "https://www.mcsos.org/county-board-of-education",
+        "https://www.mcsos.org/about-us/board-of-education",
+        "https://www.mcsos.org/about/board",
+        "https://www.mcsos.org/About/Board-of-Education/"
+      ]
+    },
+    "Orange": {
+      "site": "https://www.ocde.us",
+      "boardUrls": [
+        "https://www.ocde.us/About/Board-of-Education/Orange-County-Board-of-Education/",
+        "https://www.ocde.us/About/Board-of-Education/Orange-County-Board-of-Education",
+        "https://www.ocde.us/About/Board-of-Education",
+        "https://www.ocde.us/about/board-of-education",
+        "https://www.ocde.us/governing-board",
+        "https://www.ocde.us/board-of-education",
+        "https://www.ocde.us/county-board-of-education",
+        "https://www.ocde.us/about-us/board-of-education",
+        "https://www.ocde.us/about/board",
+        "https://www.ocde.us/About/Board-of-Education/"
+      ]
+    },
+    "Tehama": {
+      "site": "https://www.tehamaschools.org",
+      "boardUrls": [
+        "https://www.tehamaschools.org/About/Board-of-Education/Tehama-County-Board-of-Education/",
+        "https://www.tehamaschools.org/About/Board-of-Education/Tehama-County-Board-of-Education",
+        "https://www.tehamaschools.org/About/Board-of-Education",
+        "https://www.tehamaschools.org/about/board-of-education",
+        "https://www.tehamaschools.org/governing-board",
+        "https://www.tehamaschools.org/board-of-education",
+        "https://www.tehamaschools.org/county-board-of-education",
+        "https://www.tehamaschools.org/about-us/board-of-education",
+        "https://www.tehamaschools.org/about/board",
+        "https://www.tehamaschools.org/About/Board-of-Education/"
+      ]
+    },
+    "Tuolumne": {
+      "site": "https://www.tcsos.us",
+      "boardUrls": [
+        "https://www.tcsos.us/About/Board-of-Education/Tuolumne-County-Board-of-Education/",
+        "https://www.tcsos.us/About/Board-of-Education/Tuolumne-County-Board-of-Education",
+        "https://www.tcsos.us/About/Board-of-Education",
+        "https://www.tcsos.us/about/board-of-education",
+        "https://www.tcsos.us/governing-board",
+        "https://www.tcsos.us/board-of-education",
+        "https://www.tcsos.us/county-board-of-education",
+        "https://www.tcsos.us/about-us/board-of-education",
+        "https://www.tcsos.us/about/board",
+        "https://www.tcsos.us/About/Board-of-Education/"
+      ]
+    },
+    "Alameda": {
+      "site": "https://www.acoe.org",
+      "boardUrls": [
+        "https://www.acoe.org/About/Board-of-Education/Alameda-County-Board-of-Education/",
+        "https://www.acoe.org/About/Board-of-Education/Alameda-County-Board-of-Education",
+        "https://www.acoe.org/About/Board-of-Education",
+        "https://www.acoe.org/about/board-of-education",
+        "https://www.acoe.org/governing-board",
+        "https://www.acoe.org/board-of-education",
+        "https://www.acoe.org/county-board-of-education",
+        "https://www.acoe.org/about-us/board-of-education",
+        "https://www.acoe.org/about/board",
+        "https://www.acoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Alpine": {
+      "site": "https://www.alpinestudents.org",
+      "boardUrls": [
+        "https://www.alpinestudents.org/About/Board-of-Education/Alpine-County-Board-of-Education/",
+        "https://www.alpinestudents.org/About/Board-of-Education/Alpine-County-Board-of-Education",
+        "https://www.alpinestudents.org/About/Board-of-Education",
+        "https://www.alpinestudents.org/about/board-of-education",
+        "https://www.alpinestudents.org/governing-board",
+        "https://www.alpinestudents.org/board-of-education",
+        "https://www.alpinestudents.org/county-board-of-education",
+        "https://www.alpinestudents.org/about-us/board-of-education",
+        "https://www.alpinestudents.org/about/board",
+        "https://www.alpinestudents.org/About/Board-of-Education/"
+      ]
+    },
+    "Amador": {
+      "site": "https://www.amadorcoe.org",
+      "boardUrls": [
+        "https://www.amadorcoe.org/About/Board-of-Education/Amador-County-Board-of-Education/",
+        "https://www.amadorcoe.org/About/Board-of-Education/Amador-County-Board-of-Education",
+        "https://www.amadorcoe.org/About/Board-of-Education",
+        "https://www.amadorcoe.org/about/board-of-education",
+        "https://www.amadorcoe.org/governing-board",
+        "https://www.amadorcoe.org/board-of-education",
+        "https://www.amadorcoe.org/county-board-of-education",
+        "https://www.amadorcoe.org/about-us/board-of-education",
+        "https://www.amadorcoe.org/about/board",
+        "https://www.amadorcoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Butte": {
+      "site": "https://www.bcoe.org",
+      "boardUrls": [
+        "https://www.bcoe.org/About/Board-of-Education/Butte-County-Board-of-Education/",
+        "https://www.bcoe.org/About/Board-of-Education/Butte-County-Board-of-Education",
+        "https://www.bcoe.org/About/Board-of-Education",
+        "https://www.bcoe.org/about/board-of-education",
+        "https://www.bcoe.org/governing-board",
+        "https://www.bcoe.org/board-of-education",
+        "https://www.bcoe.org/county-board-of-education",
+        "https://www.bcoe.org/about-us/board-of-education",
+        "https://www.bcoe.org/about/board",
+        "https://www.bcoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Calaveras": {
+      "site": "https://www.ccoe.k12.ca.us",
+      "boardUrls": [
+        "https://www.ccoe.k12.ca.us/About/Board-of-Education/Calaveras-County-Board-of-Education/",
+        "https://www.ccoe.k12.ca.us/About/Board-of-Education/Calaveras-County-Board-of-Education",
+        "https://www.ccoe.k12.ca.us/About/Board-of-Education",
+        "https://www.ccoe.k12.ca.us/about/board-of-education",
+        "https://www.ccoe.k12.ca.us/governing-board",
+        "https://www.ccoe.k12.ca.us/board-of-education",
+        "https://www.ccoe.k12.ca.us/county-board-of-education",
+        "https://www.ccoe.k12.ca.us/about-us/board-of-education",
+        "https://www.ccoe.k12.ca.us/about/board",
+        "https://www.ccoe.k12.ca.us/About/Board-of-Education/"
+      ]
+    },
+    "Colusa": {
+      "site": "https://www.ccoe.net",
+      "boardUrls": [
+        "https://www.ccoe.net/About/Board-of-Education/Colusa-County-Board-of-Education/",
+        "https://www.ccoe.net/About/Board-of-Education/Colusa-County-Board-of-Education",
+        "https://www.ccoe.net/About/Board-of-Education",
+        "https://www.ccoe.net/about/board-of-education",
+        "https://www.ccoe.net/governing-board",
+        "https://www.ccoe.net/board-of-education",
+        "https://www.ccoe.net/county-board-of-education",
+        "https://www.ccoe.net/about-us/board-of-education",
+        "https://www.ccoe.net/about/board",
+        "https://www.ccoe.net/About/Board-of-Education/"
+      ]
+    },
+    "Contra Costa": {
+      "site": "https://www.cocoschools.org",
+      "boardUrls": [
+        "https://www.cocoschools.org/About/Board-of-Education/Contra-Costa-County-Board-of-Education/",
+        "https://www.cocoschools.org/About/Board-of-Education/Contra-Costa-County-Board-of-Education",
+        "https://www.cocoschools.org/About/Board-of-Education",
+        "https://www.cocoschools.org/about/board-of-education",
+        "https://www.cocoschools.org/governing-board",
+        "https://www.cocoschools.org/board-of-education",
+        "https://www.cocoschools.org/county-board-of-education",
+        "https://www.cocoschools.org/about-us/board-of-education",
+        "https://www.cocoschools.org/about/board",
+        "https://www.cocoschools.org/About/Board-of-Education/"
+      ]
+    },
+    "Del Norte": {
+      "site": "https://www.dncoe.org",
+      "boardUrls": [
+        "https://www.dncoe.org/About/Board-of-Education/Del-Norte-County-Board-of-Education/",
+        "https://www.dncoe.org/About/Board-of-Education/Del-Norte-County-Board-of-Education",
+        "https://www.dncoe.org/About/Board-of-Education",
+        "https://www.dncoe.org/about/board-of-education",
+        "https://www.dncoe.org/governing-board",
+        "https://www.dncoe.org/board-of-education",
+        "https://www.dncoe.org/county-board-of-education",
+        "https://www.dncoe.org/about-us/board-of-education",
+        "https://www.dncoe.org/about/board",
+        "https://www.dncoe.org/About/Board-of-Education/"
+      ]
+    },
+    "El Dorado": {
+      "site": "https://www.edcoe.org",
+      "boardUrls": [
+        "https://www.edcoe.org/About/Board-of-Education/El-Dorado-County-Board-of-Education/",
+        "https://www.edcoe.org/About/Board-of-Education/El-Dorado-County-Board-of-Education",
+        "https://www.edcoe.org/About/Board-of-Education",
+        "https://www.edcoe.org/about/board-of-education",
+        "https://www.edcoe.org/governing-board",
+        "https://www.edcoe.org/board-of-education",
+        "https://www.edcoe.org/county-board-of-education",
+        "https://www.edcoe.org/about-us/board-of-education",
+        "https://www.edcoe.org/about/board",
+        "https://www.edcoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Fresno": {
+      "site": "https://www.fcoe.org",
+      "boardUrls": [
+        "https://www.fcoe.org/About/Board-of-Education/Fresno-County-Board-of-Education/",
+        "https://www.fcoe.org/About/Board-of-Education/Fresno-County-Board-of-Education",
+        "https://www.fcoe.org/About/Board-of-Education",
+        "https://www.fcoe.org/about/board-of-education",
+        "https://www.fcoe.org/governing-board",
+        "https://www.fcoe.org/board-of-education",
+        "https://www.fcoe.org/county-board-of-education",
+        "https://www.fcoe.org/about-us/board-of-education",
+        "https://www.fcoe.org/about/board",
+        "https://www.fcoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Glenn": {
+      "site": "https://www.glenncoe.org",
+      "boardUrls": [
+        "https://www.glenncoe.org/About/Board-of-Education/Glenn-County-Board-of-Education/",
+        "https://www.glenncoe.org/About/Board-of-Education/Glenn-County-Board-of-Education",
+        "https://www.glenncoe.org/About/Board-of-Education",
+        "https://www.glenncoe.org/about/board-of-education",
+        "https://www.glenncoe.org/governing-board",
+        "https://www.glenncoe.org/board-of-education",
+        "https://www.glenncoe.org/county-board-of-education",
+        "https://www.glenncoe.org/about-us/board-of-education",
+        "https://www.glenncoe.org/about/board",
+        "https://www.glenncoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Humboldt": {
+      "site": "https://http://hcoe.org",
+      "boardUrls": [
+        "https://http://hcoe.org/About/Board-of-Education/Humboldt-County-Board-of-Education/",
+        "https://http://hcoe.org/About/Board-of-Education/Humboldt-County-Board-of-Education",
+        "https://http://hcoe.org/About/Board-of-Education",
+        "https://http://hcoe.org/about/board-of-education",
+        "https://http://hcoe.org/governing-board",
+        "https://http://hcoe.org/board-of-education",
+        "https://http://hcoe.org/county-board-of-education",
+        "https://http://hcoe.org/about-us/board-of-education",
+        "https://http://hcoe.org/about/board",
+        "https://http://hcoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Imperial": {
+      "site": "https://www.icoe.org",
+      "boardUrls": [
+        "https://www.icoe.org/About/Board-of-Education/Imperial-County-Board-of-Education/",
+        "https://www.icoe.org/About/Board-of-Education/Imperial-County-Board-of-Education",
+        "https://www.icoe.org/About/Board-of-Education",
+        "https://www.icoe.org/about/board-of-education",
+        "https://www.icoe.org/governing-board",
+        "https://www.icoe.org/board-of-education",
+        "https://www.icoe.org/county-board-of-education",
+        "https://www.icoe.org/about-us/board-of-education",
+        "https://www.icoe.org/about/board",
+        "https://www.icoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Inyo": {
+      "site": "https://www.inyocoe.org",
+      "boardUrls": [
+        "https://www.inyocoe.org/About/Board-of-Education/Inyo-County-Board-of-Education/",
+        "https://www.inyocoe.org/About/Board-of-Education/Inyo-County-Board-of-Education",
+        "https://www.inyocoe.org/About/Board-of-Education",
+        "https://www.inyocoe.org/about/board-of-education",
+        "https://www.inyocoe.org/governing-board",
+        "https://www.inyocoe.org/board-of-education",
+        "https://www.inyocoe.org/county-board-of-education",
+        "https://www.inyocoe.org/about-us/board-of-education",
+        "https://www.inyocoe.org/about/board",
+        "https://www.inyocoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Kern": {
+      "site": "https://www.kern.org",
+      "boardUrls": [
+        "https://www.kern.org/About/Board-of-Education/Kern-County-Board-of-Education/",
+        "https://www.kern.org/About/Board-of-Education/Kern-County-Board-of-Education",
+        "https://www.kern.org/About/Board-of-Education",
+        "https://www.kern.org/about/board-of-education",
+        "https://www.kern.org/governing-board",
+        "https://www.kern.org/board-of-education",
+        "https://www.kern.org/county-board-of-education",
+        "https://www.kern.org/about-us/board-of-education",
+        "https://www.kern.org/about/board",
+        "https://www.kern.org/About/Board-of-Education/"
+      ]
+    },
+    "Kings": {
+      "site": "https://www.kingscoe.org",
+      "boardUrls": [
+        "https://www.kingscoe.org/About/Board-of-Education/Kings-County-Board-of-Education/",
+        "https://www.kingscoe.org/About/Board-of-Education/Kings-County-Board-of-Education",
+        "https://www.kingscoe.org/About/Board-of-Education",
+        "https://www.kingscoe.org/about/board-of-education",
+        "https://www.kingscoe.org/governing-board",
+        "https://www.kingscoe.org/board-of-education",
+        "https://www.kingscoe.org/county-board-of-education",
+        "https://www.kingscoe.org/about-us/board-of-education",
+        "https://www.kingscoe.org/about/board",
+        "https://www.kingscoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Lake": {
+      "site": "https://www.lakecoe.org",
+      "boardUrls": [
+        "https://www.lakecoe.org/About/Board-of-Education/Lake-County-Board-of-Education/",
+        "https://www.lakecoe.org/About/Board-of-Education/Lake-County-Board-of-Education",
+        "https://www.lakecoe.org/About/Board-of-Education",
+        "https://www.lakecoe.org/about/board-of-education",
+        "https://www.lakecoe.org/governing-board",
+        "https://www.lakecoe.org/board-of-education",
+        "https://www.lakecoe.org/county-board-of-education",
+        "https://www.lakecoe.org/about-us/board-of-education",
+        "https://www.lakecoe.org/about/board",
+        "https://www.lakecoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Lassen": {
+      "site": "https://www.lcoe.org",
+      "boardUrls": [
+        "https://www.lcoe.org/About/Board-of-Education/Lassen-County-Board-of-Education/",
+        "https://www.lcoe.org/About/Board-of-Education/Lassen-County-Board-of-Education",
+        "https://www.lcoe.org/About/Board-of-Education",
+        "https://www.lcoe.org/about/board-of-education",
+        "https://www.lcoe.org/governing-board",
+        "https://www.lcoe.org/board-of-education",
+        "https://www.lcoe.org/county-board-of-education",
+        "https://www.lcoe.org/about-us/board-of-education",
+        "https://www.lcoe.org/about/board",
+        "https://www.lcoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Los Angeles": {
+      "site": "https://www.lacoe.edu",
+      "boardUrls": [
+        "https://www.lacoe.edu/About/Board-of-Education/Los-Angeles-County-Board-of-Education/",
+        "https://www.lacoe.edu/About/Board-of-Education/Los-Angeles-County-Board-of-Education",
+        "https://www.lacoe.edu/About/Board-of-Education",
+        "https://www.lacoe.edu/about/board-of-education",
+        "https://www.lacoe.edu/governing-board",
+        "https://www.lacoe.edu/board-of-education",
+        "https://www.lacoe.edu/county-board-of-education",
+        "https://www.lacoe.edu/about-us/board-of-education",
+        "https://www.lacoe.edu/about/board",
+        "https://www.lacoe.edu/About/Board-of-Education/"
+      ]
+    },
+    "Marin": {
+      "site": "https://www.marinschools.org",
+      "boardUrls": [
+        "https://www.marinschools.org/About/Board-of-Education/Marin-County-Board-of-Education/",
+        "https://www.marinschools.org/About/Board-of-Education/Marin-County-Board-of-Education",
+        "https://www.marinschools.org/About/Board-of-Education",
+        "https://www.marinschools.org/about/board-of-education",
+        "https://www.marinschools.org/governing-board",
+        "https://www.marinschools.org/board-of-education",
+        "https://www.marinschools.org/county-board-of-education",
+        "https://www.marinschools.org/about-us/board-of-education",
+        "https://www.marinschools.org/about/board",
+        "https://www.marinschools.org/About/Board-of-Education/"
+      ]
+    },
+    "Mariposa": {
+      "site": "https://www.mariposa.k12.ca.us",
+      "boardUrls": [
+        "https://www.mariposa.k12.ca.us/About/Board-of-Education/Mariposa-County-Board-of-Education/",
+        "https://www.mariposa.k12.ca.us/About/Board-of-Education/Mariposa-County-Board-of-Education",
+        "https://www.mariposa.k12.ca.us/About/Board-of-Education",
+        "https://www.mariposa.k12.ca.us/about/board-of-education",
+        "https://www.mariposa.k12.ca.us/governing-board",
+        "https://www.mariposa.k12.ca.us/board-of-education",
+        "https://www.mariposa.k12.ca.us/county-board-of-education",
+        "https://www.mariposa.k12.ca.us/about-us/board-of-education",
+        "https://www.mariposa.k12.ca.us/about/board",
+        "https://www.mariposa.k12.ca.us/About/Board-of-Education/"
+      ]
+    },
+    "Mendocino": {
+      "site": "https://www.mcoe.us",
+      "boardUrls": [
+        "https://www.mcoe.us/About/Board-of-Education/Mendocino-County-Board-of-Education/",
+        "https://www.mcoe.us/About/Board-of-Education/Mendocino-County-Board-of-Education",
+        "https://www.mcoe.us/About/Board-of-Education",
+        "https://www.mcoe.us/about/board-of-education",
+        "https://www.mcoe.us/governing-board",
+        "https://www.mcoe.us/board-of-education",
+        "https://www.mcoe.us/county-board-of-education",
+        "https://www.mcoe.us/about-us/board-of-education",
+        "https://www.mcoe.us/about/board",
+        "https://www.mcoe.us/About/Board-of-Education/"
+      ]
+    },
+    "Merced": {
+      "site": "https://www.mcoe.org",
+      "boardUrls": [
+        "https://www.mcoe.org/About/Board-of-Education/Merced-County-Board-of-Education/",
+        "https://www.mcoe.org/About/Board-of-Education/Merced-County-Board-of-Education",
+        "https://www.mcoe.org/About/Board-of-Education",
+        "https://www.mcoe.org/about/board-of-education",
+        "https://www.mcoe.org/governing-board",
+        "https://www.mcoe.org/board-of-education",
+        "https://www.mcoe.org/county-board-of-education",
+        "https://www.mcoe.org/about-us/board-of-education",
+        "https://www.mcoe.org/about/board",
+        "https://www.mcoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Modoc": {
+      "site": "https://www.modoccoe.k12.ca.us",
+      "boardUrls": [
+        "https://www.modoccoe.k12.ca.us/About/Board-of-Education/Modoc-County-Board-of-Education/",
+        "https://www.modoccoe.k12.ca.us/About/Board-of-Education/Modoc-County-Board-of-Education",
+        "https://www.modoccoe.k12.ca.us/About/Board-of-Education",
+        "https://www.modoccoe.k12.ca.us/about/board-of-education",
+        "https://www.modoccoe.k12.ca.us/governing-board",
+        "https://www.modoccoe.k12.ca.us/board-of-education",
+        "https://www.modoccoe.k12.ca.us/county-board-of-education",
+        "https://www.modoccoe.k12.ca.us/about-us/board-of-education",
+        "https://www.modoccoe.k12.ca.us/about/board",
+        "https://www.modoccoe.k12.ca.us/About/Board-of-Education/"
+      ]
+    },
+    "Mono": {
+      "site": "https://www.monocoe.org",
+      "boardUrls": [
+        "https://www.monocoe.org/About/Board-of-Education/Mono-County-Board-of-Education/",
+        "https://www.monocoe.org/About/Board-of-Education/Mono-County-Board-of-Education",
+        "https://www.monocoe.org/About/Board-of-Education",
+        "https://www.monocoe.org/about/board-of-education",
+        "https://www.monocoe.org/governing-board",
+        "https://www.monocoe.org/board-of-education",
+        "https://www.monocoe.org/county-board-of-education",
+        "https://www.monocoe.org/about-us/board-of-education",
+        "https://www.monocoe.org/about/board",
+        "https://www.monocoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Monterey": {
+      "site": "https://www.montereycoe.org",
+      "boardUrls": [
+        "https://www.montereycoe.org/About/Board-of-Education/Monterey-County-Board-of-Education/",
+        "https://www.montereycoe.org/About/Board-of-Education/Monterey-County-Board-of-Education",
+        "https://www.montereycoe.org/About/Board-of-Education",
+        "https://www.montereycoe.org/about/board-of-education",
+        "https://www.montereycoe.org/governing-board",
+        "https://www.montereycoe.org/board-of-education",
+        "https://www.montereycoe.org/county-board-of-education",
+        "https://www.montereycoe.org/about-us/board-of-education",
+        "https://www.montereycoe.org/about/board",
+        "https://www.montereycoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Napa": {
+      "site": "https://www.napacoe.org",
+      "boardUrls": [
+        "https://www.napacoe.org/About/Board-of-Education/Napa-County-Board-of-Education/",
+        "https://www.napacoe.org/About/Board-of-Education/Napa-County-Board-of-Education",
+        "https://www.napacoe.org/About/Board-of-Education",
+        "https://www.napacoe.org/about/board-of-education",
+        "https://www.napacoe.org/governing-board",
+        "https://www.napacoe.org/board-of-education",
+        "https://www.napacoe.org/county-board-of-education",
+        "https://www.napacoe.org/about-us/board-of-education",
+        "https://www.napacoe.org/about/board",
+        "https://www.napacoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Nevada": {
+      "site": "https://www.nevco.org",
+      "boardUrls": [
+        "https://www.nevco.org/About/Board-of-Education/Nevada-County-Board-of-Education/",
+        "https://www.nevco.org/About/Board-of-Education/Nevada-County-Board-of-Education",
+        "https://www.nevco.org/About/Board-of-Education",
+        "https://www.nevco.org/about/board-of-education",
+        "https://www.nevco.org/governing-board",
+        "https://www.nevco.org/board-of-education",
+        "https://www.nevco.org/county-board-of-education",
+        "https://www.nevco.org/about-us/board-of-education",
+        "https://www.nevco.org/about/board",
+        "https://www.nevco.org/About/Board-of-Education/"
+      ]
+    },
+    "Placer": {
+      "site": "https://www.placercoe.org",
+      "boardUrls": [
+        "https://www.placercoe.org/About/Board-of-Education/Placer-County-Board-of-Education/",
+        "https://www.placercoe.org/About/Board-of-Education/Placer-County-Board-of-Education",
+        "https://www.placercoe.org/About/Board-of-Education",
+        "https://www.placercoe.org/about/board-of-education",
+        "https://www.placercoe.org/governing-board",
+        "https://www.placercoe.org/board-of-education",
+        "https://www.placercoe.org/county-board-of-education",
+        "https://www.placercoe.org/about-us/board-of-education",
+        "https://www.placercoe.org/about/board",
+        "https://www.placercoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Plumas": {
+      "site": "https://www.pcoe.k12.ca.us",
+      "boardUrls": [
+        "https://www.pcoe.k12.ca.us/About/Board-of-Education/Plumas-County-Board-of-Education/",
+        "https://www.pcoe.k12.ca.us/About/Board-of-Education/Plumas-County-Board-of-Education",
+        "https://www.pcoe.k12.ca.us/About/Board-of-Education",
+        "https://www.pcoe.k12.ca.us/about/board-of-education",
+        "https://www.pcoe.k12.ca.us/governing-board",
+        "https://www.pcoe.k12.ca.us/board-of-education",
+        "https://www.pcoe.k12.ca.us/county-board-of-education",
+        "https://www.pcoe.k12.ca.us/about-us/board-of-education",
+        "https://www.pcoe.k12.ca.us/about/board",
+        "https://www.pcoe.k12.ca.us/About/Board-of-Education/"
+      ]
+    },
+    "Riverside": {
+      "site": "https://www.rcoe.us",
+      "boardUrls": [
+        "https://www.rcoe.us/About/Board-of-Education/Riverside-County-Board-of-Education/",
+        "https://www.rcoe.us/About/Board-of-Education/Riverside-County-Board-of-Education",
+        "https://www.rcoe.us/About/Board-of-Education",
+        "https://www.rcoe.us/about/board-of-education",
+        "https://www.rcoe.us/governing-board",
+        "https://www.rcoe.us/board-of-education",
+        "https://www.rcoe.us/county-board-of-education",
+        "https://www.rcoe.us/about-us/board-of-education",
+        "https://www.rcoe.us/about/board",
+        "https://www.rcoe.us/About/Board-of-Education/"
+      ]
+    },
+    "Sacramento": {
+      "site": "https://www.scoe.net",
+      "boardUrls": [
+        "https://www.scoe.net/About/Board-of-Education/Sacramento-County-Board-of-Education/",
+        "https://www.scoe.net/About/Board-of-Education/Sacramento-County-Board-of-Education",
+        "https://www.scoe.net/About/Board-of-Education",
+        "https://www.scoe.net/about/board-of-education",
+        "https://www.scoe.net/governing-board",
+        "https://www.scoe.net/board-of-education",
+        "https://www.scoe.net/county-board-of-education",
+        "https://www.scoe.net/about-us/board-of-education",
+        "https://www.scoe.net/about/board",
+        "https://www.scoe.net/About/Board-of-Education/"
+      ]
+    },
+    "San Benito": {
+      "site": "https://www.sbcoe.org",
+      "boardUrls": [
+        "https://www.sbcoe.org/About/Board-of-Education/San-Benito-County-Board-of-Education/",
+        "https://www.sbcoe.org/About/Board-of-Education/San-Benito-County-Board-of-Education",
+        "https://www.sbcoe.org/About/Board-of-Education",
+        "https://www.sbcoe.org/about/board-of-education",
+        "https://www.sbcoe.org/governing-board",
+        "https://www.sbcoe.org/board-of-education",
+        "https://www.sbcoe.org/county-board-of-education",
+        "https://www.sbcoe.org/about-us/board-of-education",
+        "https://www.sbcoe.org/about/board",
+        "https://www.sbcoe.org/About/Board-of-Education/"
+      ]
+    },
+    "San Bernardino": {
+      "site": "https://www.sbcss.k12.ca.us",
+      "boardUrls": [
+        "https://www.sbcss.k12.ca.us/About/Board-of-Education/San-Bernardino-County-Board-of-Education/",
+        "https://www.sbcss.k12.ca.us/About/Board-of-Education/San-Bernardino-County-Board-of-Education",
+        "https://www.sbcss.k12.ca.us/About/Board-of-Education",
+        "https://www.sbcss.k12.ca.us/about/board-of-education",
+        "https://www.sbcss.k12.ca.us/governing-board",
+        "https://www.sbcss.k12.ca.us/board-of-education",
+        "https://www.sbcss.k12.ca.us/county-board-of-education",
+        "https://www.sbcss.k12.ca.us/about-us/board-of-education",
+        "https://www.sbcss.k12.ca.us/about/board",
+        "https://www.sbcss.k12.ca.us/About/Board-of-Education/"
+      ]
+    },
+    "San Diego": {
+      "site": "https://www.sdcoe.net",
+      "boardUrls": [
+        "https://www.sdcoe.net/About/Board-of-Education/San-Diego-County-Board-of-Education/",
+        "https://www.sdcoe.net/About/Board-of-Education/San-Diego-County-Board-of-Education",
+        "https://www.sdcoe.net/About/Board-of-Education",
+        "https://www.sdcoe.net/about/board-of-education",
+        "https://www.sdcoe.net/governing-board",
+        "https://www.sdcoe.net/board-of-education",
+        "https://www.sdcoe.net/county-board-of-education",
+        "https://www.sdcoe.net/about-us/board-of-education",
+        "https://www.sdcoe.net/about/board",
+        "https://www.sdcoe.net/About/Board-of-Education/"
+      ]
+    },
+    "San Francisco": {
+      "site": "https://www.sfusd.edu",
+      "boardUrls": [
+        "https://www.sfusd.edu/About/Board-of-Education/San-Francisco-County-Board-of-Education/",
+        "https://www.sfusd.edu/About/Board-of-Education/San-Francisco-County-Board-of-Education",
+        "https://www.sfusd.edu/About/Board-of-Education",
+        "https://www.sfusd.edu/about/board-of-education",
+        "https://www.sfusd.edu/governing-board",
+        "https://www.sfusd.edu/board-of-education",
+        "https://www.sfusd.edu/county-board-of-education",
+        "https://www.sfusd.edu/about-us/board-of-education",
+        "https://www.sfusd.edu/about/board",
+        "https://www.sfusd.edu/About/Board-of-Education/"
+      ]
+    },
+    "San Joaquin": {
+      "site": "https://www.sjcoe.org",
+      "boardUrls": [
+        "https://www.sjcoe.org/About/Board-of-Education/San-Joaquin-County-Board-of-Education/",
+        "https://www.sjcoe.org/About/Board-of-Education/San-Joaquin-County-Board-of-Education",
+        "https://www.sjcoe.org/About/Board-of-Education",
+        "https://www.sjcoe.org/about/board-of-education",
+        "https://www.sjcoe.org/governing-board",
+        "https://www.sjcoe.org/board-of-education",
+        "https://www.sjcoe.org/county-board-of-education",
+        "https://www.sjcoe.org/about-us/board-of-education",
+        "https://www.sjcoe.org/about/board",
+        "https://www.sjcoe.org/About/Board-of-Education/"
+      ]
+    },
+    "San Luis Obispo": {
+      "site": "https://www.slocoe.org",
+      "boardUrls": [
+        "https://www.slocoe.org/About/Board-of-Education/San-Luis-Obispo-County-Board-of-Education/",
+        "https://www.slocoe.org/About/Board-of-Education/San-Luis-Obispo-County-Board-of-Education",
+        "https://www.slocoe.org/About/Board-of-Education",
+        "https://www.slocoe.org/about/board-of-education",
+        "https://www.slocoe.org/governing-board",
+        "https://www.slocoe.org/board-of-education",
+        "https://www.slocoe.org/county-board-of-education",
+        "https://www.slocoe.org/about-us/board-of-education",
+        "https://www.slocoe.org/about/board",
+        "https://www.slocoe.org/About/Board-of-Education/"
+      ]
+    },
+    "San Mateo": {
+      "site": "https://www.smcoe.org",
+      "boardUrls": [
+        "https://www.smcoe.org/About/Board-of-Education/San-Mateo-County-Board-of-Education/",
+        "https://www.smcoe.org/About/Board-of-Education/San-Mateo-County-Board-of-Education",
+        "https://www.smcoe.org/About/Board-of-Education",
+        "https://www.smcoe.org/about/board-of-education",
+        "https://www.smcoe.org/governing-board",
+        "https://www.smcoe.org/board-of-education",
+        "https://www.smcoe.org/county-board-of-education",
+        "https://www.smcoe.org/about-us/board-of-education",
+        "https://www.smcoe.org/about/board",
+        "https://www.smcoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Santa Barbara": {
+      "site": "https://www.sbceo.org",
+      "boardUrls": [
+        "https://www.sbceo.org/About/Board-of-Education/Santa-Barbara-County-Board-of-Education/",
+        "https://www.sbceo.org/About/Board-of-Education/Santa-Barbara-County-Board-of-Education",
+        "https://www.sbceo.org/About/Board-of-Education",
+        "https://www.sbceo.org/about/board-of-education",
+        "https://www.sbceo.org/governing-board",
+        "https://www.sbceo.org/board-of-education",
+        "https://www.sbceo.org/county-board-of-education",
+        "https://www.sbceo.org/about-us/board-of-education",
+        "https://www.sbceo.org/about/board",
+        "https://www.sbceo.org/About/Board-of-Education/"
+      ]
+    },
+    "Santa Clara": {
+      "site": "https://www.sccoe.org",
+      "boardUrls": [
+        "https://www.sccoe.org/About/Board-of-Education/Santa-Clara-County-Board-of-Education/",
+        "https://www.sccoe.org/About/Board-of-Education/Santa-Clara-County-Board-of-Education",
+        "https://www.sccoe.org/About/Board-of-Education",
+        "https://www.sccoe.org/about/board-of-education",
+        "https://www.sccoe.org/governing-board",
+        "https://www.sccoe.org/board-of-education",
+        "https://www.sccoe.org/county-board-of-education",
+        "https://www.sccoe.org/about-us/board-of-education",
+        "https://www.sccoe.org/about/board",
+        "https://www.sccoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Santa Cruz": {
+      "site": "https://www.santacruzcoe.org",
+      "boardUrls": [
+        "https://www.santacruzcoe.org/About/Board-of-Education/Santa-Cruz-County-Board-of-Education/",
+        "https://www.santacruzcoe.org/About/Board-of-Education/Santa-Cruz-County-Board-of-Education",
+        "https://www.santacruzcoe.org/About/Board-of-Education",
+        "https://www.santacruzcoe.org/about/board-of-education",
+        "https://www.santacruzcoe.org/governing-board",
+        "https://www.santacruzcoe.org/board-of-education",
+        "https://www.santacruzcoe.org/county-board-of-education",
+        "https://www.santacruzcoe.org/about-us/board-of-education",
+        "https://www.santacruzcoe.org/about/board",
+        "https://www.santacruzcoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Shasta": {
+      "site": "https://www.shastacoe.org",
+      "boardUrls": [
+        "https://www.shastacoe.org/About/Board-of-Education/Shasta-County-Board-of-Education/",
+        "https://www.shastacoe.org/About/Board-of-Education/Shasta-County-Board-of-Education",
+        "https://www.shastacoe.org/About/Board-of-Education",
+        "https://www.shastacoe.org/about/board-of-education",
+        "https://www.shastacoe.org/governing-board",
+        "https://www.shastacoe.org/board-of-education",
+        "https://www.shastacoe.org/county-board-of-education",
+        "https://www.shastacoe.org/about-us/board-of-education",
+        "https://www.shastacoe.org/about/board",
+        "https://www.shastacoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Sierra": {
+      "site": "https://www.sierracountyschools.org",
+      "boardUrls": [
+        "https://www.sierracountyschools.org/About/Board-of-Education/Sierra-County-Board-of-Education/",
+        "https://www.sierracountyschools.org/About/Board-of-Education/Sierra-County-Board-of-Education",
+        "https://www.sierracountyschools.org/About/Board-of-Education",
+        "https://www.sierracountyschools.org/about/board-of-education",
+        "https://www.sierracountyschools.org/governing-board",
+        "https://www.sierracountyschools.org/board-of-education",
+        "https://www.sierracountyschools.org/county-board-of-education",
+        "https://www.sierracountyschools.org/about-us/board-of-education",
+        "https://www.sierracountyschools.org/about/board",
+        "https://www.sierracountyschools.org/About/Board-of-Education/"
+      ]
+    },
+    "Siskiyou": {
+      "site": "https://www.siskiyoucoe.net",
+      "boardUrls": [
+        "https://www.siskiyoucoe.net/About/Board-of-Education/Siskiyou-County-Board-of-Education/",
+        "https://www.siskiyoucoe.net/About/Board-of-Education/Siskiyou-County-Board-of-Education",
+        "https://www.siskiyoucoe.net/About/Board-of-Education",
+        "https://www.siskiyoucoe.net/about/board-of-education",
+        "https://www.siskiyoucoe.net/governing-board",
+        "https://www.siskiyoucoe.net/board-of-education",
+        "https://www.siskiyoucoe.net/county-board-of-education",
+        "https://www.siskiyoucoe.net/about-us/board-of-education",
+        "https://www.siskiyoucoe.net/about/board",
+        "https://www.siskiyoucoe.net/About/Board-of-Education/"
+      ]
+    },
+    "Solano": {
+      "site": "https://www.solanocoe.net",
+      "boardUrls": [
+        "https://www.solanocoe.net/About/Board-of-Education/Solano-County-Board-of-Education/",
+        "https://www.solanocoe.net/About/Board-of-Education/Solano-County-Board-of-Education",
+        "https://www.solanocoe.net/About/Board-of-Education",
+        "https://www.solanocoe.net/about/board-of-education",
+        "https://www.solanocoe.net/governing-board",
+        "https://www.solanocoe.net/board-of-education",
+        "https://www.solanocoe.net/county-board-of-education",
+        "https://www.solanocoe.net/about-us/board-of-education",
+        "https://www.solanocoe.net/about/board",
+        "https://www.solanocoe.net/About/Board-of-Education/"
+      ]
+    },
+    "Sonoma": {
+      "site": "https://www.scoe.org",
+      "boardUrls": [
+        "https://www.scoe.org/About/Board-of-Education/Sonoma-County-Board-of-Education/",
+        "https://www.scoe.org/About/Board-of-Education/Sonoma-County-Board-of-Education",
+        "https://www.scoe.org/About/Board-of-Education",
+        "https://www.scoe.org/about/board-of-education",
+        "https://www.scoe.org/governing-board",
+        "https://www.scoe.org/board-of-education",
+        "https://www.scoe.org/county-board-of-education",
+        "https://www.scoe.org/about-us/board-of-education",
+        "https://www.scoe.org/about/board",
+        "https://www.scoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Stanislaus": {
+      "site": "https://www.stancoe.org",
+      "boardUrls": [
+        "https://www.stancoe.org/About/Board-of-Education/Stanislaus-County-Board-of-Education/",
+        "https://www.stancoe.org/About/Board-of-Education/Stanislaus-County-Board-of-Education",
+        "https://www.stancoe.org/About/Board-of-Education",
+        "https://www.stancoe.org/about/board-of-education",
+        "https://www.stancoe.org/governing-board",
+        "https://www.stancoe.org/board-of-education",
+        "https://www.stancoe.org/county-board-of-education",
+        "https://www.stancoe.org/about-us/board-of-education",
+        "https://www.stancoe.org/about/board",
+        "https://www.stancoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Sutter": {
+      "site": "https://www.sutter.k12.ca.us",
+      "boardUrls": [
+        "https://www.sutter.k12.ca.us/About/Board-of-Education/Sutter-County-Board-of-Education/",
+        "https://www.sutter.k12.ca.us/About/Board-of-Education/Sutter-County-Board-of-Education",
+        "https://www.sutter.k12.ca.us/About/Board-of-Education",
+        "https://www.sutter.k12.ca.us/about/board-of-education",
+        "https://www.sutter.k12.ca.us/governing-board",
+        "https://www.sutter.k12.ca.us/board-of-education",
+        "https://www.sutter.k12.ca.us/county-board-of-education",
+        "https://www.sutter.k12.ca.us/about-us/board-of-education",
+        "https://www.sutter.k12.ca.us/about/board",
+        "https://www.sutter.k12.ca.us/About/Board-of-Education/"
+      ]
+    },
+    "Trinity": {
+      "site": "https://www.tcoek12.org",
+      "boardUrls": [
+        "https://www.tcoek12.org/About/Board-of-Education/Trinity-County-Board-of-Education/",
+        "https://www.tcoek12.org/About/Board-of-Education/Trinity-County-Board-of-Education",
+        "https://www.tcoek12.org/About/Board-of-Education",
+        "https://www.tcoek12.org/about/board-of-education",
+        "https://www.tcoek12.org/governing-board",
+        "https://www.tcoek12.org/board-of-education",
+        "https://www.tcoek12.org/county-board-of-education",
+        "https://www.tcoek12.org/about-us/board-of-education",
+        "https://www.tcoek12.org/about/board",
+        "https://www.tcoek12.org/About/Board-of-Education/"
+      ]
+    },
+    "Tulare": {
+      "site": "https://www.tcoe.org",
+      "boardUrls": [
+        "https://www.tcoe.org/About/Board-of-Education/Tulare-County-Board-of-Education/",
+        "https://www.tcoe.org/About/Board-of-Education/Tulare-County-Board-of-Education",
+        "https://www.tcoe.org/About/Board-of-Education",
+        "https://www.tcoe.org/about/board-of-education",
+        "https://www.tcoe.org/governing-board",
+        "https://www.tcoe.org/board-of-education",
+        "https://www.tcoe.org/county-board-of-education",
+        "https://www.tcoe.org/about-us/board-of-education",
+        "https://www.tcoe.org/about/board",
+        "https://www.tcoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Ventura": {
+      "site": "https://www.vcoe.org",
+      "boardUrls": [
+        "https://www.vcoe.org/About/Board-of-Education/Ventura-County-Board-of-Education/",
+        "https://www.vcoe.org/About/Board-of-Education/Ventura-County-Board-of-Education",
+        "https://www.vcoe.org/About/Board-of-Education",
+        "https://www.vcoe.org/about/board-of-education",
+        "https://www.vcoe.org/governing-board",
+        "https://www.vcoe.org/board-of-education",
+        "https://www.vcoe.org/county-board-of-education",
+        "https://www.vcoe.org/about-us/board-of-education",
+        "https://www.vcoe.org/about/board",
+        "https://www.vcoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Yolo": {
+      "site": "https://www.ycoe.org",
+      "boardUrls": [
+        "https://www.ycoe.org/About/Board-of-Education/Yolo-County-Board-of-Education/",
+        "https://www.ycoe.org/About/Board-of-Education/Yolo-County-Board-of-Education",
+        "https://www.ycoe.org/About/Board-of-Education",
+        "https://www.ycoe.org/about/board-of-education",
+        "https://www.ycoe.org/governing-board",
+        "https://www.ycoe.org/board-of-education",
+        "https://www.ycoe.org/county-board-of-education",
+        "https://www.ycoe.org/about-us/board-of-education",
+        "https://www.ycoe.org/about/board",
+        "https://www.ycoe.org/About/Board-of-Education/"
+      ]
+    },
+    "Yuba": {
+      "site": "https://www.yubacoe.org",
+      "boardUrls": [
+        "https://www.yubacoe.org/About/Board-of-Education/Yuba-County-Board-of-Education/",
+        "https://www.yubacoe.org/About/Board-of-Education/Yuba-County-Board-of-Education",
+        "https://www.yubacoe.org/About/Board-of-Education",
+        "https://www.yubacoe.org/about/board-of-education",
+        "https://www.yubacoe.org/governing-board",
+        "https://www.yubacoe.org/board-of-education",
+        "https://www.yubacoe.org/county-board-of-education",
+        "https://www.yubacoe.org/about-us/board-of-education",
+        "https://www.yubacoe.org/about/board",
+        "https://www.yubacoe.org/About/Board-of-Education/"
+      ]
+    }
+  }
+}

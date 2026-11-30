@@ -1,0 +1,7463 @@
+{
+  "generatedAt": "2026-08-28T23:00:06.517Z",
+  "districtsByCounty": {
+    "Alameda Unified": [
+      {
+        "name": "Alameda Unified",
+        "type": "Unified School District",
+        "city": "Alameda",
+        "cd": "0161119"
+      }
+    ],
+    "Albany City Unified": [
+      {
+        "name": "Albany City Unified",
+        "type": "Unified School District",
+        "city": "Albany",
+        "cd": "0161127"
+      }
+    ],
+    "Berkeley Unified": [
+      {
+        "name": "Berkeley Unified",
+        "type": "Unified School District",
+        "city": "Berkeley",
+        "cd": "0161143"
+      }
+    ],
+    "Castro Valley Unified": [
+      {
+        "name": "Castro Valley Unified",
+        "type": "Unified School District",
+        "city": "Castro Valley",
+        "cd": "0161150"
+      }
+    ],
+    "Emery Unified": [
+      {
+        "name": "Emery Unified",
+        "type": "Unified School District",
+        "city": "Emeryville",
+        "cd": "0161168"
+      }
+    ],
+    "Fremont Unified": [
+      {
+        "name": "Fremont Unified",
+        "type": "Unified School District",
+        "city": "Fremont",
+        "cd": "0161176"
+      }
+    ],
+    "Hayward Unified": [
+      {
+        "name": "Hayward Unified",
+        "type": "Unified School District",
+        "city": "Hayward",
+        "cd": "0161192"
+      }
+    ],
+    "Livermore Valley Joint Unified": [
+      {
+        "name": "Livermore Valley Joint Unified",
+        "type": "Unified School District",
+        "city": "Livermore",
+        "cd": "0161200"
+      }
+    ],
+    "Mountain House Elementary": [
+      {
+        "name": "Mountain House Elementary",
+        "type": "Elementary School District",
+        "city": "Byron",
+        "cd": "0161218"
+      }
+    ],
+    "Newark Unified": [
+      {
+        "name": "Newark Unified",
+        "type": "Unified School District",
+        "city": "Newark",
+        "cd": "0161234"
+      }
+    ],
+    "New Haven Unified": [
+      {
+        "name": "New Haven Unified",
+        "type": "Unified School District",
+        "city": "Union City",
+        "cd": "0161242"
+      }
+    ],
+    "Oakland Unified": [
+      {
+        "name": "Oakland Unified",
+        "type": "Unified School District",
+        "city": "Oakland",
+        "cd": "0161259"
+      }
+    ],
+    "Piedmont City Unified": [
+      {
+        "name": "Piedmont City Unified",
+        "type": "Unified School District",
+        "city": "Piedmont",
+        "cd": "0161275"
+      }
+    ],
+    "San Leandro Unified": [
+      {
+        "name": "San Leandro Unified",
+        "type": "Unified School District",
+        "city": "San Leandro",
+        "cd": "0161291"
+      }
+    ],
+    "San Lorenzo Unified": [
+      {
+        "name": "San Lorenzo Unified",
+        "type": "Unified School District",
+        "city": "San Lorenzo",
+        "cd": "0161309"
+      }
+    ],
+    "Dublin Unified": [
+      {
+        "name": "Dublin Unified",
+        "type": "Unified School District",
+        "city": "Dublin",
+        "cd": "0175093"
+      }
+    ],
+    "Pleasanton Unified": [
+      {
+        "name": "Pleasanton Unified",
+        "type": "Unified School District",
+        "city": "Pleasanton",
+        "cd": "0175101"
+      }
+    ],
+    "Sunol Glen Unified": [
+      {
+        "name": "Sunol Glen Unified",
+        "type": "Unified School District",
+        "city": "Sunol",
+        "cd": "0175119"
+      }
+    ],
+    "Alpine County Unified": [
+      {
+        "name": "Alpine County Unified",
+        "type": "Unified School District",
+        "city": "Markleeville",
+        "cd": "0261333"
+      }
+    ],
+    "Amador County Unified": [
+      {
+        "name": "Amador County Unified",
+        "type": "Unified School District",
+        "city": "Jackson",
+        "cd": "0373981"
+      }
+    ],
+    "Bangor Union Elementary": [
+      {
+        "name": "Bangor Union Elementary",
+        "type": "Elementary School District",
+        "city": "Bangor",
+        "cd": "0461382"
+      }
+    ],
+    "Biggs Unified": [
+      {
+        "name": "Biggs Unified",
+        "type": "Unified School District",
+        "city": "Biggs",
+        "cd": "0461408"
+      }
+    ],
+    "Chico Unified": [
+      {
+        "name": "Chico Unified",
+        "type": "Unified School District",
+        "city": "Chico",
+        "cd": "0461424"
+      }
+    ],
+    "Durham Unified": [
+      {
+        "name": "Durham Unified",
+        "type": "Unified School District",
+        "city": "Durham",
+        "cd": "0461432"
+      }
+    ],
+    "Golden Feather Union Elementary": [
+      {
+        "name": "Golden Feather Union Elementary",
+        "type": "Elementary School District",
+        "city": "Oroville",
+        "cd": "0461457"
+      }
+    ],
+    "Manzanita Elementary": [
+      {
+        "name": "Manzanita Elementary",
+        "type": "Elementary School District",
+        "city": "Gridley",
+        "cd": "0461499"
+      }
+    ],
+    "Oroville City Elementary": [
+      {
+        "name": "Oroville City Elementary",
+        "type": "Elementary School District",
+        "city": "Oroville",
+        "cd": "0461507"
+      }
+    ],
+    "Oroville Union High": [
+      {
+        "name": "Oroville Union High",
+        "type": "High School District",
+        "city": "Oroville",
+        "cd": "0461515"
+      }
+    ],
+    "Palermo Union Elementary": [
+      {
+        "name": "Palermo Union Elementary",
+        "type": "Elementary School District",
+        "city": "Palermo",
+        "cd": "0461523"
+      }
+    ],
+    "Paradise Unified": [
+      {
+        "name": "Paradise Unified",
+        "type": "Unified School District",
+        "city": "Paradise",
+        "cd": "0461531"
+      }
+    ],
+    "Thermalito Union Elementary": [
+      {
+        "name": "Thermalito Union Elementary",
+        "type": "Elementary School District",
+        "city": "Oroville",
+        "cd": "0461549"
+      }
+    ],
+    "Pioneer Union Elementary": [
+      {
+        "name": "Pioneer Union Elementary",
+        "type": "Elementary School District",
+        "city": "Berry Creek",
+        "cd": "0473379"
+      },
+      {
+        "name": "Pioneer Union Elementary",
+        "type": "Elementary School District",
+        "city": "Hanford",
+        "cd": "1663990"
+      }
+    ],
+    "Gridley Unified": [
+      {
+        "name": "Gridley Unified",
+        "type": "Unified School District",
+        "city": "Gridley",
+        "cd": "0475507"
+      }
+    ],
+    "Bret Harte Union High": [
+      {
+        "name": "Bret Harte Union High",
+        "type": "High School District",
+        "city": "Angels Camp",
+        "cd": "0561556"
+      }
+    ],
+    "Calaveras Unified": [
+      {
+        "name": "Calaveras Unified",
+        "type": "Unified School District",
+        "city": "San Andreas",
+        "cd": "0561564"
+      }
+    ],
+    "Mark Twain Union Elementary": [
+      {
+        "name": "Mark Twain Union Elementary",
+        "type": "Elementary School District",
+        "city": "Angels Camp",
+        "cd": "0561572"
+      }
+    ],
+    "Vallecito Union": [
+      {
+        "name": "Vallecito Union",
+        "type": "Elementary School District",
+        "city": "Avery",
+        "cd": "0561580"
+      }
+    ],
+    "Colusa Unified": [
+      {
+        "name": "Colusa Unified",
+        "type": "Unified School District",
+        "city": "Colusa",
+        "cd": "0661598"
+      }
+    ],
+    "Maxwell Unified": [
+      {
+        "name": "Maxwell Unified",
+        "type": "Unified School District",
+        "city": "Maxwell",
+        "cd": "0661606"
+      }
+    ],
+    "Pierce Joint Unified": [
+      {
+        "name": "Pierce Joint Unified",
+        "type": "Unified School District",
+        "city": "Arbuckle",
+        "cd": "0661614"
+      }
+    ],
+    "Williams Unified": [
+      {
+        "name": "Williams Unified",
+        "type": "Unified School District",
+        "city": "Williams",
+        "cd": "0661622"
+      }
+    ],
+    "Acalanes Union High": [
+      {
+        "name": "Acalanes Union High",
+        "type": "High School District",
+        "city": "Lafayette",
+        "cd": "0761630"
+      }
+    ],
+    "Antioch Unified": [
+      {
+        "name": "Antioch Unified",
+        "type": "Unified School District",
+        "city": "Antioch",
+        "cd": "0761648"
+      }
+    ],
+    "Brentwood Union": [
+      {
+        "name": "Brentwood Union",
+        "type": "Elementary School District",
+        "city": "Brentwood",
+        "cd": "0761655"
+      }
+    ],
+    "Byron Union Elementary": [
+      {
+        "name": "Byron Union Elementary",
+        "type": "Elementary School District",
+        "city": "Byron",
+        "cd": "0761663"
+      }
+    ],
+    "Canyon Elementary": [
+      {
+        "name": "Canyon Elementary",
+        "type": "Elementary School District",
+        "city": "Canyon",
+        "cd": "0761671"
+      }
+    ],
+    "John Swett Unified": [
+      {
+        "name": "John Swett Unified",
+        "type": "Unified School District",
+        "city": "Rodeo",
+        "cd": "0761697"
+      }
+    ],
+    "Knightsen Elementary": [
+      {
+        "name": "Knightsen Elementary",
+        "type": "Elementary School District",
+        "city": "Knightsen",
+        "cd": "0761705"
+      }
+    ],
+    "Lafayette Elementary": [
+      {
+        "name": "Lafayette Elementary",
+        "type": "Elementary School District",
+        "city": "Lafayette",
+        "cd": "0761713"
+      }
+    ],
+    "Liberty Union High": [
+      {
+        "name": "Liberty Union High",
+        "type": "High School District",
+        "city": "Brentwood",
+        "cd": "0761721"
+      }
+    ],
+    "Martinez Unified": [
+      {
+        "name": "Martinez Unified",
+        "type": "Unified School District",
+        "city": "Martinez",
+        "cd": "0761739"
+      }
+    ],
+    "Moraga Elementary": [
+      {
+        "name": "Moraga Elementary",
+        "type": "Elementary School District",
+        "city": "Moraga",
+        "cd": "0761747"
+      }
+    ],
+    "Mt. Diablo Unified": [
+      {
+        "name": "Mt. Diablo Unified",
+        "type": "Unified School District",
+        "city": "Concord",
+        "cd": "0761754"
+      }
+    ],
+    "Oakley Union Elementary": [
+      {
+        "name": "Oakley Union Elementary",
+        "type": "Elementary School District",
+        "city": "Oakley",
+        "cd": "0761762"
+      }
+    ],
+    "Orinda Union": [
+      {
+        "name": "Orinda Union",
+        "type": "Elementary School District",
+        "city": "Orinda",
+        "cd": "0761770"
+      }
+    ],
+    "Pittsburg Unified": [
+      {
+        "name": "Pittsburg Unified",
+        "type": "Unified School District",
+        "city": "Pittsburg",
+        "cd": "0761788"
+      }
+    ],
+    "West Contra Costa Unified": [
+      {
+        "name": "West Contra Costa Unified",
+        "type": "Unified School District",
+        "city": "Richmond",
+        "cd": "0761796"
+      }
+    ],
+    "San Ramon Valley Unified": [
+      {
+        "name": "San Ramon Valley Unified",
+        "type": "Unified School District",
+        "city": "Danville",
+        "cd": "0761804"
+      }
+    ],
+    "Walnut Creek Elementary": [
+      {
+        "name": "Walnut Creek Elementary",
+        "type": "Elementary School District",
+        "city": "Walnut Creek",
+        "cd": "0761812"
+      }
+    ],
+    "Del Norte County Unified": [
+      {
+        "name": "Del Norte County Unified",
+        "type": "Unified School District",
+        "city": "Crescent City",
+        "cd": "0861820"
+      }
+    ],
+    "Buckeye Union Elementary": [
+      {
+        "name": "Buckeye Union Elementary",
+        "type": "Elementary School District",
+        "city": "El Dorado Hills",
+        "cd": "0961838"
+      }
+    ],
+    "Camino Union Elementary": [
+      {
+        "name": "Camino Union Elementary",
+        "type": "Elementary School District",
+        "city": "Camino",
+        "cd": "0961846"
+      }
+    ],
+    "El Dorado Union High": [
+      {
+        "name": "El Dorado Union High",
+        "type": "High School District",
+        "city": "Placerville",
+        "cd": "0961853"
+      }
+    ],
+    "Gold Oak Union Elementary": [
+      {
+        "name": "Gold Oak Union Elementary",
+        "type": "Elementary School District",
+        "city": "Placerville",
+        "cd": "0961879"
+      }
+    ],
+    "Gold Trail Union Elementary": [
+      {
+        "name": "Gold Trail Union Elementary",
+        "type": "Elementary School District",
+        "city": "Placerville",
+        "cd": "0961887"
+      }
+    ],
+    "Omo Ranch Elementary": [
+      {
+        "name": "Omo Ranch Elementary",
+        "type": "Elementary School District",
+        "city": "Somerset",
+        "cd": "0961895"
+      }
+    ],
+    "Lake Tahoe Unified": [
+      {
+        "name": "Lake Tahoe Unified",
+        "type": "Unified School District",
+        "city": "South Lake Tahoe",
+        "cd": "0961903"
+      }
+    ],
+    "Latrobe": [
+      {
+        "name": "Latrobe",
+        "type": "Elementary School District",
+        "city": "Shingle Springs",
+        "cd": "0961911"
+      }
+    ],
+    "Mother Lode Union Elementary": [
+      {
+        "name": "Mother Lode Union Elementary",
+        "type": "Elementary School District",
+        "city": "Placerville",
+        "cd": "0961929"
+      }
+    ],
+    "Pioneer Union": [
+      {
+        "name": "Pioneer Union",
+        "type": "Elementary School District",
+        "city": "Somerset",
+        "cd": "0961945"
+      }
+    ],
+    "Placerville Union Elementary": [
+      {
+        "name": "Placerville Union Elementary",
+        "type": "Elementary School District",
+        "city": "Placerville",
+        "cd": "0961952"
+      }
+    ],
+    "Pollock Pines Elementary": [
+      {
+        "name": "Pollock Pines Elementary",
+        "type": "Elementary School District",
+        "city": "Pollock Pines",
+        "cd": "0961960"
+      }
+    ],
+    "Rescue Union Elementary": [
+      {
+        "name": "Rescue Union Elementary",
+        "type": "Elementary School District",
+        "city": "Rescue",
+        "cd": "0961978"
+      }
+    ],
+    "Silver Fork Elementary": [
+      {
+        "name": "Silver Fork Elementary",
+        "type": "Elementary School District",
+        "city": "Pollock Pines",
+        "cd": "0961986"
+      }
+    ],
+    "Black Oak Mine Unified": [
+      {
+        "name": "Black Oak Mine Unified",
+        "type": "Unified School District",
+        "city": "Georgetown",
+        "cd": "0973783"
+      }
+    ],
+    "Alvina Elementary": [
+      {
+        "name": "Alvina Elementary",
+        "type": "Elementary School District",
+        "city": "Caruthers",
+        "cd": "1061994"
+      }
+    ],
+    "Big Creek Elementary": [
+      {
+        "name": "Big Creek Elementary",
+        "type": "Elementary School District",
+        "city": "Big Creek",
+        "cd": "1062026"
+      }
+    ],
+    "Burrel Union Elementary": [
+      {
+        "name": "Burrel Union Elementary",
+        "type": "Elementary School District",
+        "city": "Riverdale",
+        "cd": "1062042"
+      }
+    ],
+    "Clay Joint Elementary": [
+      {
+        "name": "Clay Joint Elementary",
+        "type": "Elementary School District",
+        "city": "Kingsburg",
+        "cd": "1062109"
+      }
+    ],
+    "Clovis Unified": [
+      {
+        "name": "Clovis Unified",
+        "type": "Unified School District",
+        "city": "Clovis",
+        "cd": "1062117"
+      }
+    ],
+    "Coalinga-Huron Unified": [
+      {
+        "name": "Coalinga-Huron Unified",
+        "type": "Unified School District",
+        "city": "Coalinga",
+        "cd": "1062125"
+      }
+    ],
+    "Fowler Unified": [
+      {
+        "name": "Fowler Unified",
+        "type": "Unified School District",
+        "city": "Fowler",
+        "cd": "1062158"
+      }
+    ],
+    "Fresno Unified": [
+      {
+        "name": "Fresno Unified",
+        "type": "Unified School District",
+        "city": "Fresno",
+        "cd": "1062166"
+      }
+    ],
+    "Kingsburg Elementary Charter": [
+      {
+        "name": "Kingsburg Elementary Charter",
+        "type": "Elementary School District",
+        "city": "Kingsburg",
+        "cd": "1062240"
+      }
+    ],
+    "Kingsburg Joint Union High": [
+      {
+        "name": "Kingsburg Joint Union High",
+        "type": "High School District",
+        "city": "Kingsburg",
+        "cd": "1062257"
+      }
+    ],
+    "Kings Canyon Joint Unified": [
+      {
+        "name": "Kings Canyon Joint Unified",
+        "type": "Unified School District",
+        "city": "Reedley",
+        "cd": "1062265"
+      }
+    ],
+    "Laton Joint Unified": [
+      {
+        "name": "Laton Joint Unified",
+        "type": "Unified School District",
+        "city": "Laton",
+        "cd": "1062281"
+      }
+    ],
+    "Orange Center": [
+      {
+        "name": "Orange Center",
+        "type": "Elementary School District",
+        "city": "Fresno",
+        "cd": "1062331"
+      }
+    ],
+    "Pacific Union Elementary": [
+      {
+        "name": "Pacific Union Elementary",
+        "type": "Elementary School District",
+        "city": "Fresno",
+        "cd": "1062356"
+      },
+      {
+        "name": "Pacific Union Elementary",
+        "type": "Elementary School District",
+        "city": "Arcata",
+        "cd": "1262976"
+      }
+    ],
+    "Parlier Unified": [
+      {
+        "name": "Parlier Unified",
+        "type": "Unified School District",
+        "city": "Parlier",
+        "cd": "1062364"
+      }
+    ],
+    "Pine Ridge Elementary": [
+      {
+        "name": "Pine Ridge Elementary",
+        "type": "Elementary School District",
+        "city": "Auberry",
+        "cd": "1062372"
+      }
+    ],
+    "Raisin City Elementary": [
+      {
+        "name": "Raisin City Elementary",
+        "type": "Elementary School District",
+        "city": "Raisin City",
+        "cd": "1062380"
+      }
+    ],
+    "Sanger Unified": [
+      {
+        "name": "Sanger Unified",
+        "type": "Unified School District",
+        "city": "Sanger",
+        "cd": "1062414"
+      }
+    ],
+    "Selma Unified": [
+      {
+        "name": "Selma Unified",
+        "type": "Unified School District",
+        "city": "Selma",
+        "cd": "1062430"
+      }
+    ],
+    "Washington Colony Elementary": [
+      {
+        "name": "Washington Colony Elementary",
+        "type": "Elementary School District",
+        "city": "Fresno",
+        "cd": "1062513"
+      }
+    ],
+    "West Park Elementary": [
+      {
+        "name": "West Park Elementary",
+        "type": "Elementary School District",
+        "city": "Fresno",
+        "cd": "1062539"
+      }
+    ],
+    "Westside Elementary": [
+      {
+        "name": "Westside Elementary",
+        "type": "Elementary School District",
+        "city": "Five Points",
+        "cd": "1062547"
+      }
+    ],
+    "Firebaugh-Las Deltas Unified": [
+      {
+        "name": "Firebaugh-Las Deltas Unified",
+        "type": "Unified School District",
+        "city": "Firebaugh",
+        "cd": "1073809"
+      }
+    ],
+    "Central Unified": [
+      {
+        "name": "Central Unified",
+        "type": "Unified School District",
+        "city": "Fresno",
+        "cd": "1073965"
+      }
+    ],
+    "Kerman Unified": [
+      {
+        "name": "Kerman Unified",
+        "type": "Unified School District",
+        "city": "Kerman",
+        "cd": "1073999"
+      }
+    ],
+    "Mendota Unified": [
+      {
+        "name": "Mendota Unified",
+        "type": "Unified School District",
+        "city": "Mendota",
+        "cd": "1075127"
+      }
+    ],
+    "Golden Plains Unified": [
+      {
+        "name": "Golden Plains Unified",
+        "type": "Unified School District",
+        "city": "San Joaquin",
+        "cd": "1075234"
+      }
+    ],
+    "Sierra Unified": [
+      {
+        "name": "Sierra Unified",
+        "type": "Unified School District",
+        "city": "Prather",
+        "cd": "1075275"
+      }
+    ],
+    "Riverdale Joint Unified": [
+      {
+        "name": "Riverdale Joint Unified",
+        "type": "Unified School District",
+        "city": "Riverdale",
+        "cd": "1075408"
+      }
+    ],
+    "Caruthers Unified": [
+      {
+        "name": "Caruthers Unified",
+        "type": "Unified School District",
+        "city": "Caruthers",
+        "cd": "1075598"
+      }
+    ],
+    "Washington Unified": [
+      {
+        "name": "Washington Unified",
+        "type": "Unified School District",
+        "city": "Fresno",
+        "cd": "1076778"
+      },
+      {
+        "name": "Washington Unified",
+        "type": "Unified School District",
+        "city": "West Sacramento",
+        "cd": "5772694"
+      }
+    ],
+    "Capay Joint Union Elementary": [
+      {
+        "name": "Capay Joint Union Elementary",
+        "type": "Elementary School District",
+        "city": "Orland",
+        "cd": "1162554"
+      }
+    ],
+    "Lake Elementary": [
+      {
+        "name": "Lake Elementary",
+        "type": "Elementary School District",
+        "city": "Orland",
+        "cd": "1162596"
+      }
+    ],
+    "Plaza Elementary": [
+      {
+        "name": "Plaza Elementary",
+        "type": "Elementary School District",
+        "city": "Orland",
+        "cd": "1162638"
+      }
+    ],
+    "Princeton Joint Unified": [
+      {
+        "name": "Princeton Joint Unified",
+        "type": "Unified School District",
+        "city": "Princeton",
+        "cd": "1162646"
+      }
+    ],
+    "Stony Creek Joint Unified": [
+      {
+        "name": "Stony Creek Joint Unified",
+        "type": "Unified School District",
+        "city": "Elk Creek",
+        "cd": "1162653"
+      }
+    ],
+    "Willows Unified": [
+      {
+        "name": "Willows Unified",
+        "type": "Unified School District",
+        "city": "Willows",
+        "cd": "1162661"
+      }
+    ],
+    "Orland Joint Unified": [
+      {
+        "name": "Orland Joint Unified",
+        "type": "Unified School District",
+        "city": "Orland",
+        "cd": "1175481"
+      }
+    ],
+    "Hamilton Unified": [
+      {
+        "name": "Hamilton Unified",
+        "type": "Unified School District",
+        "city": "Hamilton City",
+        "cd": "1176562"
+      }
+    ],
+    "Arcata Elementary": [
+      {
+        "name": "Arcata Elementary",
+        "type": "Elementary School District",
+        "city": "Arcata",
+        "cd": "1262679"
+      }
+    ],
+    "Northern Humboldt Union High": [
+      {
+        "name": "Northern Humboldt Union High",
+        "type": "High School District",
+        "city": "McKinleyville",
+        "cd": "1262687"
+      }
+    ],
+    "Big Lagoon Union Elementary": [
+      {
+        "name": "Big Lagoon Union Elementary",
+        "type": "Elementary School District",
+        "city": "Trinidad",
+        "cd": "1262695"
+      }
+    ],
+    "Blue Lake Union Elementary": [
+      {
+        "name": "Blue Lake Union Elementary",
+        "type": "Elementary School District",
+        "city": "Blue Lake",
+        "cd": "1262703"
+      }
+    ],
+    "Bridgeville Elementary": [
+      {
+        "name": "Bridgeville Elementary",
+        "type": "Elementary School District",
+        "city": "Bridgeville",
+        "cd": "1262729"
+      }
+    ],
+    "Cuddeback Union Elementary": [
+      {
+        "name": "Cuddeback Union Elementary",
+        "type": "Elementary School District",
+        "city": "Carlotta",
+        "cd": "1262737"
+      }
+    ],
+    "Cutten Elementary": [
+      {
+        "name": "Cutten Elementary",
+        "type": "Elementary School District",
+        "city": "Eureka",
+        "cd": "1262745"
+      }
+    ],
+    "Fieldbrook Elementary": [
+      {
+        "name": "Fieldbrook Elementary",
+        "type": "Elementary School District",
+        "city": "McKinleyville",
+        "cd": "1262794"
+      }
+    ],
+    "Fortuna Union High": [
+      {
+        "name": "Fortuna Union High",
+        "type": "High School District",
+        "city": "Fortuna",
+        "cd": "1262810"
+      }
+    ],
+    "Freshwater Elementary": [
+      {
+        "name": "Freshwater Elementary",
+        "type": "Elementary School District",
+        "city": "Eureka",
+        "cd": "1262828"
+      }
+    ],
+    "Garfield Elementary": [
+      {
+        "name": "Garfield Elementary",
+        "type": "Elementary School District",
+        "city": "Eureka",
+        "cd": "1262836"
+      }
+    ],
+    "Hydesville Elementary": [
+      {
+        "name": "Hydesville Elementary",
+        "type": "Elementary School District",
+        "city": "Hydesville",
+        "cd": "1262885"
+      }
+    ],
+    "Jacoby Creek Elementary": [
+      {
+        "name": "Jacoby Creek Elementary",
+        "type": "Elementary School District",
+        "city": "Bayside",
+        "cd": "1262893"
+      }
+    ],
+    "Klamath-Trinity Joint Unified": [
+      {
+        "name": "Klamath-Trinity Joint Unified",
+        "type": "Unified School District",
+        "city": "Hoopa",
+        "cd": "1262901"
+      }
+    ],
+    "Kneeland Elementary": [
+      {
+        "name": "Kneeland Elementary",
+        "type": "Elementary School District",
+        "city": "Kneeland",
+        "cd": "1262919"
+      }
+    ],
+    "Loleta Union Elementary": [
+      {
+        "name": "Loleta Union Elementary",
+        "type": "Elementary School District",
+        "city": "Loleta",
+        "cd": "1262927"
+      }
+    ],
+    "Maple Creek Elementary": [
+      {
+        "name": "Maple Creek Elementary",
+        "type": "Elementary School District",
+        "city": "Korbel",
+        "cd": "1262935"
+      }
+    ],
+    "McKinleyville Union Elementary": [
+      {
+        "name": "McKinleyville Union Elementary",
+        "type": "Elementary School District",
+        "city": "McKinleyville",
+        "cd": "1262950"
+      }
+    ],
+    "Orick Elementary": [
+      {
+        "name": "Orick Elementary",
+        "type": "Elementary School District",
+        "city": "Orick",
+        "cd": "1262968"
+      }
+    ],
+    "Peninsula Union": [
+      {
+        "name": "Peninsula Union",
+        "type": "Elementary School District",
+        "city": "Samoa",
+        "cd": "1262984"
+      }
+    ],
+    "Rio Dell Elementary": [
+      {
+        "name": "Rio Dell Elementary",
+        "type": "Elementary School District",
+        "city": "Rio Dell",
+        "cd": "1263008"
+      }
+    ],
+    "Scotia Union Elementary": [
+      {
+        "name": "Scotia Union Elementary",
+        "type": "Elementary School District",
+        "city": "Scotia",
+        "cd": "1263024"
+      }
+    ],
+    "South Bay Union Elementary": [
+      {
+        "name": "South Bay Union Elementary",
+        "type": "Elementary School District",
+        "city": "Eureka",
+        "cd": "1263032"
+      }
+    ],
+    "Southern Humboldt Joint Unified": [
+      {
+        "name": "Southern Humboldt Joint Unified",
+        "type": "Unified School District",
+        "city": "Miranda",
+        "cd": "1263040"
+      }
+    ],
+    "Trinidad Union Elementary": [
+      {
+        "name": "Trinidad Union Elementary",
+        "type": "Elementary School District",
+        "city": "Trinidad",
+        "cd": "1263057"
+      }
+    ],
+    "Ferndale Unified": [
+      {
+        "name": "Ferndale Unified",
+        "type": "Unified School District",
+        "city": "Ferndale",
+        "cd": "1275374"
+      }
+    ],
+    "Mattole Unified": [
+      {
+        "name": "Mattole Unified",
+        "type": "Unified School District",
+        "city": "Petrolia",
+        "cd": "1275382"
+      }
+    ],
+    "Eureka City Schools": [
+      {
+        "name": "Eureka City Schools",
+        "type": "Unified School District",
+        "city": "Eureka",
+        "cd": "1275515"
+      }
+    ],
+    "Fortuna Elementary": [
+      {
+        "name": "Fortuna Elementary",
+        "type": "Elementary School District",
+        "city": "Fortuna",
+        "cd": "1276802"
+      }
+    ],
+    "Brawley Elementary": [
+      {
+        "name": "Brawley Elementary",
+        "type": "Elementary School District",
+        "city": "Brawley",
+        "cd": "1363073"
+      }
+    ],
+    "Brawley Union High": [
+      {
+        "name": "Brawley Union High",
+        "type": "High School District",
+        "city": "Brawley",
+        "cd": "1363081"
+      }
+    ],
+    "Calexico Unified": [
+      {
+        "name": "Calexico Unified",
+        "type": "Unified School District",
+        "city": "Calexico",
+        "cd": "1363099"
+      }
+    ],
+    "Calipatria Unified": [
+      {
+        "name": "Calipatria Unified",
+        "type": "Unified School District",
+        "city": "Calipatria",
+        "cd": "1363107"
+      }
+    ],
+    "Central Union High": [
+      {
+        "name": "Central Union High",
+        "type": "High School District",
+        "city": "El Centro",
+        "cd": "1363115"
+      }
+    ],
+    "El Centro Elementary": [
+      {
+        "name": "El Centro Elementary",
+        "type": "Elementary School District",
+        "city": "El Centro",
+        "cd": "1363123"
+      }
+    ],
+    "Heber Elementary": [
+      {
+        "name": "Heber Elementary",
+        "type": "Elementary School District",
+        "city": "Heber",
+        "cd": "1363131"
+      }
+    ],
+    "Holtville Unified": [
+      {
+        "name": "Holtville Unified",
+        "type": "Unified School District",
+        "city": "Holtville",
+        "cd": "1363149"
+      }
+    ],
+    "Imperial Unified": [
+      {
+        "name": "Imperial Unified",
+        "type": "Unified School District",
+        "city": "Imperial",
+        "cd": "1363164"
+      }
+    ],
+    "Magnolia Union Elementary": [
+      {
+        "name": "Magnolia Union Elementary",
+        "type": "Elementary School District",
+        "city": "Brawley",
+        "cd": "1363172"
+      }
+    ],
+    "McCabe Union Elementary": [
+      {
+        "name": "McCabe Union Elementary",
+        "type": "Elementary School District",
+        "city": "El Centro",
+        "cd": "1363180"
+      }
+    ],
+    "Meadows Union": [
+      {
+        "name": "Meadows Union",
+        "type": "Elementary School District",
+        "city": "El Centro",
+        "cd": "1363198"
+      }
+    ],
+    "Mulberry Elementary": [
+      {
+        "name": "Mulberry Elementary",
+        "type": "Elementary School District",
+        "city": "Brawley",
+        "cd": "1363206"
+      }
+    ],
+    "San Pasqual Valley Unified": [
+      {
+        "name": "San Pasqual Valley Unified",
+        "type": "Unified School District",
+        "city": "Winterhaven",
+        "cd": "1363214"
+      }
+    ],
+    "Seeley Union Elementary": [
+      {
+        "name": "Seeley Union Elementary",
+        "type": "Elementary School District",
+        "city": "Seeley",
+        "cd": "1363222"
+      }
+    ],
+    "Westmorland Union Elementary": [
+      {
+        "name": "Westmorland Union Elementary",
+        "type": "Elementary School District",
+        "city": "Westmorland",
+        "cd": "1363230"
+      }
+    ],
+    "Big Pine Unified": [
+      {
+        "name": "Big Pine Unified",
+        "type": "Unified School District",
+        "city": "Big Pine",
+        "cd": "1463248"
+      }
+    ],
+    "Death Valley Unified": [
+      {
+        "name": "Death Valley Unified",
+        "type": "Unified School District",
+        "city": "Shoshone",
+        "cd": "1463271"
+      }
+    ],
+    "Lone Pine Unified": [
+      {
+        "name": "Lone Pine Unified",
+        "type": "Unified School District",
+        "city": "Lone Pine",
+        "cd": "1463289"
+      }
+    ],
+    "Owens Valley Unified": [
+      {
+        "name": "Owens Valley Unified",
+        "type": "Unified School District",
+        "city": "Independence",
+        "cd": "1463297"
+      }
+    ],
+    "Round Valley Joint Elementary": [
+      {
+        "name": "Round Valley Joint Elementary",
+        "type": "Elementary School District",
+        "city": "Bishop",
+        "cd": "1463305"
+      }
+    ],
+    "Bishop Unified": [
+      {
+        "name": "Bishop Unified",
+        "type": "Unified School District",
+        "city": "Bishop",
+        "cd": "1476687"
+      }
+    ],
+    "Arvin Union": [
+      {
+        "name": "Arvin Union",
+        "type": "Elementary School District",
+        "city": "Arvin",
+        "cd": "1563313"
+      }
+    ],
+    "Bakersfield City": [
+      {
+        "name": "Bakersfield City",
+        "type": "Elementary School District",
+        "city": "Bakersfield",
+        "cd": "1563321"
+      }
+    ],
+    "Beardsley Elementary": [
+      {
+        "name": "Beardsley Elementary",
+        "type": "Elementary School District",
+        "city": "Bakersfield",
+        "cd": "1563339"
+      }
+    ],
+    "Blake Elementary": [
+      {
+        "name": "Blake Elementary",
+        "type": "Elementary School District",
+        "city": "Woody",
+        "cd": "1563354"
+      }
+    ],
+    "Panama-Buena Vista Union": [
+      {
+        "name": "Panama-Buena Vista Union",
+        "type": "Elementary School District",
+        "city": "Bakersfield",
+        "cd": "1563362"
+      }
+    ],
+    "Buttonwillow Union Elementary": [
+      {
+        "name": "Buttonwillow Union Elementary",
+        "type": "Elementary School District",
+        "city": "Buttonwillow",
+        "cd": "1563370"
+      }
+    ],
+    "Caliente Union Elementary": [
+      {
+        "name": "Caliente Union Elementary",
+        "type": "Elementary School District",
+        "city": "Caliente",
+        "cd": "1563388"
+      }
+    ],
+    "Delano Union Elementary": [
+      {
+        "name": "Delano Union Elementary",
+        "type": "Elementary School District",
+        "city": "Delano",
+        "cd": "1563404"
+      }
+    ],
+    "Delano Joint Union High": [
+      {
+        "name": "Delano Joint Union High",
+        "type": "High School District",
+        "city": "Delano",
+        "cd": "1563412"
+      }
+    ],
+    "Di Giorgio Elementary": [
+      {
+        "name": "Di Giorgio Elementary",
+        "type": "Elementary School District",
+        "city": "Arvin",
+        "cd": "1563420"
+      }
+    ],
+    "Edison Elementary": [
+      {
+        "name": "Edison Elementary",
+        "type": "Elementary School District",
+        "city": "Bakersfield",
+        "cd": "1563438"
+      }
+    ],
+    "Elk Hills Elementary": [
+      {
+        "name": "Elk Hills Elementary",
+        "type": "Elementary School District",
+        "city": "Tupman",
+        "cd": "1563446"
+      }
+    ],
+    "Fairfax Elementary": [
+      {
+        "name": "Fairfax Elementary",
+        "type": "Elementary School District",
+        "city": "Bakersfield",
+        "cd": "1563461"
+      }
+    ],
+    "Fruitvale Elementary": [
+      {
+        "name": "Fruitvale Elementary",
+        "type": "Elementary School District",
+        "city": "Bakersfield",
+        "cd": "1563479"
+      }
+    ],
+    "General Shafter Elementary": [
+      {
+        "name": "General Shafter Elementary",
+        "type": "Elementary School District",
+        "city": "Bakersfield",
+        "cd": "1563487"
+      }
+    ],
+    "Greenfield Union": [
+      {
+        "name": "Greenfield Union",
+        "type": "Elementary School District",
+        "city": "Bakersfield",
+        "cd": "1563503"
+      }
+    ],
+    "Kern High": [
+      {
+        "name": "Kern High",
+        "type": "High School District",
+        "city": "Bakersfield",
+        "cd": "1563529"
+      }
+    ],
+    "Kernville Union Elementary": [
+      {
+        "name": "Kernville Union Elementary",
+        "type": "Elementary School District",
+        "city": "Lake Isabella",
+        "cd": "1563545"
+      }
+    ],
+    "Lakeside Union": [
+      {
+        "name": "Lakeside Union",
+        "type": "Elementary School District",
+        "city": "Bakersfield",
+        "cd": "1563552"
+      },
+      {
+        "name": "Lakeside Union",
+        "type": "Elementary School District",
+        "city": "Lakeside",
+        "cd": "3768189"
+      }
+    ],
+    "Lamont Elementary": [
+      {
+        "name": "Lamont Elementary",
+        "type": "Elementary School District",
+        "city": "Lamont",
+        "cd": "1563560"
+      }
+    ],
+    "Richland Union Elementary": [
+      {
+        "name": "Richland Union Elementary",
+        "type": "Elementary School District",
+        "city": "Shafter",
+        "cd": "1563578"
+      }
+    ],
+    "Linns Valley-Poso Flat Union": [
+      {
+        "name": "Linns Valley-Poso Flat Union",
+        "type": "Elementary School District",
+        "city": "Glennville",
+        "cd": "1563586"
+      }
+    ],
+    "Lost Hills Union Elementary": [
+      {
+        "name": "Lost Hills Union Elementary",
+        "type": "Elementary School District",
+        "city": "Lost Hills",
+        "cd": "1563594"
+      }
+    ],
+    "Maple Elementary": [
+      {
+        "name": "Maple Elementary",
+        "type": "Elementary School District",
+        "city": "Shafter",
+        "cd": "1563610"
+      }
+    ],
+    "Maricopa Unified": [
+      {
+        "name": "Maricopa Unified",
+        "type": "Unified School District",
+        "city": "Maricopa",
+        "cd": "1563628"
+      }
+    ],
+    "McKittrick Elementary": [
+      {
+        "name": "McKittrick Elementary",
+        "type": "Elementary School District",
+        "city": "McKittrick",
+        "cd": "1563651"
+      }
+    ],
+    "Midway Elementary": [
+      {
+        "name": "Midway Elementary",
+        "type": "Elementary School District",
+        "city": "Fellows",
+        "cd": "1563669"
+      }
+    ],
+    "Mojave Unified": [
+      {
+        "name": "Mojave Unified",
+        "type": "Unified School District",
+        "city": "Mojave",
+        "cd": "1563677"
+      }
+    ],
+    "Muroc Joint Unified": [
+      {
+        "name": "Muroc Joint Unified",
+        "type": "Unified School District",
+        "city": "North Edwards",
+        "cd": "1563685"
+      }
+    ],
+    "Norris Elementary": [
+      {
+        "name": "Norris Elementary",
+        "type": "Elementary School District",
+        "city": "Bakersfield",
+        "cd": "1563693"
+      }
+    ],
+    "Pond Union Elementary": [
+      {
+        "name": "Pond Union Elementary",
+        "type": "Elementary School District",
+        "city": "Wasco",
+        "cd": "1563719"
+      }
+    ],
+    "Rosedale Union Elementary": [
+      {
+        "name": "Rosedale Union Elementary",
+        "type": "Elementary School District",
+        "city": "Bakersfield",
+        "cd": "1563750"
+      }
+    ],
+    "Semitropic Elementary": [
+      {
+        "name": "Semitropic Elementary",
+        "type": "Elementary School District",
+        "city": "Wasco",
+        "cd": "1563768"
+      }
+    ],
+    "Southern Kern Unified": [
+      {
+        "name": "Southern Kern Unified",
+        "type": "Unified School District",
+        "city": "Rosamond",
+        "cd": "1563776"
+      }
+    ],
+    "South Fork Union": [
+      {
+        "name": "South Fork Union",
+        "type": "Elementary School District",
+        "city": "Weldon",
+        "cd": "1563784"
+      }
+    ],
+    "Standard Elementary": [
+      {
+        "name": "Standard Elementary",
+        "type": "Elementary School District",
+        "city": "Bakersfield",
+        "cd": "1563792"
+      }
+    ],
+    "Taft City": [
+      {
+        "name": "Taft City",
+        "type": "Elementary School District",
+        "city": "Taft",
+        "cd": "1563800"
+      }
+    ],
+    "Taft Union High": [
+      {
+        "name": "Taft Union High",
+        "type": "High School District",
+        "city": "Taft",
+        "cd": "1563818"
+      }
+    ],
+    "Tehachapi Unified": [
+      {
+        "name": "Tehachapi Unified",
+        "type": "Unified School District",
+        "city": "Tehachapi",
+        "cd": "1563826"
+      }
+    ],
+    "Vineland Elementary": [
+      {
+        "name": "Vineland Elementary",
+        "type": "Elementary School District",
+        "city": "Bakersfield",
+        "cd": "1563834"
+      }
+    ],
+    "Wasco Union Elementary": [
+      {
+        "name": "Wasco Union Elementary",
+        "type": "Elementary School District",
+        "city": "Wasco",
+        "cd": "1563842"
+      }
+    ],
+    "Wasco Union High": [
+      {
+        "name": "Wasco Union High",
+        "type": "High School District",
+        "city": "Wasco",
+        "cd": "1563859"
+      }
+    ],
+    "Rio Bravo-Greeley Union Elementary": [
+      {
+        "name": "Rio Bravo-Greeley Union Elementary",
+        "type": "Elementary School District",
+        "city": "Bakersfield",
+        "cd": "1573544"
+      }
+    ],
+    "Sierra Sands Unified": [
+      {
+        "name": "Sierra Sands Unified",
+        "type": "Unified School District",
+        "city": "Ridgecrest",
+        "cd": "1573742"
+      }
+    ],
+    "McFarland Unified": [
+      {
+        "name": "McFarland Unified",
+        "type": "Unified School District",
+        "city": "McFarland",
+        "cd": "1573908"
+      }
+    ],
+    "El Tejon Unified": [
+      {
+        "name": "El Tejon Unified",
+        "type": "Unified School District",
+        "city": "Lebec",
+        "cd": "1575168"
+      }
+    ],
+    "Armona Union Elementary": [
+      {
+        "name": "Armona Union Elementary",
+        "type": "Elementary School District",
+        "city": "Armona",
+        "cd": "1663875"
+      }
+    ],
+    "Central Union Elementary": [
+      {
+        "name": "Central Union Elementary",
+        "type": "Elementary School District",
+        "city": "Lemoore",
+        "cd": "1663883"
+      }
+    ],
+    "Corcoran Joint Unified": [
+      {
+        "name": "Corcoran Joint Unified",
+        "type": "Unified School District",
+        "city": "Corcoran",
+        "cd": "1663891"
+      }
+    ],
+    "Hanford Elementary": [
+      {
+        "name": "Hanford Elementary",
+        "type": "Elementary School District",
+        "city": "Hanford",
+        "cd": "1663917"
+      }
+    ],
+    "Hanford Joint Union High": [
+      {
+        "name": "Hanford Joint Union High",
+        "type": "High School District",
+        "city": "Hanford",
+        "cd": "1663925"
+      }
+    ],
+    "Island Union Elementary": [
+      {
+        "name": "Island Union Elementary",
+        "type": "Elementary School District",
+        "city": "Lemoore",
+        "cd": "1663933"
+      }
+    ],
+    "Kings River-Hardwick Union Elementary": [
+      {
+        "name": "Kings River-Hardwick Union Elementary",
+        "type": "Elementary School District",
+        "city": "Hanford",
+        "cd": "1663941"
+      }
+    ],
+    "Kit Carson Union Elementary": [
+      {
+        "name": "Kit Carson Union Elementary",
+        "type": "Elementary School District",
+        "city": "Hanford",
+        "cd": "1663958"
+      }
+    ],
+    "Lakeside Union Elementary": [
+      {
+        "name": "Lakeside Union Elementary",
+        "type": "Elementary School District",
+        "city": "Hanford",
+        "cd": "1663966"
+      }
+    ],
+    "Lemoore Union Elementary": [
+      {
+        "name": "Lemoore Union Elementary",
+        "type": "Elementary School District",
+        "city": "Lemoore",
+        "cd": "1663974"
+      }
+    ],
+    "Lemoore Union High": [
+      {
+        "name": "Lemoore Union High",
+        "type": "High School District",
+        "city": "Lemoore",
+        "cd": "1663982"
+      }
+    ],
+    "Reef-Sunset Unified": [
+      {
+        "name": "Reef-Sunset Unified",
+        "type": "Unified School District",
+        "city": "Avenal",
+        "cd": "1673932"
+      }
+    ],
+    "Kelseyville Unified": [
+      {
+        "name": "Kelseyville Unified",
+        "type": "Unified School District",
+        "city": "Kelseyville",
+        "cd": "1764014"
+      }
+    ],
+    "Konocti Unified": [
+      {
+        "name": "Konocti Unified",
+        "type": "Unified School District",
+        "city": "Lower Lake",
+        "cd": "1764022"
+      }
+    ],
+    "Lakeport Unified": [
+      {
+        "name": "Lakeport Unified",
+        "type": "Unified School District",
+        "city": "Lakeport",
+        "cd": "1764030"
+      }
+    ],
+    "Lucerne Elementary": [
+      {
+        "name": "Lucerne Elementary",
+        "type": "Elementary School District",
+        "city": "Lucerne",
+        "cd": "1764048"
+      }
+    ],
+    "Middletown Unified": [
+      {
+        "name": "Middletown Unified",
+        "type": "Unified School District",
+        "city": "Middletown",
+        "cd": "1764055"
+      }
+    ],
+    "Upper Lake Unified": [
+      {
+        "name": "Upper Lake Unified",
+        "type": "Unified School District",
+        "city": "Upper Lake",
+        "cd": "1776976"
+      }
+    ],
+    "Big Valley Joint Unified": [
+      {
+        "name": "Big Valley Joint Unified",
+        "type": "Unified School District",
+        "city": "Bieber",
+        "cd": "1864089"
+      }
+    ],
+    "Janesville Union Elementary": [
+      {
+        "name": "Janesville Union Elementary",
+        "type": "Elementary School District",
+        "city": "Janesville",
+        "cd": "1864105"
+      }
+    ],
+    "Johnstonville Elementary": [
+      {
+        "name": "Johnstonville Elementary",
+        "type": "Elementary School District",
+        "city": "Susanville",
+        "cd": "1864113"
+      }
+    ],
+    "Lassen Union High": [
+      {
+        "name": "Lassen Union High",
+        "type": "High School District",
+        "city": "Susanville",
+        "cd": "1864139"
+      }
+    ],
+    "Ravendale-Termo Elementary": [
+      {
+        "name": "Ravendale-Termo Elementary",
+        "type": "Elementary School District",
+        "city": "Termo",
+        "cd": "1864162"
+      }
+    ],
+    "Richmond Elementary": [
+      {
+        "name": "Richmond Elementary",
+        "type": "Elementary School District",
+        "city": "Susanville",
+        "cd": "1864170"
+      }
+    ],
+    "Shaffer Union Elementary": [
+      {
+        "name": "Shaffer Union Elementary",
+        "type": "Elementary School District",
+        "city": "Litchfield",
+        "cd": "1864188"
+      }
+    ],
+    "Susanville Elementary": [
+      {
+        "name": "Susanville Elementary",
+        "type": "Elementary School District",
+        "city": "Susanville",
+        "cd": "1864196"
+      }
+    ],
+    "Westwood Unified": [
+      {
+        "name": "Westwood Unified",
+        "type": "Unified School District",
+        "city": "Westwood",
+        "cd": "1864204"
+      }
+    ],
+    "Fort Sage Unified": [
+      {
+        "name": "Fort Sage Unified",
+        "type": "Unified School District",
+        "city": "Herlong",
+        "cd": "1875036"
+      }
+    ],
+    "ABC Unified": [
+      {
+        "name": "ABC Unified",
+        "type": "Unified School District",
+        "city": "Cerritos",
+        "cd": "1964212"
+      }
+    ],
+    "Antelope Valley Union High": [
+      {
+        "name": "Antelope Valley Union High",
+        "type": "High School District",
+        "city": "Lancaster",
+        "cd": "1964246"
+      }
+    ],
+    "Arcadia Unified": [
+      {
+        "name": "Arcadia Unified",
+        "type": "Unified School District",
+        "city": "Arcadia",
+        "cd": "1964261"
+      }
+    ],
+    "Azusa Unified": [
+      {
+        "name": "Azusa Unified",
+        "type": "Unified School District",
+        "city": "Azusa",
+        "cd": "1964279"
+      }
+    ],
+    "Baldwin Park Unified": [
+      {
+        "name": "Baldwin Park Unified",
+        "type": "Unified School District",
+        "city": "Baldwin Park",
+        "cd": "1964287"
+      }
+    ],
+    "Bassett Unified": [
+      {
+        "name": "Bassett Unified",
+        "type": "Unified School District",
+        "city": "La Puente",
+        "cd": "1964295"
+      }
+    ],
+    "Bellflower Unified": [
+      {
+        "name": "Bellflower Unified",
+        "type": "Unified School District",
+        "city": "Bellflower",
+        "cd": "1964303"
+      }
+    ],
+    "Beverly Hills Unified": [
+      {
+        "name": "Beverly Hills Unified",
+        "type": "Unified School District",
+        "city": "Beverly Hills",
+        "cd": "1964311"
+      }
+    ],
+    "Bonita Unified": [
+      {
+        "name": "Bonita Unified",
+        "type": "Unified School District",
+        "city": "San Dimas",
+        "cd": "1964329"
+      }
+    ],
+    "Burbank Unified": [
+      {
+        "name": "Burbank Unified",
+        "type": "Unified School District",
+        "city": "Burbank",
+        "cd": "1964337"
+      }
+    ],
+    "Castaic Union": [
+      {
+        "name": "Castaic Union",
+        "type": "Elementary School District",
+        "city": "Valencia",
+        "cd": "1964345"
+      }
+    ],
+    "Centinela Valley Union High": [
+      {
+        "name": "Centinela Valley Union High",
+        "type": "High School District",
+        "city": "Lawndale",
+        "cd": "1964352"
+      }
+    ],
+    "Charter Oak Unified": [
+      {
+        "name": "Charter Oak Unified",
+        "type": "Unified School District",
+        "city": "Covina",
+        "cd": "1964378"
+      }
+    ],
+    "Claremont Unified": [
+      {
+        "name": "Claremont Unified",
+        "type": "Unified School District",
+        "city": "Claremont",
+        "cd": "1964394"
+      }
+    ],
+    "Covina-Valley Unified": [
+      {
+        "name": "Covina-Valley Unified",
+        "type": "Unified School District",
+        "city": "Covina",
+        "cd": "1964436"
+      }
+    ],
+    "Culver City Unified": [
+      {
+        "name": "Culver City Unified",
+        "type": "Unified School District",
+        "city": "Culver City",
+        "cd": "1964444"
+      }
+    ],
+    "Downey Unified": [
+      {
+        "name": "Downey Unified",
+        "type": "Unified School District",
+        "city": "Downey",
+        "cd": "1964451"
+      }
+    ],
+    "Duarte Unified": [
+      {
+        "name": "Duarte Unified",
+        "type": "Unified School District",
+        "city": "Duarte",
+        "cd": "1964469"
+      }
+    ],
+    "Eastside Union Elementary": [
+      {
+        "name": "Eastside Union Elementary",
+        "type": "Elementary School District",
+        "city": "Lancaster",
+        "cd": "1964477"
+      }
+    ],
+    "East Whittier City Elementary": [
+      {
+        "name": "East Whittier City Elementary",
+        "type": "Elementary School District",
+        "city": "Whittier",
+        "cd": "1964485"
+      }
+    ],
+    "El Monte City": [
+      {
+        "name": "El Monte City",
+        "type": "Elementary School District",
+        "city": "El Monte",
+        "cd": "1964501"
+      }
+    ],
+    "El Monte Union High": [
+      {
+        "name": "El Monte Union High",
+        "type": "High School District",
+        "city": "El Monte",
+        "cd": "1964519"
+      }
+    ],
+    "El Rancho Unified": [
+      {
+        "name": "El Rancho Unified",
+        "type": "Unified School District",
+        "city": "Pico Rivera",
+        "cd": "1964527"
+      }
+    ],
+    "El Segundo Unified": [
+      {
+        "name": "El Segundo Unified",
+        "type": "Unified School District",
+        "city": "El Segundo",
+        "cd": "1964535"
+      }
+    ],
+    "Garvey Elementary": [
+      {
+        "name": "Garvey Elementary",
+        "type": "Elementary School District",
+        "city": "Rosemead",
+        "cd": "1964550"
+      }
+    ],
+    "Glendale Unified": [
+      {
+        "name": "Glendale Unified",
+        "type": "Unified School District",
+        "city": "Glendale",
+        "cd": "1964568"
+      }
+    ],
+    "Glendora Unified": [
+      {
+        "name": "Glendora Unified",
+        "type": "Unified School District",
+        "city": "Glendora",
+        "cd": "1964576"
+      }
+    ],
+    "Gorman Joint": [
+      {
+        "name": "Gorman Joint",
+        "type": "Elementary School District",
+        "city": "Gorman",
+        "cd": "1964584"
+      }
+    ],
+    "Hawthorne": [
+      {
+        "name": "Hawthorne",
+        "type": "Elementary School District",
+        "city": "Hawthorne",
+        "cd": "1964592"
+      }
+    ],
+    "Hermosa Beach City Elementary": [
+      {
+        "name": "Hermosa Beach City Elementary",
+        "type": "Elementary School District",
+        "city": "Hermosa Beach",
+        "cd": "1964600"
+      }
+    ],
+    "Hughes-Elizabeth Lakes Union Elementary": [
+      {
+        "name": "Hughes-Elizabeth Lakes Union Elementary",
+        "type": "Elementary School District",
+        "city": "Lake Hughes",
+        "cd": "1964626"
+      }
+    ],
+    "Inglewood Unified": [
+      {
+        "name": "Inglewood Unified",
+        "type": "Unified School District",
+        "city": "Inglewood",
+        "cd": "1964634"
+      }
+    ],
+    "Keppel Union Elementary": [
+      {
+        "name": "Keppel Union Elementary",
+        "type": "Elementary School District",
+        "city": "Littlerock",
+        "cd": "1964642"
+      }
+    ],
+    "La Canada Unified": [
+      {
+        "name": "La Canada Unified",
+        "type": "Unified School District",
+        "city": "La Canada",
+        "cd": "1964659"
+      }
+    ],
+    "Lancaster Elementary": [
+      {
+        "name": "Lancaster Elementary",
+        "type": "Elementary School District",
+        "city": "Lancaster",
+        "cd": "1964667"
+      }
+    ],
+    "Las Virgenes Unified": [
+      {
+        "name": "Las Virgenes Unified",
+        "type": "Unified School District",
+        "city": "Calabasas",
+        "cd": "1964683"
+      }
+    ],
+    "Lawndale Elementary": [
+      {
+        "name": "Lawndale Elementary",
+        "type": "Elementary School District",
+        "city": "Lawndale",
+        "cd": "1964691"
+      }
+    ],
+    "Lennox": [
+      {
+        "name": "Lennox",
+        "type": "Elementary School District",
+        "city": "Lennox",
+        "cd": "1964709"
+      }
+    ],
+    "Little Lake City Elementary": [
+      {
+        "name": "Little Lake City Elementary",
+        "type": "Elementary School District",
+        "city": "Santa Fe Springs",
+        "cd": "1964717"
+      }
+    ],
+    "Long Beach Unified": [
+      {
+        "name": "Long Beach Unified",
+        "type": "Unified School District",
+        "city": "Long Beach",
+        "cd": "1964725"
+      }
+    ],
+    "Los Angeles Unified": [
+      {
+        "name": "Los Angeles Unified",
+        "type": "Unified School District",
+        "city": "Los Angeles",
+        "cd": "1964733"
+      }
+    ],
+    "Los Nietos": [
+      {
+        "name": "Los Nietos",
+        "type": "Elementary School District",
+        "city": "Whittier",
+        "cd": "1964758"
+      }
+    ],
+    "Lynwood Unified": [
+      {
+        "name": "Lynwood Unified",
+        "type": "Unified School District",
+        "city": "Lynwood",
+        "cd": "1964774"
+      }
+    ],
+    "Monrovia Unified": [
+      {
+        "name": "Monrovia Unified",
+        "type": "Unified School District",
+        "city": "Monrovia",
+        "cd": "1964790"
+      }
+    ],
+    "Montebello Unified": [
+      {
+        "name": "Montebello Unified",
+        "type": "Unified School District",
+        "city": "Montebello",
+        "cd": "1964808"
+      }
+    ],
+    "Mountain View Elementary": [
+      {
+        "name": "Mountain View Elementary",
+        "type": "Elementary School District",
+        "city": "El Monte",
+        "cd": "1964816"
+      },
+      {
+        "name": "Mountain View Elementary",
+        "type": "Elementary School District",
+        "city": "Ontario",
+        "cd": "3667785"
+      }
+    ],
+    "Newhall": [
+      {
+        "name": "Newhall",
+        "type": "Elementary School District",
+        "city": "Valencia",
+        "cd": "1964832"
+      }
+    ],
+    "Norwalk-La Mirada Unified": [
+      {
+        "name": "Norwalk-La Mirada Unified",
+        "type": "Unified School District",
+        "city": "Norwalk",
+        "cd": "1964840"
+      }
+    ],
+    "Palmdale Elementary": [
+      {
+        "name": "Palmdale Elementary",
+        "type": "Elementary School District",
+        "city": "Palmdale",
+        "cd": "1964857"
+      }
+    ],
+    "Palos Verdes Peninsula Unified": [
+      {
+        "name": "Palos Verdes Peninsula Unified",
+        "type": "Unified School District",
+        "city": "Palos Verdes Estates",
+        "cd": "1964865"
+      }
+    ],
+    "Paramount Unified": [
+      {
+        "name": "Paramount Unified",
+        "type": "Unified School District",
+        "city": "Paramount",
+        "cd": "1964873"
+      }
+    ],
+    "Pasadena Unified": [
+      {
+        "name": "Pasadena Unified",
+        "type": "Unified School District",
+        "city": "Pasadena",
+        "cd": "1964881"
+      }
+    ],
+    "Pomona Unified": [
+      {
+        "name": "Pomona Unified",
+        "type": "Unified School District",
+        "city": "Pomona",
+        "cd": "1964907"
+      }
+    ],
+    "Rosemead Elementary": [
+      {
+        "name": "Rosemead Elementary",
+        "type": "Elementary School District",
+        "city": "Rosemead",
+        "cd": "1964931"
+      }
+    ],
+    "San Marino Unified": [
+      {
+        "name": "San Marino Unified",
+        "type": "Unified School District",
+        "city": "San Marino",
+        "cd": "1964964"
+      }
+    ],
+    "Santa Monica-Malibu Unified": [
+      {
+        "name": "Santa Monica-Malibu Unified",
+        "type": "Unified School District",
+        "city": "Santa Monica",
+        "cd": "1964980"
+      }
+    ],
+    "Saugus Union": [
+      {
+        "name": "Saugus Union",
+        "type": "Elementary School District",
+        "city": "Santa Clarita",
+        "cd": "1964998"
+      }
+    ],
+    "South Pasadena Unified": [
+      {
+        "name": "South Pasadena Unified",
+        "type": "Unified School District",
+        "city": "South Pasadena",
+        "cd": "1965029"
+      }
+    ],
+    "South Whittier Elementary": [
+      {
+        "name": "South Whittier Elementary",
+        "type": "Elementary School District",
+        "city": "Whittier",
+        "cd": "1965037"
+      }
+    ],
+    "Sulphur Springs Union": [
+      {
+        "name": "Sulphur Springs Union",
+        "type": "Elementary School District",
+        "city": "Canyon Country",
+        "cd": "1965045"
+      }
+    ],
+    "Temple City Unified": [
+      {
+        "name": "Temple City Unified",
+        "type": "Unified School District",
+        "city": "Temple City",
+        "cd": "1965052"
+      }
+    ],
+    "Torrance Unified": [
+      {
+        "name": "Torrance Unified",
+        "type": "Unified School District",
+        "city": "Torrance",
+        "cd": "1965060"
+      }
+    ],
+    "Valle Lindo Elementary": [
+      {
+        "name": "Valle Lindo Elementary",
+        "type": "Elementary School District",
+        "city": "South El Monte",
+        "cd": "1965078"
+      }
+    ],
+    "West Covina Unified": [
+      {
+        "name": "West Covina Unified",
+        "type": "Unified School District",
+        "city": "West Covina",
+        "cd": "1965094"
+      }
+    ],
+    "Westside Union Elementary": [
+      {
+        "name": "Westside Union Elementary",
+        "type": "Elementary School District",
+        "city": "Quartz Hill",
+        "cd": "1965102"
+      }
+    ],
+    "Whittier City": [
+      {
+        "name": "Whittier City",
+        "type": "Elementary School District",
+        "city": "Whittier",
+        "cd": "1965110"
+      }
+    ],
+    "Whittier Union High": [
+      {
+        "name": "Whittier Union High",
+        "type": "High School District",
+        "city": "Whittier",
+        "cd": "1965128"
+      }
+    ],
+    "William S. Hart Union High": [
+      {
+        "name": "William S. Hart Union High",
+        "type": "High School District",
+        "city": "Santa Clarita",
+        "cd": "1965136"
+      }
+    ],
+    "Wilsona Elementary": [
+      {
+        "name": "Wilsona Elementary",
+        "type": "Elementary School District",
+        "city": "Palmdale",
+        "cd": "1965151"
+      }
+    ],
+    "Compton Unified": [
+      {
+        "name": "Compton Unified",
+        "type": "Unified School District",
+        "city": "Compton",
+        "cd": "1973437"
+      }
+    ],
+    "Hacienda la Puente Unified": [
+      {
+        "name": "Hacienda la Puente Unified",
+        "type": "Unified School District",
+        "city": "City Of Industry",
+        "cd": "1973445"
+      }
+    ],
+    "Rowland Unified": [
+      {
+        "name": "Rowland Unified",
+        "type": "Unified School District",
+        "city": "Rowland Heights",
+        "cd": "1973452"
+      }
+    ],
+    "Walnut Valley Unified": [
+      {
+        "name": "Walnut Valley Unified",
+        "type": "Unified School District",
+        "city": "Walnut",
+        "cd": "1973460"
+      }
+    ],
+    "San Gabriel Unified": [
+      {
+        "name": "San Gabriel Unified",
+        "type": "Unified School District",
+        "city": "San Gabriel",
+        "cd": "1975291"
+      }
+    ],
+    "Acton-Agua Dulce Unified": [
+      {
+        "name": "Acton-Agua Dulce Unified",
+        "type": "Unified School District",
+        "city": "Acton",
+        "cd": "1975309"
+      }
+    ],
+    "Manhattan Beach Unified": [
+      {
+        "name": "Manhattan Beach Unified",
+        "type": "Unified School District",
+        "city": "Manhattan Beach",
+        "cd": "1975333"
+      }
+    ],
+    "Redondo Beach Unified": [
+      {
+        "name": "Redondo Beach Unified",
+        "type": "Unified School District",
+        "city": "Redondo Beach",
+        "cd": "1975341"
+      }
+    ],
+    "Alhambra Unified": [
+      {
+        "name": "Alhambra Unified",
+        "type": "Unified School District",
+        "city": "Alhambra",
+        "cd": "1975713"
+      }
+    ],
+    "Wiseburn Unified": [
+      {
+        "name": "Wiseburn Unified",
+        "type": "Unified School District",
+        "city": "El Segundo",
+        "cd": "1976869"
+      }
+    ],
+    "Alview-Dairyland Union Elementary": [
+      {
+        "name": "Alview-Dairyland Union Elementary",
+        "type": "Elementary School District",
+        "city": "Chowchilla",
+        "cd": "2065177"
+      }
+    ],
+    "Bass Lake Joint Union Elementary": [
+      {
+        "name": "Bass Lake Joint Union Elementary",
+        "type": "Elementary School District",
+        "city": "Oakhurst",
+        "cd": "2065185"
+      }
+    ],
+    "Chowchilla Elementary": [
+      {
+        "name": "Chowchilla Elementary",
+        "type": "Elementary School District",
+        "city": "Chowchilla",
+        "cd": "2065193"
+      }
+    ],
+    "Chowchilla Union High": [
+      {
+        "name": "Chowchilla Union High",
+        "type": "High School District",
+        "city": "Chowchilla",
+        "cd": "2065201"
+      }
+    ],
+    "Madera Unified": [
+      {
+        "name": "Madera Unified",
+        "type": "Unified School District",
+        "city": "Madera",
+        "cd": "2065243"
+      }
+    ],
+    "Raymond-Knowles Union Elementary": [
+      {
+        "name": "Raymond-Knowles Union Elementary",
+        "type": "Elementary School District",
+        "city": "Raymond",
+        "cd": "2065276"
+      }
+    ],
+    "Golden Valley Unified": [
+      {
+        "name": "Golden Valley Unified",
+        "type": "Unified School District",
+        "city": "Madera",
+        "cd": "2075580"
+      }
+    ],
+    "Chawanakee Unified": [
+      {
+        "name": "Chawanakee Unified",
+        "type": "Unified School District",
+        "city": "O'Neals",
+        "cd": "2075606"
+      }
+    ],
+    "Yosemite Unified": [
+      {
+        "name": "Yosemite Unified",
+        "type": "Unified School District",
+        "city": "Oakhurst",
+        "cd": "2076414"
+      }
+    ],
+    "Bolinas-Stinson Union": [
+      {
+        "name": "Bolinas-Stinson Union",
+        "type": "Elementary School District",
+        "city": "Bolinas",
+        "cd": "2165300"
+      }
+    ],
+    "Miller Creek Elementary": [
+      {
+        "name": "Miller Creek Elementary",
+        "type": "Elementary School District",
+        "city": "San Rafael",
+        "cd": "2165318"
+      }
+    ],
+    "Kentfield Elementary": [
+      {
+        "name": "Kentfield Elementary",
+        "type": "Elementary School District",
+        "city": "Kentfield",
+        "cd": "2165334"
+      }
+    ],
+    "Laguna Joint Elementary": [
+      {
+        "name": "Laguna Joint Elementary",
+        "type": "Elementary School District",
+        "city": "Petaluma",
+        "cd": "2165342"
+      }
+    ],
+    "Lagunitas Elementary": [
+      {
+        "name": "Lagunitas Elementary",
+        "type": "Elementary School District",
+        "city": "San Geronimo",
+        "cd": "2165359"
+      }
+    ],
+    "Larkspur-Corte Madera": [
+      {
+        "name": "Larkspur-Corte Madera",
+        "type": "Elementary School District",
+        "city": "Larkspur",
+        "cd": "2165367"
+      }
+    ],
+    "Mill Valley Elementary": [
+      {
+        "name": "Mill Valley Elementary",
+        "type": "Elementary School District",
+        "city": "Mill Valley",
+        "cd": "2165391"
+      }
+    ],
+    "Nicasio": [
+      {
+        "name": "Nicasio",
+        "type": "Elementary School District",
+        "city": "Nicasio",
+        "cd": "2165409"
+      }
+    ],
+    "Novato Unified": [
+      {
+        "name": "Novato Unified",
+        "type": "Unified School District",
+        "city": "Novato",
+        "cd": "2165417"
+      }
+    ],
+    "Reed Union Elementary": [
+      {
+        "name": "Reed Union Elementary",
+        "type": "Elementary School District",
+        "city": "Tiburon",
+        "cd": "2165425"
+      }
+    ],
+    "Ross Elementary": [
+      {
+        "name": "Ross Elementary",
+        "type": "Elementary School District",
+        "city": "Ross",
+        "cd": "2165433"
+      }
+    ],
+    "San Rafael City Elementary": [
+      {
+        "name": "San Rafael City Elementary",
+        "type": "Elementary School District",
+        "city": "San Rafael",
+        "cd": "2165458"
+      }
+    ],
+    "San Rafael City High": [
+      {
+        "name": "San Rafael City High",
+        "type": "High School District",
+        "city": "San Rafael",
+        "cd": "2165466"
+      }
+    ],
+    "Sausalito Marin City": [
+      {
+        "name": "Sausalito Marin City",
+        "type": "Elementary School District",
+        "city": "Marin City",
+        "cd": "2165474"
+      }
+    ],
+    "Tamalpais Union High": [
+      {
+        "name": "Tamalpais Union High",
+        "type": "High School District",
+        "city": "Larkspur",
+        "cd": "2165482"
+      }
+    ],
+    "Shoreline Unified": [
+      {
+        "name": "Shoreline Unified",
+        "type": "Unified School District",
+        "city": "Tomales",
+        "cd": "2173361"
+      }
+    ],
+    "Ross Valley Elementary": [
+      {
+        "name": "Ross Valley Elementary",
+        "type": "Elementary School District",
+        "city": "San Anselmo",
+        "cd": "2175002"
+      }
+    ],
+    "Mariposa County Unified": [
+      {
+        "name": "Mariposa County Unified",
+        "type": "Unified School District",
+        "city": "Mariposa",
+        "cd": "2265532"
+      }
+    ],
+    "Anderson Valley Unified": [
+      {
+        "name": "Anderson Valley Unified",
+        "type": "Unified School District",
+        "city": "Boonville",
+        "cd": "2365540"
+      }
+    ],
+    "Arena Union Elementary": [
+      {
+        "name": "Arena Union Elementary",
+        "type": "Elementary School District",
+        "city": "Point Arena",
+        "cd": "2365557"
+      }
+    ],
+    "Fort Bragg Unified": [
+      {
+        "name": "Fort Bragg Unified",
+        "type": "Unified School District",
+        "city": "Fort Bragg",
+        "cd": "2365565"
+      }
+    ],
+    "Manchester Union Elementary": [
+      {
+        "name": "Manchester Union Elementary",
+        "type": "Elementary School District",
+        "city": "Manchester",
+        "cd": "2365573"
+      }
+    ],
+    "Mendocino Unified": [
+      {
+        "name": "Mendocino Unified",
+        "type": "Unified School District",
+        "city": "Mendocino",
+        "cd": "2365581"
+      }
+    ],
+    "Point Arena Joint Union High": [
+      {
+        "name": "Point Arena Joint Union High",
+        "type": "High School District",
+        "city": "Point Arena",
+        "cd": "2365599"
+      }
+    ],
+    "Round Valley Unified": [
+      {
+        "name": "Round Valley Unified",
+        "type": "Unified School District",
+        "city": "Covelo",
+        "cd": "2365607"
+      }
+    ],
+    "Ukiah Unified": [
+      {
+        "name": "Ukiah Unified",
+        "type": "Unified School District",
+        "city": "Ukiah",
+        "cd": "2365615"
+      }
+    ],
+    "Willits Unified": [
+      {
+        "name": "Willits Unified",
+        "type": "Unified School District",
+        "city": "Willits",
+        "cd": "2365623"
+      }
+    ],
+    "Potter Valley Community Unified": [
+      {
+        "name": "Potter Valley Community Unified",
+        "type": "Unified School District",
+        "city": "Potter Valley",
+        "cd": "2373866"
+      }
+    ],
+    "Laytonville Unified": [
+      {
+        "name": "Laytonville Unified",
+        "type": "Unified School District",
+        "city": "Laytonville",
+        "cd": "2373916"
+      }
+    ],
+    "Leggett Valley Unified": [
+      {
+        "name": "Leggett Valley Unified",
+        "type": "Unified School District",
+        "city": "Leggett",
+        "cd": "2375218"
+      }
+    ],
+    "Atwater Elementary": [
+      {
+        "name": "Atwater Elementary",
+        "type": "Elementary School District",
+        "city": "Atwater",
+        "cd": "2465631"
+      }
+    ],
+    "Ballico-Cressey Elementary": [
+      {
+        "name": "Ballico-Cressey Elementary",
+        "type": "Elementary School District",
+        "city": "Ballico",
+        "cd": "2465649"
+      }
+    ],
+    "El Nido Elementary": [
+      {
+        "name": "El Nido Elementary",
+        "type": "Elementary School District",
+        "city": "El Nido",
+        "cd": "2465680"
+      }
+    ],
+    "Hilmar Unified": [
+      {
+        "name": "Hilmar Unified",
+        "type": "Unified School District",
+        "city": "Hilmar",
+        "cd": "2465698"
+      }
+    ],
+    "Le Grand Union Elementary": [
+      {
+        "name": "Le Grand Union Elementary",
+        "type": "Elementary School District",
+        "city": "Le Grand",
+        "cd": "2465722"
+      }
+    ],
+    "Le Grand Union High": [
+      {
+        "name": "Le Grand Union High",
+        "type": "High School District",
+        "city": "Le Grand",
+        "cd": "2465730"
+      }
+    ],
+    "Livingston Union": [
+      {
+        "name": "Livingston Union",
+        "type": "Elementary School District",
+        "city": "Livingston",
+        "cd": "2465748"
+      }
+    ],
+    "Los Banos Unified": [
+      {
+        "name": "Los Banos Unified",
+        "type": "Unified School District",
+        "city": "Los Banos",
+        "cd": "2465755"
+      }
+    ],
+    "McSwain Union Elementary": [
+      {
+        "name": "McSwain Union Elementary",
+        "type": "Elementary School District",
+        "city": "Merced",
+        "cd": "2465763"
+      }
+    ],
+    "Merced City Elementary": [
+      {
+        "name": "Merced City Elementary",
+        "type": "Elementary School District",
+        "city": "Merced",
+        "cd": "2465771"
+      }
+    ],
+    "Merced Union High": [
+      {
+        "name": "Merced Union High",
+        "type": "High School District",
+        "city": "Atwater",
+        "cd": "2465789"
+      }
+    ],
+    "Plainsburg Union Elementary": [
+      {
+        "name": "Plainsburg Union Elementary",
+        "type": "Elementary School District",
+        "city": "Merced",
+        "cd": "2465813"
+      }
+    ],
+    "Planada Elementary": [
+      {
+        "name": "Planada Elementary",
+        "type": "Elementary School District",
+        "city": "Planada",
+        "cd": "2465821"
+      }
+    ],
+    "Snelling-Merced Falls Union Elementary": [
+      {
+        "name": "Snelling-Merced Falls Union Elementary",
+        "type": "Elementary School District",
+        "city": "Snelling",
+        "cd": "2465839"
+      }
+    ],
+    "Weaver Union": [
+      {
+        "name": "Weaver Union",
+        "type": "Elementary School District",
+        "city": "Merced",
+        "cd": "2465862"
+      }
+    ],
+    "Winton": [
+      {
+        "name": "Winton",
+        "type": "Elementary School District",
+        "city": "Winton",
+        "cd": "2465870"
+      }
+    ],
+    "Gustine Unified": [
+      {
+        "name": "Gustine Unified",
+        "type": "Unified School District",
+        "city": "Gustine",
+        "cd": "2473619"
+      }
+    ],
+    "Merced River Union Elementary": [
+      {
+        "name": "Merced River Union Elementary",
+        "type": "Elementary School District",
+        "city": "Winton",
+        "cd": "2473726"
+      }
+    ],
+    "Dos Palos Oro Loma Joint Unified": [
+      {
+        "name": "Dos Palos Oro Loma Joint Unified",
+        "type": "Unified School District",
+        "city": "Dos Palos",
+        "cd": "2475317"
+      }
+    ],
+    "Delhi Unified": [
+      {
+        "name": "Delhi Unified",
+        "type": "Unified School District",
+        "city": "Delhi",
+        "cd": "2475366"
+      }
+    ],
+    "Surprise Valley Joint Unified": [
+      {
+        "name": "Surprise Valley Joint Unified",
+        "type": "Unified School District",
+        "city": "Cedarville",
+        "cd": "2565896"
+      }
+    ],
+    "Modoc Joint Unified": [
+      {
+        "name": "Modoc Joint Unified",
+        "type": "Unified School District",
+        "city": "Alturas",
+        "cd": "2573585"
+      }
+    ],
+    "Tulelake Basin Joint Unified": [
+      {
+        "name": "Tulelake Basin Joint Unified",
+        "type": "Unified School District",
+        "city": "Tulelake",
+        "cd": "2573593"
+      }
+    ],
+    "Eastern Sierra Unified": [
+      {
+        "name": "Eastern Sierra Unified",
+        "type": "Unified School District",
+        "city": "Bridgeport",
+        "cd": "2673668"
+      }
+    ],
+    "Mammoth Unified": [
+      {
+        "name": "Mammoth Unified",
+        "type": "Unified School District",
+        "city": "Mammoth Lakes",
+        "cd": "2673692"
+      }
+    ],
+    "Alisal Union": [
+      {
+        "name": "Alisal Union",
+        "type": "Elementary School District",
+        "city": "Salinas",
+        "cd": "2765961"
+      }
+    ],
+    "Bradley Union Elementary": [
+      {
+        "name": "Bradley Union Elementary",
+        "type": "Elementary School District",
+        "city": "Bradley",
+        "cd": "2765979"
+      }
+    ],
+    "Carmel Unified": [
+      {
+        "name": "Carmel Unified",
+        "type": "Unified School District",
+        "city": "Carmel",
+        "cd": "2765987"
+      }
+    ],
+    "Chualar Union": [
+      {
+        "name": "Chualar Union",
+        "type": "Elementary School District",
+        "city": "Chualar",
+        "cd": "2765995"
+      }
+    ],
+    "Graves Elementary": [
+      {
+        "name": "Graves Elementary",
+        "type": "Elementary School District",
+        "city": "Salinas",
+        "cd": "2766027"
+      }
+    ],
+    "Greenfield Union Elementary": [
+      {
+        "name": "Greenfield Union Elementary",
+        "type": "Elementary School District",
+        "city": "Greenfield",
+        "cd": "2766035"
+      }
+    ],
+    "King City Union": [
+      {
+        "name": "King City Union",
+        "type": "Elementary School District",
+        "city": "King City",
+        "cd": "2766050"
+      }
+    ],
+    "South Monterey County Joint Union High": [
+      {
+        "name": "South Monterey County Joint Union High",
+        "type": "High School District",
+        "city": "King City",
+        "cd": "2766068"
+      }
+    ],
+    "Lagunita Elementary": [
+      {
+        "name": "Lagunita Elementary",
+        "type": "Elementary School District",
+        "city": "Salinas",
+        "cd": "2766076"
+      }
+    ],
+    "Mission Union Elementary": [
+      {
+        "name": "Mission Union Elementary",
+        "type": "Elementary School District",
+        "city": "Soledad",
+        "cd": "2766084"
+      }
+    ],
+    "Monterey Peninsula Unified": [
+      {
+        "name": "Monterey Peninsula Unified",
+        "type": "Unified School District",
+        "city": "Monterey",
+        "cd": "2766092"
+      }
+    ],
+    "Pacific Grove Unified": [
+      {
+        "name": "Pacific Grove Unified",
+        "type": "Unified School District",
+        "city": "Pacific Grove",
+        "cd": "2766134"
+      }
+    ],
+    "Salinas City Elementary": [
+      {
+        "name": "Salinas City Elementary",
+        "type": "Elementary School District",
+        "city": "Salinas",
+        "cd": "2766142"
+      }
+    ],
+    "Salinas Union High": [
+      {
+        "name": "Salinas Union High",
+        "type": "High School District",
+        "city": "Salinas",
+        "cd": "2766159"
+      }
+    ],
+    "San Antonio Union Elementary": [
+      {
+        "name": "San Antonio Union Elementary",
+        "type": "Elementary School District",
+        "city": "Lockwood",
+        "cd": "2766167"
+      }
+    ],
+    "San Ardo Union Elementary": [
+      {
+        "name": "San Ardo Union Elementary",
+        "type": "Elementary School District",
+        "city": "San Ardo",
+        "cd": "2766175"
+      }
+    ],
+    "San Lucas Union Elementary": [
+      {
+        "name": "San Lucas Union Elementary",
+        "type": "Elementary School District",
+        "city": "San Lucas",
+        "cd": "2766183"
+      }
+    ],
+    "Santa Rita Union Elementary": [
+      {
+        "name": "Santa Rita Union Elementary",
+        "type": "Elementary School District",
+        "city": "Salinas",
+        "cd": "2766191"
+      }
+    ],
+    "Spreckels Union Elementary": [
+      {
+        "name": "Spreckels Union Elementary",
+        "type": "Elementary School District",
+        "city": "Spreckels",
+        "cd": "2766225"
+      }
+    ],
+    "Washington Union Elementary": [
+      {
+        "name": "Washington Union Elementary",
+        "type": "Elementary School District",
+        "city": "Salinas",
+        "cd": "2766233"
+      }
+    ],
+    "North Monterey County Unified": [
+      {
+        "name": "North Monterey County Unified",
+        "type": "Unified School District",
+        "city": "Castroville",
+        "cd": "2773825"
+      }
+    ],
+    "Big Sur Unified": [
+      {
+        "name": "Big Sur Unified",
+        "type": "Unified School District",
+        "city": "Big Sur",
+        "cd": "2775150"
+      }
+    ],
+    "Soledad Unified": [
+      {
+        "name": "Soledad Unified",
+        "type": "Unified School District",
+        "city": "Soledad",
+        "cd": "2775440"
+      }
+    ],
+    "Gonzales Unified": [
+      {
+        "name": "Gonzales Unified",
+        "type": "Unified School District",
+        "city": "Gonzales",
+        "cd": "2775473"
+      }
+    ],
+    "Calistoga Joint Unified": [
+      {
+        "name": "Calistoga Joint Unified",
+        "type": "Unified School District",
+        "city": "Calistoga",
+        "cd": "2866241"
+      }
+    ],
+    "Howell Mountain Elementary": [
+      {
+        "name": "Howell Mountain Elementary",
+        "type": "Elementary School District",
+        "city": "Angwin",
+        "cd": "2866258"
+      }
+    ],
+    "Napa Valley Unified": [
+      {
+        "name": "Napa Valley Unified",
+        "type": "Unified School District",
+        "city": "Napa",
+        "cd": "2866266"
+      }
+    ],
+    "Pope Valley Union Elementary": [
+      {
+        "name": "Pope Valley Union Elementary",
+        "type": "Elementary School District",
+        "city": "Pope Valley",
+        "cd": "2866282"
+      }
+    ],
+    "Saint Helena Unified": [
+      {
+        "name": "Saint Helena Unified",
+        "type": "Unified School District",
+        "city": "St. Helena",
+        "cd": "2866290"
+      }
+    ],
+    "Chicago Park Elementary": [
+      {
+        "name": "Chicago Park Elementary",
+        "type": "Elementary School District",
+        "city": "Grass Valley",
+        "cd": "2966316"
+      }
+    ],
+    "Clear Creek Elementary": [
+      {
+        "name": "Clear Creek Elementary",
+        "type": "Elementary School District",
+        "city": "Grass Valley",
+        "cd": "2966324"
+      }
+    ],
+    "Grass Valley Elementary": [
+      {
+        "name": "Grass Valley Elementary",
+        "type": "Elementary School District",
+        "city": "Grass Valley",
+        "cd": "2966332"
+      }
+    ],
+    "Nevada City Elementary": [
+      {
+        "name": "Nevada City Elementary",
+        "type": "Elementary School District",
+        "city": "Nevada City",
+        "cd": "2966340"
+      }
+    ],
+    "Nevada Joint Union High": [
+      {
+        "name": "Nevada Joint Union High",
+        "type": "High School District",
+        "city": "Grass Valley",
+        "cd": "2966357"
+      }
+    ],
+    "Pleasant Ridge Union Elementary": [
+      {
+        "name": "Pleasant Ridge Union Elementary",
+        "type": "Elementary School District",
+        "city": "Grass Valley",
+        "cd": "2966373"
+      }
+    ],
+    "Union Hill Elementary": [
+      {
+        "name": "Union Hill Elementary",
+        "type": "Elementary School District",
+        "city": "Grass Valley",
+        "cd": "2966407"
+      }
+    ],
+    "Twin Ridges Elementary": [
+      {
+        "name": "Twin Ridges Elementary",
+        "type": "Elementary School District",
+        "city": "Nevada City",
+        "cd": "2966415"
+      }
+    ],
+    "Penn Valley Union Elementary": [
+      {
+        "name": "Penn Valley Union Elementary",
+        "type": "Elementary School District",
+        "city": "Penn Valley",
+        "cd": "2976877"
+      }
+    ],
+    "Lowell Joint": [
+      {
+        "name": "Lowell Joint",
+        "type": "Elementary School District",
+        "city": "Whittier",
+        "cd": "3064766"
+      }
+    ],
+    "Anaheim Elementary": [
+      {
+        "name": "Anaheim Elementary",
+        "type": "Elementary School District",
+        "city": "Anaheim",
+        "cd": "3066423"
+      }
+    ],
+    "Anaheim Union High": [
+      {
+        "name": "Anaheim Union High",
+        "type": "High School District",
+        "city": "Anaheim",
+        "cd": "3066431"
+      }
+    ],
+    "Brea-Olinda Unified": [
+      {
+        "name": "Brea-Olinda Unified",
+        "type": "Unified School District",
+        "city": "Brea",
+        "cd": "3066449"
+      }
+    ],
+    "Buena Park Elementary": [
+      {
+        "name": "Buena Park Elementary",
+        "type": "Elementary School District",
+        "city": "Buena Park",
+        "cd": "3066456"
+      }
+    ],
+    "Capistrano Unified": [
+      {
+        "name": "Capistrano Unified",
+        "type": "Unified School District",
+        "city": "San Juan Capistrano",
+        "cd": "3066464"
+      }
+    ],
+    "Centralia Elementary": [
+      {
+        "name": "Centralia Elementary",
+        "type": "Elementary School District",
+        "city": "Buena Park",
+        "cd": "3066472"
+      }
+    ],
+    "Cypress Elementary": [
+      {
+        "name": "Cypress Elementary",
+        "type": "Elementary School District",
+        "city": "Cypress",
+        "cd": "3066480"
+      }
+    ],
+    "Fountain Valley Elementary": [
+      {
+        "name": "Fountain Valley Elementary",
+        "type": "Elementary School District",
+        "city": "Fountain Valley",
+        "cd": "3066498"
+      }
+    ],
+    "Fullerton Elementary": [
+      {
+        "name": "Fullerton Elementary",
+        "type": "Elementary School District",
+        "city": "Fullerton",
+        "cd": "3066506"
+      }
+    ],
+    "Fullerton Joint Union High": [
+      {
+        "name": "Fullerton Joint Union High",
+        "type": "High School District",
+        "city": "Fullerton",
+        "cd": "3066514"
+      }
+    ],
+    "Garden Grove Unified": [
+      {
+        "name": "Garden Grove Unified",
+        "type": "Unified School District",
+        "city": "Garden Grove",
+        "cd": "3066522"
+      }
+    ],
+    "Huntington Beach City Elementary": [
+      {
+        "name": "Huntington Beach City Elementary",
+        "type": "Elementary School District",
+        "city": "Huntington Beach",
+        "cd": "3066530"
+      }
+    ],
+    "Huntington Beach Union High": [
+      {
+        "name": "Huntington Beach Union High",
+        "type": "High School District",
+        "city": "Huntington Beach",
+        "cd": "3066548"
+      }
+    ],
+    "Laguna Beach Unified": [
+      {
+        "name": "Laguna Beach Unified",
+        "type": "Unified School District",
+        "city": "Laguna Beach",
+        "cd": "3066555"
+      }
+    ],
+    "La Habra City Elementary": [
+      {
+        "name": "La Habra City Elementary",
+        "type": "Elementary School District",
+        "city": "La Habra",
+        "cd": "3066563"
+      }
+    ],
+    "Magnolia Elementary": [
+      {
+        "name": "Magnolia Elementary",
+        "type": "Elementary School District",
+        "city": "Anaheim",
+        "cd": "3066589"
+      }
+    ],
+    "Newport-Mesa Unified": [
+      {
+        "name": "Newport-Mesa Unified",
+        "type": "Unified School District",
+        "city": "Costa Mesa",
+        "cd": "3066597"
+      }
+    ],
+    "Ocean View": [
+      {
+        "name": "Ocean View",
+        "type": "Elementary School District",
+        "city": "Huntington Beach",
+        "cd": "3066613"
+      },
+      {
+        "name": "Ocean View",
+        "type": "Elementary School District",
+        "city": "Oxnard",
+        "cd": "5672512"
+      }
+    ],
+    "Orange Unified": [
+      {
+        "name": "Orange Unified",
+        "type": "Unified School District",
+        "city": "Orange",
+        "cd": "3066621"
+      }
+    ],
+    "Placentia-Yorba Linda Unified": [
+      {
+        "name": "Placentia-Yorba Linda Unified",
+        "type": "Unified School District",
+        "city": "Placentia",
+        "cd": "3066647"
+      }
+    ],
+    "Santa Ana Unified": [
+      {
+        "name": "Santa Ana Unified",
+        "type": "Unified School District",
+        "city": "Santa Ana",
+        "cd": "3066670"
+      }
+    ],
+    "Savanna Elementary": [
+      {
+        "name": "Savanna Elementary",
+        "type": "Elementary School District",
+        "city": "Anaheim",
+        "cd": "3066696"
+      }
+    ],
+    "Westminster": [
+      {
+        "name": "Westminster",
+        "type": "Elementary School District",
+        "city": "Westminster",
+        "cd": "3066746"
+      }
+    ],
+    "Saddleback Valley Unified": [
+      {
+        "name": "Saddleback Valley Unified",
+        "type": "Unified School District",
+        "city": "Mission Viejo",
+        "cd": "3073635"
+      }
+    ],
+    "Tustin Unified": [
+      {
+        "name": "Tustin Unified",
+        "type": "Unified School District",
+        "city": "Tustin",
+        "cd": "3073643"
+      }
+    ],
+    "Irvine Unified": [
+      {
+        "name": "Irvine Unified",
+        "type": "Unified School District",
+        "city": "Irvine",
+        "cd": "3073650"
+      }
+    ],
+    "Los Alamitos Unified": [
+      {
+        "name": "Los Alamitos Unified",
+        "type": "Unified School District",
+        "city": "Los Alamitos",
+        "cd": "3073924"
+      }
+    ],
+    "Ackerman Charter": [
+      {
+        "name": "Ackerman Charter",
+        "type": "Elementary School District",
+        "city": "Auburn",
+        "cd": "3166761"
+      }
+    ],
+    "Alta-Dutch Flat Union Elementary": [
+      {
+        "name": "Alta-Dutch Flat Union Elementary",
+        "type": "Elementary School District",
+        "city": "Alta",
+        "cd": "3166779"
+      }
+    ],
+    "Auburn Union Elementary": [
+      {
+        "name": "Auburn Union Elementary",
+        "type": "Elementary School District",
+        "city": "Auburn",
+        "cd": "3166787"
+      }
+    ],
+    "Colfax Elementary": [
+      {
+        "name": "Colfax Elementary",
+        "type": "Elementary School District",
+        "city": "Colfax",
+        "cd": "3166795"
+      }
+    ],
+    "Dry Creek Joint Elementary": [
+      {
+        "name": "Dry Creek Joint Elementary",
+        "type": "Elementary School District",
+        "city": "Roseville",
+        "cd": "3166803"
+      }
+    ],
+    "Eureka Union": [
+      {
+        "name": "Eureka Union",
+        "type": "Elementary School District",
+        "city": "Granite Bay",
+        "cd": "3166829"
+      }
+    ],
+    "Foresthill Union Elementary": [
+      {
+        "name": "Foresthill Union Elementary",
+        "type": "Elementary School District",
+        "city": "Foresthill",
+        "cd": "3166837"
+      }
+    ],
+    "Loomis Union Elementary": [
+      {
+        "name": "Loomis Union Elementary",
+        "type": "Elementary School District",
+        "city": "Loomis",
+        "cd": "3166845"
+      }
+    ],
+    "Newcastle Elementary": [
+      {
+        "name": "Newcastle Elementary",
+        "type": "Elementary School District",
+        "city": "Newcastle",
+        "cd": "3166852"
+      }
+    ],
+    "Placer Hills Union Elementary": [
+      {
+        "name": "Placer Hills Union Elementary",
+        "type": "Elementary School District",
+        "city": "Meadow Vista",
+        "cd": "3166886"
+      }
+    ],
+    "Placer Union High": [
+      {
+        "name": "Placer Union High",
+        "type": "High School District",
+        "city": "Auburn",
+        "cd": "3166894"
+      }
+    ],
+    "Roseville City": [
+      {
+        "name": "Roseville City",
+        "type": "Elementary School District",
+        "city": "Roseville",
+        "cd": "3166910"
+      }
+    ],
+    "Roseville Joint Union High": [
+      {
+        "name": "Roseville Joint Union High",
+        "type": "High School District",
+        "city": "Roseville",
+        "cd": "3166928"
+      }
+    ],
+    "Tahoe-Truckee Unified": [
+      {
+        "name": "Tahoe-Truckee Unified",
+        "type": "Unified School District",
+        "city": "Truckee",
+        "cd": "3166944"
+      }
+    ],
+    "Western Placer Unified": [
+      {
+        "name": "Western Placer Unified",
+        "type": "Unified School District",
+        "city": "Lincoln",
+        "cd": "3166951"
+      }
+    ],
+    "Rocklin Unified": [
+      {
+        "name": "Rocklin Unified",
+        "type": "Unified School District",
+        "city": "Rocklin",
+        "cd": "3175085"
+      }
+    ],
+    "Plumas Unified": [
+      {
+        "name": "Plumas Unified",
+        "type": "Unified School District",
+        "city": "Quincy",
+        "cd": "3266969"
+      }
+    ],
+    "Alvord Unified": [
+      {
+        "name": "Alvord Unified",
+        "type": "Unified School District",
+        "city": "Corona",
+        "cd": "3366977"
+      }
+    ],
+    "Banning Unified": [
+      {
+        "name": "Banning Unified",
+        "type": "Unified School District",
+        "city": "Banning",
+        "cd": "3366985"
+      }
+    ],
+    "Beaumont Unified": [
+      {
+        "name": "Beaumont Unified",
+        "type": "Unified School District",
+        "city": "Beaumont",
+        "cd": "3366993"
+      }
+    ],
+    "Corona-Norco Unified": [
+      {
+        "name": "Corona-Norco Unified",
+        "type": "Unified School District",
+        "city": "Norco",
+        "cd": "3367033"
+      }
+    ],
+    "Desert Center Unified": [
+      {
+        "name": "Desert Center Unified",
+        "type": "Unified School District",
+        "city": "Desert Center",
+        "cd": "3367041"
+      }
+    ],
+    "Desert Sands Unified": [
+      {
+        "name": "Desert Sands Unified",
+        "type": "Unified School District",
+        "city": "La Quinta",
+        "cd": "3367058"
+      }
+    ],
+    "Hemet Unified": [
+      {
+        "name": "Hemet Unified",
+        "type": "Unified School District",
+        "city": "Hemet",
+        "cd": "3367082"
+      }
+    ],
+    "Jurupa Unified": [
+      {
+        "name": "Jurupa Unified",
+        "type": "Unified School District",
+        "city": "Jurupa Valley",
+        "cd": "3367090"
+      }
+    ],
+    "Menifee Union": [
+      {
+        "name": "Menifee Union",
+        "type": "Elementary School District",
+        "city": "Menifee",
+        "cd": "3367116"
+      }
+    ],
+    "Moreno Valley Unified": [
+      {
+        "name": "Moreno Valley Unified",
+        "type": "Unified School District",
+        "city": "Moreno Valley",
+        "cd": "3367124"
+      }
+    ],
+    "Nuview Union": [
+      {
+        "name": "Nuview Union",
+        "type": "Elementary School District",
+        "city": "Nuevo",
+        "cd": "3367157"
+      }
+    ],
+    "Palm Springs Unified": [
+      {
+        "name": "Palm Springs Unified",
+        "type": "Unified School District",
+        "city": "Palm Springs",
+        "cd": "3367173"
+      }
+    ],
+    "Palo Verde Unified": [
+      {
+        "name": "Palo Verde Unified",
+        "type": "Unified School District",
+        "city": "Blythe",
+        "cd": "3367181"
+      }
+    ],
+    "Perris Elementary": [
+      {
+        "name": "Perris Elementary",
+        "type": "Elementary School District",
+        "city": "Perris",
+        "cd": "3367199"
+      }
+    ],
+    "Perris Union High": [
+      {
+        "name": "Perris Union High",
+        "type": "High School District",
+        "city": "Perris",
+        "cd": "3367207"
+      }
+    ],
+    "Riverside Unified": [
+      {
+        "name": "Riverside Unified",
+        "type": "Unified School District",
+        "city": "Riverside",
+        "cd": "3367215"
+      }
+    ],
+    "Romoland Elementary": [
+      {
+        "name": "Romoland Elementary",
+        "type": "Elementary School District",
+        "city": "Homeland",
+        "cd": "3367231"
+      }
+    ],
+    "San Jacinto Unified": [
+      {
+        "name": "San Jacinto Unified",
+        "type": "Unified School District",
+        "city": "San Jacinto",
+        "cd": "3367249"
+      }
+    ],
+    "Coachella Valley Unified": [
+      {
+        "name": "Coachella Valley Unified",
+        "type": "Unified School District",
+        "city": "Thermal",
+        "cd": "3373676"
+      }
+    ],
+    "Lake Elsinore Unified": [
+      {
+        "name": "Lake Elsinore Unified",
+        "type": "Unified School District",
+        "city": "Lake Elsinore",
+        "cd": "3375176"
+      }
+    ],
+    "Temecula Valley Unified": [
+      {
+        "name": "Temecula Valley Unified",
+        "type": "Unified School District",
+        "city": "Temecula",
+        "cd": "3375192"
+      }
+    ],
+    "Murrieta Valley Unified": [
+      {
+        "name": "Murrieta Valley Unified",
+        "type": "Unified School District",
+        "city": "Murrieta",
+        "cd": "3375200"
+      }
+    ],
+    "Val Verde Unified": [
+      {
+        "name": "Val Verde Unified",
+        "type": "Unified School District",
+        "city": "Perris",
+        "cd": "3375242"
+      }
+    ],
+    "Arcohe Union Elementary": [
+      {
+        "name": "Arcohe Union Elementary",
+        "type": "Elementary School District",
+        "city": "Herald",
+        "cd": "3467280"
+      }
+    ],
+    "Elk Grove Unified": [
+      {
+        "name": "Elk Grove Unified",
+        "type": "Unified School District",
+        "city": "Elk Grove",
+        "cd": "3467314"
+      }
+    ],
+    "Elverta Joint Elementary": [
+      {
+        "name": "Elverta Joint Elementary",
+        "type": "Elementary School District",
+        "city": "Elverta",
+        "cd": "3467322"
+      }
+    ],
+    "Folsom-Cordova Unified": [
+      {
+        "name": "Folsom-Cordova Unified",
+        "type": "Unified School District",
+        "city": "Rancho Cordova",
+        "cd": "3467330"
+      }
+    ],
+    "Galt Joint Union Elementary": [
+      {
+        "name": "Galt Joint Union Elementary",
+        "type": "Elementary School District",
+        "city": "Galt",
+        "cd": "3467348"
+      }
+    ],
+    "Galt Joint Union High": [
+      {
+        "name": "Galt Joint Union High",
+        "type": "High School District",
+        "city": "Galt",
+        "cd": "3467355"
+      }
+    ],
+    "River Delta Joint Unified": [
+      {
+        "name": "River Delta Joint Unified",
+        "type": "Unified School District",
+        "city": "Rio Vista",
+        "cd": "3467413"
+      }
+    ],
+    "Robla Elementary": [
+      {
+        "name": "Robla Elementary",
+        "type": "Elementary School District",
+        "city": "Sacramento",
+        "cd": "3467421"
+      }
+    ],
+    "Sacramento City Unified": [
+      {
+        "name": "Sacramento City Unified",
+        "type": "Unified School District",
+        "city": "Sacramento",
+        "cd": "3467439"
+      }
+    ],
+    "San Juan Unified": [
+      {
+        "name": "San Juan Unified",
+        "type": "Unified School District",
+        "city": "Carmichael",
+        "cd": "3467447"
+      }
+    ],
+    "Center Joint Unified": [
+      {
+        "name": "Center Joint Unified",
+        "type": "Unified School District",
+        "city": "Antelope",
+        "cd": "3473973"
+      }
+    ],
+    "Natomas Unified": [
+      {
+        "name": "Natomas Unified",
+        "type": "Unified School District",
+        "city": "Sacramento",
+        "cd": "3475283"
+      }
+    ],
+    "Twin Rivers Unified": [
+      {
+        "name": "Twin Rivers Unified",
+        "type": "Unified School District",
+        "city": "McClellan",
+        "cd": "3476505"
+      }
+    ],
+    "Bitterwater-Tully Elementary": [
+      {
+        "name": "Bitterwater-Tully Elementary",
+        "type": "Elementary School District",
+        "city": "King City",
+        "cd": "3567454"
+      }
+    ],
+    "Cienega Union Elementary": [
+      {
+        "name": "Cienega Union Elementary",
+        "type": "Elementary School District",
+        "city": "Hollister",
+        "cd": "3567462"
+      }
+    ],
+    "Hollister": [
+      {
+        "name": "Hollister",
+        "type": "Elementary School District",
+        "city": "Hollister",
+        "cd": "3567470"
+      }
+    ],
+    "Jefferson Elementary": [
+      {
+        "name": "Jefferson Elementary",
+        "type": "Elementary School District",
+        "city": "Paicines",
+        "cd": "3567488"
+      },
+      {
+        "name": "Jefferson Elementary",
+        "type": "Elementary School District",
+        "city": "Tracy",
+        "cd": "3968544"
+      },
+      {
+        "name": "Jefferson Elementary",
+        "type": "Elementary School District",
+        "city": "Daly City",
+        "cd": "4168916"
+      }
+    ],
+    "North County Joint Union Elementary": [
+      {
+        "name": "North County Joint Union Elementary",
+        "type": "Elementary School District",
+        "city": "Hollister",
+        "cd": "3567504"
+      }
+    ],
+    "Panoche Elementary": [
+      {
+        "name": "Panoche Elementary",
+        "type": "Elementary School District",
+        "city": "Paicines",
+        "cd": "3567520"
+      }
+    ],
+    "San Benito High": [
+      {
+        "name": "San Benito High",
+        "type": "High School District",
+        "city": "Hollister",
+        "cd": "3567538"
+      }
+    ],
+    "Southside Elementary": [
+      {
+        "name": "Southside Elementary",
+        "type": "Elementary School District",
+        "city": "Hollister",
+        "cd": "3567553"
+      }
+    ],
+    "Tres Pinos Union Elementary": [
+      {
+        "name": "Tres Pinos Union Elementary",
+        "type": "Elementary School District",
+        "city": "Tres Pinos",
+        "cd": "3567561"
+      }
+    ],
+    "Willow Grove Union Elementary": [
+      {
+        "name": "Willow Grove Union Elementary",
+        "type": "Elementary School District",
+        "city": "Paicines",
+        "cd": "3567579"
+      }
+    ],
+    "Aromas - San Juan Unified": [
+      {
+        "name": "Aromas - San Juan Unified",
+        "type": "Unified School District",
+        "city": "San Juan Bautista",
+        "cd": "3575259"
+      }
+    ],
+    "Adelanto Elementary": [
+      {
+        "name": "Adelanto Elementary",
+        "type": "Elementary School District",
+        "city": "Adelanto",
+        "cd": "3667587"
+      }
+    ],
+    "Alta Loma Elementary": [
+      {
+        "name": "Alta Loma Elementary",
+        "type": "Elementary School District",
+        "city": "Alta Loma",
+        "cd": "3667595"
+      }
+    ],
+    "Barstow Unified": [
+      {
+        "name": "Barstow Unified",
+        "type": "Unified School District",
+        "city": "Barstow",
+        "cd": "3667611"
+      }
+    ],
+    "Bear Valley Unified": [
+      {
+        "name": "Bear Valley Unified",
+        "type": "Unified School District",
+        "city": "Big Bear Lake",
+        "cd": "3667637"
+      }
+    ],
+    "Central Elementary": [
+      {
+        "name": "Central Elementary",
+        "type": "Elementary School District",
+        "city": "Rancho Cucamonga",
+        "cd": "3667645"
+      }
+    ],
+    "Chaffey Joint Union High": [
+      {
+        "name": "Chaffey Joint Union High",
+        "type": "High School District",
+        "city": "Ontario",
+        "cd": "3667652"
+      }
+    ],
+    "Chino Valley Unified": [
+      {
+        "name": "Chino Valley Unified",
+        "type": "Unified School District",
+        "city": "Chino",
+        "cd": "3667678"
+      }
+    ],
+    "Colton Joint Unified": [
+      {
+        "name": "Colton Joint Unified",
+        "type": "Unified School District",
+        "city": "Colton",
+        "cd": "3667686"
+      }
+    ],
+    "Cucamonga Elementary": [
+      {
+        "name": "Cucamonga Elementary",
+        "type": "Elementary School District",
+        "city": "Rancho Cucamonga",
+        "cd": "3667694"
+      }
+    ],
+    "Etiwanda Elementary": [
+      {
+        "name": "Etiwanda Elementary",
+        "type": "Elementary School District",
+        "city": "Etiwanda",
+        "cd": "3667702"
+      }
+    ],
+    "Fontana Unified": [
+      {
+        "name": "Fontana Unified",
+        "type": "Unified School District",
+        "city": "Fontana",
+        "cd": "3667710"
+      }
+    ],
+    "Helendale Elementary": [
+      {
+        "name": "Helendale Elementary",
+        "type": "Elementary School District",
+        "city": "Helendale",
+        "cd": "3667736"
+      }
+    ],
+    "Morongo Unified": [
+      {
+        "name": "Morongo Unified",
+        "type": "Unified School District",
+        "city": "Twentynine Palms",
+        "cd": "3667777"
+      }
+    ],
+    "Mt. Baldy Joint Elementary": [
+      {
+        "name": "Mt. Baldy Joint Elementary",
+        "type": "Elementary School District",
+        "city": "Mt. Baldy",
+        "cd": "3667793"
+      }
+    ],
+    "Needles Unified": [
+      {
+        "name": "Needles Unified",
+        "type": "Unified School District",
+        "city": "Needles",
+        "cd": "3667801"
+      }
+    ],
+    "Ontario-Montclair": [
+      {
+        "name": "Ontario-Montclair",
+        "type": "Elementary School District",
+        "city": "Ontario",
+        "cd": "3667819"
+      }
+    ],
+    "Oro Grande": [
+      {
+        "name": "Oro Grande",
+        "type": "Elementary School District",
+        "city": "Oro Grande",
+        "cd": "3667827"
+      }
+    ],
+    "Redlands Unified": [
+      {
+        "name": "Redlands Unified",
+        "type": "Unified School District",
+        "city": "Redlands",
+        "cd": "3667843"
+      }
+    ],
+    "Rialto Unified": [
+      {
+        "name": "Rialto Unified",
+        "type": "Unified School District",
+        "city": "Rialto",
+        "cd": "3667850"
+      }
+    ],
+    "Rim of the World Unified": [
+      {
+        "name": "Rim of the World Unified",
+        "type": "Unified School District",
+        "city": "Crestline",
+        "cd": "3667868"
+      }
+    ],
+    "San Bernardino City Unified": [
+      {
+        "name": "San Bernardino City Unified",
+        "type": "Unified School District",
+        "city": "San Bernardino",
+        "cd": "3667876"
+      }
+    ],
+    "Trona Joint Unified": [
+      {
+        "name": "Trona Joint Unified",
+        "type": "Unified School District",
+        "city": "Trona",
+        "cd": "3667892"
+      }
+    ],
+    "Victor Elementary": [
+      {
+        "name": "Victor Elementary",
+        "type": "Elementary School District",
+        "city": "Victorville",
+        "cd": "3667918"
+      }
+    ],
+    "Victor Valley Union High": [
+      {
+        "name": "Victor Valley Union High",
+        "type": "High School District",
+        "city": "Victorville",
+        "cd": "3667934"
+      }
+    ],
+    "Yucaipa-Calimesa Joint Unified": [
+      {
+        "name": "Yucaipa-Calimesa Joint Unified",
+        "type": "Unified School District",
+        "city": "Yucaipa",
+        "cd": "3667959"
+      }
+    ],
+    "Baker Valley Unified": [
+      {
+        "name": "Baker Valley Unified",
+        "type": "Unified School District",
+        "city": "Baker",
+        "cd": "3673858"
+      }
+    ],
+    "Silver Valley Unified": [
+      {
+        "name": "Silver Valley Unified",
+        "type": "Unified School District",
+        "city": "Yermo",
+        "cd": "3673890"
+      }
+    ],
+    "Snowline Joint Unified": [
+      {
+        "name": "Snowline Joint Unified",
+        "type": "Unified School District",
+        "city": "Phelan",
+        "cd": "3673957"
+      }
+    ],
+    "Hesperia Unified": [
+      {
+        "name": "Hesperia Unified",
+        "type": "Unified School District",
+        "city": "Hesperia",
+        "cd": "3675044"
+      }
+    ],
+    "Lucerne Valley Unified": [
+      {
+        "name": "Lucerne Valley Unified",
+        "type": "Unified School District",
+        "city": "Lucerne Valley",
+        "cd": "3675051"
+      }
+    ],
+    "Upland Unified": [
+      {
+        "name": "Upland Unified",
+        "type": "Unified School District",
+        "city": "Upland",
+        "cd": "3675069"
+      }
+    ],
+    "Apple Valley Unified": [
+      {
+        "name": "Apple Valley Unified",
+        "type": "Unified School District",
+        "city": "Apple Valley",
+        "cd": "3675077"
+      }
+    ],
+    "Alpine Union Elementary": [
+      {
+        "name": "Alpine Union Elementary",
+        "type": "Elementary School District",
+        "city": "Alpine",
+        "cd": "3767967"
+      }
+    ],
+    "Borrego Springs Unified": [
+      {
+        "name": "Borrego Springs Unified",
+        "type": "Unified School District",
+        "city": "Borrego Springs",
+        "cd": "3767983"
+      }
+    ],
+    "Cajon Valley Union": [
+      {
+        "name": "Cajon Valley Union",
+        "type": "Elementary School District",
+        "city": "El Cajon",
+        "cd": "3767991"
+      }
+    ],
+    "Cardiff Elementary": [
+      {
+        "name": "Cardiff Elementary",
+        "type": "Elementary School District",
+        "city": "Cardiff-by-the-Sea",
+        "cd": "3768007"
+      }
+    ],
+    "Chula Vista Elementary": [
+      {
+        "name": "Chula Vista Elementary",
+        "type": "Elementary School District",
+        "city": "Chula Vista",
+        "cd": "3768023"
+      }
+    ],
+    "Coronado Unified": [
+      {
+        "name": "Coronado Unified",
+        "type": "Unified School District",
+        "city": "Coronado",
+        "cd": "3768031"
+      }
+    ],
+    "Dehesa Elementary": [
+      {
+        "name": "Dehesa Elementary",
+        "type": "Elementary School District",
+        "city": "El Cajon",
+        "cd": "3768049"
+      }
+    ],
+    "Del Mar Union Elementary": [
+      {
+        "name": "Del Mar Union Elementary",
+        "type": "Elementary School District",
+        "city": "San Diego",
+        "cd": "3768056"
+      }
+    ],
+    "Encinitas Union Elementary": [
+      {
+        "name": "Encinitas Union Elementary",
+        "type": "Elementary School District",
+        "city": "Encinitas",
+        "cd": "3768080"
+      }
+    ],
+    "Escondido Union": [
+      {
+        "name": "Escondido Union",
+        "type": "Elementary School District",
+        "city": "Escondido",
+        "cd": "3768098"
+      }
+    ],
+    "Escondido Union High": [
+      {
+        "name": "Escondido Union High",
+        "type": "High School District",
+        "city": "Escondido",
+        "cd": "3768106"
+      }
+    ],
+    "Fallbrook Union Elementary": [
+      {
+        "name": "Fallbrook Union Elementary",
+        "type": "Elementary School District",
+        "city": "Fallbrook",
+        "cd": "3768114"
+      }
+    ],
+    "Fallbrook Union High": [
+      {
+        "name": "Fallbrook Union High",
+        "type": "High School District",
+        "city": "Fallbrook",
+        "cd": "3768122"
+      }
+    ],
+    "Grossmont Union High": [
+      {
+        "name": "Grossmont Union High",
+        "type": "High School District",
+        "city": "El Cajon",
+        "cd": "3768130"
+      }
+    ],
+    "Jamul-Dulzura Union Elementary": [
+      {
+        "name": "Jamul-Dulzura Union Elementary",
+        "type": "Elementary School District",
+        "city": "Jamul",
+        "cd": "3768155"
+      }
+    ],
+    "Julian Union Elementary": [
+      {
+        "name": "Julian Union Elementary",
+        "type": "Elementary School District",
+        "city": "Julian",
+        "cd": "3768163"
+      }
+    ],
+    "Julian Union High": [
+      {
+        "name": "Julian Union High",
+        "type": "High School District",
+        "city": "Julian",
+        "cd": "3768171"
+      }
+    ],
+    "La Mesa-Spring Valley": [
+      {
+        "name": "La Mesa-Spring Valley",
+        "type": "Elementary School District",
+        "city": "La Mesa",
+        "cd": "3768197"
+      }
+    ],
+    "Lemon Grove": [
+      {
+        "name": "Lemon Grove",
+        "type": "Elementary School District",
+        "city": "Lemon Grove",
+        "cd": "3768205"
+      }
+    ],
+    "Mountain Empire Unified": [
+      {
+        "name": "Mountain Empire Unified",
+        "type": "Unified School District",
+        "city": "Pine Valley",
+        "cd": "3768213"
+      }
+    ],
+    "National Elementary": [
+      {
+        "name": "National Elementary",
+        "type": "Elementary School District",
+        "city": "National City",
+        "cd": "3768221"
+      }
+    ],
+    "Poway Unified": [
+      {
+        "name": "Poway Unified",
+        "type": "Unified School District",
+        "city": "San Diego",
+        "cd": "3768296"
+      }
+    ],
+    "Ramona City Unified": [
+      {
+        "name": "Ramona City Unified",
+        "type": "Unified School District",
+        "city": "Ramona",
+        "cd": "3768304"
+      }
+    ],
+    "Rancho Santa Fe Elementary": [
+      {
+        "name": "Rancho Santa Fe Elementary",
+        "type": "Elementary School District",
+        "city": "Rancho Santa Fe",
+        "cd": "3768312"
+      }
+    ],
+    "San Diego Unified": [
+      {
+        "name": "San Diego Unified",
+        "type": "Unified School District",
+        "city": "San Diego",
+        "cd": "3768338"
+      }
+    ],
+    "San Dieguito Union High": [
+      {
+        "name": "San Dieguito Union High",
+        "type": "High School District",
+        "city": "Encinitas",
+        "cd": "3768346"
+      }
+    ],
+    "San Pasqual Union Elementary": [
+      {
+        "name": "San Pasqual Union Elementary",
+        "type": "Elementary School District",
+        "city": "Escondido",
+        "cd": "3768353"
+      }
+    ],
+    "Santee": [
+      {
+        "name": "Santee",
+        "type": "Elementary School District",
+        "city": "Santee",
+        "cd": "3768361"
+      }
+    ],
+    "San Ysidro Elementary": [
+      {
+        "name": "San Ysidro Elementary",
+        "type": "Elementary School District",
+        "city": "San Ysidro",
+        "cd": "3768379"
+      }
+    ],
+    "Solana Beach Elementary": [
+      {
+        "name": "Solana Beach Elementary",
+        "type": "Elementary School District",
+        "city": "Solana Beach",
+        "cd": "3768387"
+      }
+    ],
+    "South Bay Union": [
+      {
+        "name": "South Bay Union",
+        "type": "Elementary School District",
+        "city": "Imperial Beach",
+        "cd": "3768395"
+      }
+    ],
+    "Spencer Valley Elementary": [
+      {
+        "name": "Spencer Valley Elementary",
+        "type": "Elementary School District",
+        "city": "Santa Ysabel",
+        "cd": "3768403"
+      }
+    ],
+    "Sweetwater Union High": [
+      {
+        "name": "Sweetwater Union High",
+        "type": "High School District",
+        "city": "Chula Vista",
+        "cd": "3768411"
+      }
+    ],
+    "Vallecitos Elementary": [
+      {
+        "name": "Vallecitos Elementary",
+        "type": "Elementary School District",
+        "city": "Rainbow",
+        "cd": "3768437"
+      }
+    ],
+    "Vista Unified": [
+      {
+        "name": "Vista Unified",
+        "type": "Unified School District",
+        "city": "Vista",
+        "cd": "3768452"
+      }
+    ],
+    "Carlsbad Unified": [
+      {
+        "name": "Carlsbad Unified",
+        "type": "Unified School District",
+        "city": "Carlsbad",
+        "cd": "3773551"
+      }
+    ],
+    "Oceanside Unified": [
+      {
+        "name": "Oceanside Unified",
+        "type": "Unified School District",
+        "city": "Oceanside",
+        "cd": "3773569"
+      }
+    ],
+    "San Marcos Unified": [
+      {
+        "name": "San Marcos Unified",
+        "type": "Unified School District",
+        "city": "San Marcos",
+        "cd": "3773791"
+      }
+    ],
+    "Warner Unified": [
+      {
+        "name": "Warner Unified",
+        "type": "Unified School District",
+        "city": "Warner Springs",
+        "cd": "3775416"
+      }
+    ],
+    "Valley Center-Pauma Unified": [
+      {
+        "name": "Valley Center-Pauma Unified",
+        "type": "Unified School District",
+        "city": "Valley Center",
+        "cd": "3775614"
+      }
+    ],
+    "Bonsall Unified": [
+      {
+        "name": "Bonsall Unified",
+        "type": "Unified School District",
+        "city": "Bonsall",
+        "cd": "3776851"
+      }
+    ],
+    "San Francisco Unified": [
+      {
+        "name": "San Francisco Unified",
+        "type": "Unified School District",
+        "city": "San Francisco",
+        "cd": "3868478"
+      }
+    ],
+    "Escalon Unified": [
+      {
+        "name": "Escalon Unified",
+        "type": "Unified School District",
+        "city": "Escalon",
+        "cd": "3968502"
+      }
+    ],
+    "Lincoln Unified": [
+      {
+        "name": "Lincoln Unified",
+        "type": "Unified School District",
+        "city": "Stockton",
+        "cd": "3968569"
+      }
+    ],
+    "Linden Unified": [
+      {
+        "name": "Linden Unified",
+        "type": "Unified School District",
+        "city": "Linden",
+        "cd": "3968577"
+      }
+    ],
+    "Lodi Unified": [
+      {
+        "name": "Lodi Unified",
+        "type": "Unified School District",
+        "city": "Lodi",
+        "cd": "3968585"
+      }
+    ],
+    "Manteca Unified": [
+      {
+        "name": "Manteca Unified",
+        "type": "Unified School District",
+        "city": "Manteca",
+        "cd": "3968593"
+      }
+    ],
+    "New Hope Elementary": [
+      {
+        "name": "New Hope Elementary",
+        "type": "Elementary School District",
+        "city": "Thornton",
+        "cd": "3968619"
+      }
+    ],
+    "New Jerusalem Elementary": [
+      {
+        "name": "New Jerusalem Elementary",
+        "type": "Elementary School District",
+        "city": "Tracy",
+        "cd": "3968627"
+      }
+    ],
+    "Oak View Union Elementary": [
+      {
+        "name": "Oak View Union Elementary",
+        "type": "Elementary School District",
+        "city": "Acampo",
+        "cd": "3968635"
+      }
+    ],
+    "Ripon Unified": [
+      {
+        "name": "Ripon Unified",
+        "type": "Unified School District",
+        "city": "Ripon",
+        "cd": "3968650"
+      }
+    ],
+    "Stockton Unified": [
+      {
+        "name": "Stockton Unified",
+        "type": "Unified School District",
+        "city": "Stockton",
+        "cd": "3968676"
+      }
+    ],
+    "Tracy Joint Unified": [
+      {
+        "name": "Tracy Joint Unified",
+        "type": "Unified School District",
+        "city": "Tracy",
+        "cd": "3975499"
+      }
+    ],
+    "Lammersville Joint Unified": [
+      {
+        "name": "Lammersville Joint Unified",
+        "type": "Unified School District",
+        "city": "Mountain House",
+        "cd": "3976760"
+      }
+    ],
+    "Banta Unified": [
+      {
+        "name": "Banta Unified",
+        "type": "Unified School District",
+        "city": "Tracy",
+        "cd": "3977388"
+      }
+    ],
+    "Atascadero Unified": [
+      {
+        "name": "Atascadero Unified",
+        "type": "Unified School District",
+        "city": "Atascadero",
+        "cd": "4068700"
+      }
+    ],
+    "Cayucos Elementary": [
+      {
+        "name": "Cayucos Elementary",
+        "type": "Elementary School District",
+        "city": "Cayucos",
+        "cd": "4068726"
+      }
+    ],
+    "Lucia Mar Unified": [
+      {
+        "name": "Lucia Mar Unified",
+        "type": "Unified School District",
+        "city": "Arroyo Grande",
+        "cd": "4068759"
+      }
+    ],
+    "Pleasant Valley Joint Union Elementary": [
+      {
+        "name": "Pleasant Valley Joint Union Elementary",
+        "type": "Elementary School District",
+        "city": "San Miguel",
+        "cd": "4068791"
+      }
+    ],
+    "San Luis Coastal Unified": [
+      {
+        "name": "San Luis Coastal Unified",
+        "type": "Unified School District",
+        "city": "San Luis Obispo",
+        "cd": "4068809"
+      }
+    ],
+    "San Miguel Joint Union": [
+      {
+        "name": "San Miguel Joint Union",
+        "type": "Elementary School District",
+        "city": "San Miguel",
+        "cd": "4068825"
+      }
+    ],
+    "Shandon Joint Unified": [
+      {
+        "name": "Shandon Joint Unified",
+        "type": "Unified School District",
+        "city": "Shandon",
+        "cd": "4068833"
+      }
+    ],
+    "Templeton Unified": [
+      {
+        "name": "Templeton Unified",
+        "type": "Unified School District",
+        "city": "Templeton",
+        "cd": "4068841"
+      }
+    ],
+    "Paso Robles Joint Unified": [
+      {
+        "name": "Paso Robles Joint Unified",
+        "type": "Unified School District",
+        "city": "Paso Robles",
+        "cd": "4075457"
+      }
+    ],
+    "Coast Unified": [
+      {
+        "name": "Coast Unified",
+        "type": "Unified School District",
+        "city": "Cambria",
+        "cd": "4075465"
+      }
+    ],
+    "Bayshore Elementary": [
+      {
+        "name": "Bayshore Elementary",
+        "type": "Elementary School District",
+        "city": "Daly City",
+        "cd": "4168858"
+      }
+    ],
+    "Belmont-Redwood Shores Elementary": [
+      {
+        "name": "Belmont-Redwood Shores Elementary",
+        "type": "Elementary School District",
+        "city": "Belmont",
+        "cd": "4168866"
+      }
+    ],
+    "Brisbane Elementary": [
+      {
+        "name": "Brisbane Elementary",
+        "type": "Elementary School District",
+        "city": "Brisbane",
+        "cd": "4168874"
+      }
+    ],
+    "Burlingame Elementary": [
+      {
+        "name": "Burlingame Elementary",
+        "type": "Elementary School District",
+        "city": "Burlingame",
+        "cd": "4168882"
+      }
+    ],
+    "Cabrillo Unified": [
+      {
+        "name": "Cabrillo Unified",
+        "type": "Unified School District",
+        "city": "Half Moon Bay",
+        "cd": "4168890"
+      }
+    ],
+    "Hillsborough City Elementary": [
+      {
+        "name": "Hillsborough City Elementary",
+        "type": "Elementary School District",
+        "city": "Hillsborough",
+        "cd": "4168908"
+      }
+    ],
+    "Jefferson Union High": [
+      {
+        "name": "Jefferson Union High",
+        "type": "High School District",
+        "city": "Daly City",
+        "cd": "4168924"
+      }
+    ],
+    "Pacifica": [
+      {
+        "name": "Pacifica",
+        "type": "Elementary School District",
+        "city": "Pacifica",
+        "cd": "4168932"
+      }
+    ],
+    "La Honda-Pescadero Unified": [
+      {
+        "name": "La Honda-Pescadero Unified",
+        "type": "Unified School District",
+        "city": "Pescadero",
+        "cd": "4168940"
+      }
+    ],
+    "Las Lomitas Elementary": [
+      {
+        "name": "Las Lomitas Elementary",
+        "type": "Elementary School District",
+        "city": "Menlo Park",
+        "cd": "4168957"
+      }
+    ],
+    "Menlo Park City Elementary": [
+      {
+        "name": "Menlo Park City Elementary",
+        "type": "Elementary School District",
+        "city": "Atherton",
+        "cd": "4168965"
+      }
+    ],
+    "Millbrae Elementary": [
+      {
+        "name": "Millbrae Elementary",
+        "type": "Elementary School District",
+        "city": "Millbrae",
+        "cd": "4168973"
+      }
+    ],
+    "Portola Valley Elementary": [
+      {
+        "name": "Portola Valley Elementary",
+        "type": "Elementary School District",
+        "city": "Portola Valley",
+        "cd": "4168981"
+      }
+    ],
+    "Ravenswood City Elementary": [
+      {
+        "name": "Ravenswood City Elementary",
+        "type": "Elementary School District",
+        "city": "East Palo Alto",
+        "cd": "4168999"
+      }
+    ],
+    "Redwood City Elementary": [
+      {
+        "name": "Redwood City Elementary",
+        "type": "Elementary School District",
+        "city": "Redwood City",
+        "cd": "4169005"
+      }
+    ],
+    "San Bruno Park Elementary": [
+      {
+        "name": "San Bruno Park Elementary",
+        "type": "Elementary School District",
+        "city": "San Bruno",
+        "cd": "4169013"
+      }
+    ],
+    "San Carlos Elementary": [
+      {
+        "name": "San Carlos Elementary",
+        "type": "Elementary School District",
+        "city": "San Carlos",
+        "cd": "4169021"
+      }
+    ],
+    "San Mateo-Foster City": [
+      {
+        "name": "San Mateo-Foster City",
+        "type": "Elementary School District",
+        "city": "Foster City",
+        "cd": "4169039"
+      }
+    ],
+    "San Mateo Union High": [
+      {
+        "name": "San Mateo Union High",
+        "type": "High School District",
+        "city": "San Mateo",
+        "cd": "4169047"
+      }
+    ],
+    "Sequoia Union High": [
+      {
+        "name": "Sequoia Union High",
+        "type": "High School District",
+        "city": "Redwood City",
+        "cd": "4169062"
+      }
+    ],
+    "South San Francisco Unified": [
+      {
+        "name": "South San Francisco Unified",
+        "type": "Unified School District",
+        "city": "South San Francisco",
+        "cd": "4169070"
+      }
+    ],
+    "Woodside Elementary": [
+      {
+        "name": "Woodside Elementary",
+        "type": "Elementary School District",
+        "city": "Woodside",
+        "cd": "4169088"
+      }
+    ],
+    "Ballard Elementary": [
+      {
+        "name": "Ballard Elementary",
+        "type": "Elementary School District",
+        "city": "Solvang",
+        "cd": "4269104"
+      }
+    ],
+    "Blochman Union Elementary": [
+      {
+        "name": "Blochman Union Elementary",
+        "type": "Elementary School District",
+        "city": "Santa Maria",
+        "cd": "4269112"
+      }
+    ],
+    "Santa Maria-Bonita": [
+      {
+        "name": "Santa Maria-Bonita",
+        "type": "Elementary School District",
+        "city": "Santa Maria",
+        "cd": "4269120"
+      }
+    ],
+    "Buellton Union Elementary": [
+      {
+        "name": "Buellton Union Elementary",
+        "type": "Elementary School District",
+        "city": "Buellton",
+        "cd": "4269138"
+      }
+    ],
+    "Carpinteria Unified": [
+      {
+        "name": "Carpinteria Unified",
+        "type": "Unified School District",
+        "city": "Carpinteria",
+        "cd": "4269146"
+      }
+    ],
+    "Cold Spring Elementary": [
+      {
+        "name": "Cold Spring Elementary",
+        "type": "Elementary School District",
+        "city": "Santa Barbara",
+        "cd": "4269161"
+      }
+    ],
+    "College Elementary": [
+      {
+        "name": "College Elementary",
+        "type": "Elementary School District",
+        "city": "Santa Ynez",
+        "cd": "4269179"
+      }
+    ],
+    "Goleta Union Elementary": [
+      {
+        "name": "Goleta Union Elementary",
+        "type": "Elementary School District",
+        "city": "Goleta",
+        "cd": "4269195"
+      }
+    ],
+    "Guadalupe Union Elementary": [
+      {
+        "name": "Guadalupe Union Elementary",
+        "type": "Elementary School District",
+        "city": "Guadalupe",
+        "cd": "4269203"
+      }
+    ],
+    "Hope Elementary": [
+      {
+        "name": "Hope Elementary",
+        "type": "Elementary School District",
+        "city": "Santa Barbara",
+        "cd": "4269211"
+      },
+      {
+        "name": "Hope Elementary",
+        "type": "Elementary School District",
+        "city": "Porterville",
+        "cd": "5471944"
+      }
+    ],
+    "Lompoc Unified": [
+      {
+        "name": "Lompoc Unified",
+        "type": "Unified School District",
+        "city": "Lompoc",
+        "cd": "4269229"
+      }
+    ],
+    "Los Olivos Elementary": [
+      {
+        "name": "Los Olivos Elementary",
+        "type": "Elementary School District",
+        "city": "Los Olivos",
+        "cd": "4269245"
+      }
+    ],
+    "Montecito Union Elementary": [
+      {
+        "name": "Montecito Union Elementary",
+        "type": "Elementary School District",
+        "city": "Santa Barbara",
+        "cd": "4269252"
+      }
+    ],
+    "Orcutt Union Elementary": [
+      {
+        "name": "Orcutt Union Elementary",
+        "type": "Elementary School District",
+        "city": "Orcutt",
+        "cd": "4269260"
+      }
+    ],
+    "Santa Maria Joint Union High": [
+      {
+        "name": "Santa Maria Joint Union High",
+        "type": "High School District",
+        "city": "Santa Maria",
+        "cd": "4269310"
+      }
+    ],
+    "Santa Ynez Valley Union High": [
+      {
+        "name": "Santa Ynez Valley Union High",
+        "type": "High School District",
+        "city": "Solvang",
+        "cd": "4269328"
+      }
+    ],
+    "Solvang Elementary": [
+      {
+        "name": "Solvang Elementary",
+        "type": "Elementary School District",
+        "city": "Solvang",
+        "cd": "4269336"
+      }
+    ],
+    "Vista del Mar Union": [
+      {
+        "name": "Vista del Mar Union",
+        "type": "Elementary School District",
+        "city": "Gaviota",
+        "cd": "4269344"
+      }
+    ],
+    "Cuyama Joint Unified": [
+      {
+        "name": "Cuyama Joint Unified",
+        "type": "Unified School District",
+        "city": "Cuyama",
+        "cd": "4275010"
+      }
+    ],
+    "Santa Barbara Unified": [
+      {
+        "name": "Santa Barbara Unified",
+        "type": "Unified School District",
+        "city": "Santa Barbara",
+        "cd": "4276786"
+      }
+    ],
+    "Alum Rock Union Elementary": [
+      {
+        "name": "Alum Rock Union Elementary",
+        "type": "Elementary School District",
+        "city": "San Jose",
+        "cd": "4369369"
+      }
+    ],
+    "Berryessa Union Elementary": [
+      {
+        "name": "Berryessa Union Elementary",
+        "type": "Elementary School District",
+        "city": "San Jose",
+        "cd": "4369377"
+      }
+    ],
+    "Cambrian": [
+      {
+        "name": "Cambrian",
+        "type": "Elementary School District",
+        "city": "San Jose",
+        "cd": "4369385"
+      }
+    ],
+    "Campbell Union": [
+      {
+        "name": "Campbell Union",
+        "type": "Elementary School District",
+        "city": "Campbell",
+        "cd": "4369393"
+      }
+    ],
+    "Campbell Union High": [
+      {
+        "name": "Campbell Union High",
+        "type": "High School District",
+        "city": "San Jose",
+        "cd": "4369401"
+      }
+    ],
+    "Cupertino Union": [
+      {
+        "name": "Cupertino Union",
+        "type": "Elementary School District",
+        "city": "Sunnyvale",
+        "cd": "4369419"
+      }
+    ],
+    "East Side Union High": [
+      {
+        "name": "East Side Union High",
+        "type": "High School District",
+        "city": "San Jose",
+        "cd": "4369427"
+      }
+    ],
+    "Evergreen Elementary": [
+      {
+        "name": "Evergreen Elementary",
+        "type": "Elementary School District",
+        "city": "San Jose",
+        "cd": "4369435"
+      }
+    ],
+    "Franklin-McKinley Elementary": [
+      {
+        "name": "Franklin-McKinley Elementary",
+        "type": "Elementary School District",
+        "city": "San Jose",
+        "cd": "4369450"
+      }
+    ],
+    "Fremont Union High": [
+      {
+        "name": "Fremont Union High",
+        "type": "High School District",
+        "city": "Sunnyvale",
+        "cd": "4369468"
+      }
+    ],
+    "Gilroy Unified": [
+      {
+        "name": "Gilroy Unified",
+        "type": "Unified School District",
+        "city": "Gilroy",
+        "cd": "4369484"
+      }
+    ],
+    "Lakeside Joint": [
+      {
+        "name": "Lakeside Joint",
+        "type": "Elementary School District",
+        "city": "Los Gatos",
+        "cd": "4369492"
+      }
+    ],
+    "Loma Prieta Joint Union Elementary": [
+      {
+        "name": "Loma Prieta Joint Union Elementary",
+        "type": "Elementary School District",
+        "city": "Los Gatos",
+        "cd": "4369500"
+      }
+    ],
+    "Los Altos Elementary": [
+      {
+        "name": "Los Altos Elementary",
+        "type": "Elementary School District",
+        "city": "Los Altos",
+        "cd": "4369518"
+      }
+    ],
+    "Los Gatos Union Elementary": [
+      {
+        "name": "Los Gatos Union Elementary",
+        "type": "Elementary School District",
+        "city": "Los Gatos",
+        "cd": "4369526"
+      }
+    ],
+    "Los Gatos-Saratoga Union High": [
+      {
+        "name": "Los Gatos-Saratoga Union High",
+        "type": "High School District",
+        "city": "Los Gatos",
+        "cd": "4369534"
+      }
+    ],
+    "Luther Burbank": [
+      {
+        "name": "Luther Burbank",
+        "type": "Elementary School District",
+        "city": "San Jose",
+        "cd": "4369542"
+      }
+    ],
+    "Moreland": [
+      {
+        "name": "Moreland",
+        "type": "Elementary School District",
+        "city": "San Jose",
+        "cd": "4369575"
+      }
+    ],
+    "Morgan Hill Unified": [
+      {
+        "name": "Morgan Hill Unified",
+        "type": "Unified School District",
+        "city": "Morgan Hill",
+        "cd": "4369583"
+      }
+    ],
+    "Mountain View Whisman": [
+      {
+        "name": "Mountain View Whisman",
+        "type": "Elementary School District",
+        "city": "Mountain View",
+        "cd": "4369591"
+      }
+    ],
+    "Mountain View-Los Altos Union High": [
+      {
+        "name": "Mountain View-Los Altos Union High",
+        "type": "High School District",
+        "city": "Mountain View",
+        "cd": "4369609"
+      }
+    ],
+    "Mount Pleasant Elementary": [
+      {
+        "name": "Mount Pleasant Elementary",
+        "type": "Elementary School District",
+        "city": "San Jose",
+        "cd": "4369617"
+      }
+    ],
+    "Oak Grove Elementary": [
+      {
+        "name": "Oak Grove Elementary",
+        "type": "Elementary School District",
+        "city": "San Jose",
+        "cd": "4369625"
+      }
+    ],
+    "Orchard Elementary": [
+      {
+        "name": "Orchard Elementary",
+        "type": "Elementary School District",
+        "city": "San Jose",
+        "cd": "4369633"
+      }
+    ],
+    "Palo Alto Unified": [
+      {
+        "name": "Palo Alto Unified",
+        "type": "Unified School District",
+        "city": "Palo Alto",
+        "cd": "4369641"
+      }
+    ],
+    "San Jose Unified": [
+      {
+        "name": "San Jose Unified",
+        "type": "Unified School District",
+        "city": "San Jose",
+        "cd": "4369666"
+      }
+    ],
+    "Santa Clara Unified": [
+      {
+        "name": "Santa Clara Unified",
+        "type": "Unified School District",
+        "city": "Santa Clara",
+        "cd": "4369674"
+      }
+    ],
+    "Saratoga Union Elementary": [
+      {
+        "name": "Saratoga Union Elementary",
+        "type": "Elementary School District",
+        "city": "Saratoga",
+        "cd": "4369682"
+      }
+    ],
+    "Sunnyvale": [
+      {
+        "name": "Sunnyvale",
+        "type": "Elementary School District",
+        "city": "Sunnyvale",
+        "cd": "4369690"
+      }
+    ],
+    "Union Elementary": [
+      {
+        "name": "Union Elementary",
+        "type": "Elementary School District",
+        "city": "San Jose",
+        "cd": "4369708"
+      }
+    ],
+    "Milpitas Unified": [
+      {
+        "name": "Milpitas Unified",
+        "type": "Unified School District",
+        "city": "Milpitas",
+        "cd": "4373387"
+      }
+    ],
+    "Bonny Doon Union Elementary": [
+      {
+        "name": "Bonny Doon Union Elementary",
+        "type": "Elementary School District",
+        "city": "Santa Cruz",
+        "cd": "4469732"
+      }
+    ],
+    "Happy Valley Elementary": [
+      {
+        "name": "Happy Valley Elementary",
+        "type": "Elementary School District",
+        "city": "Santa Cruz",
+        "cd": "4469757"
+      }
+    ],
+    "Live Oak Elementary": [
+      {
+        "name": "Live Oak Elementary",
+        "type": "Elementary School District",
+        "city": "Santa Cruz",
+        "cd": "4469765"
+      }
+    ],
+    "Mountain Elementary": [
+      {
+        "name": "Mountain Elementary",
+        "type": "Elementary School District",
+        "city": "Soquel",
+        "cd": "4469773"
+      }
+    ],
+    "Pacific Elementary": [
+      {
+        "name": "Pacific Elementary",
+        "type": "Elementary School District",
+        "city": "Davenport",
+        "cd": "4469781"
+      }
+    ],
+    "Pajaro Valley Unified": [
+      {
+        "name": "Pajaro Valley Unified",
+        "type": "Unified School District",
+        "city": "Watsonville",
+        "cd": "4469799"
+      }
+    ],
+    "San Lorenzo Valley Unified": [
+      {
+        "name": "San Lorenzo Valley Unified",
+        "type": "Unified School District",
+        "city": "Ben Lomond",
+        "cd": "4469807"
+      }
+    ],
+    "Santa Cruz City Elementary": [
+      {
+        "name": "Santa Cruz City Elementary",
+        "type": "Elementary School District",
+        "city": "Santa Cruz",
+        "cd": "4469815"
+      }
+    ],
+    "Santa Cruz City High": [
+      {
+        "name": "Santa Cruz City High",
+        "type": "High School District",
+        "city": "Santa Cruz",
+        "cd": "4469823"
+      }
+    ],
+    "Soquel Union Elementary": [
+      {
+        "name": "Soquel Union Elementary",
+        "type": "Elementary School District",
+        "city": "Capitola",
+        "cd": "4469849"
+      }
+    ],
+    "Scotts Valley Unified": [
+      {
+        "name": "Scotts Valley Unified",
+        "type": "Unified School District",
+        "city": "Scotts Valley",
+        "cd": "4475432"
+      }
+    ],
+    "Anderson Union High": [
+      {
+        "name": "Anderson Union High",
+        "type": "High School District",
+        "city": "Anderson",
+        "cd": "4569856"
+      }
+    ],
+    "Bella Vista Elementary": [
+      {
+        "name": "Bella Vista Elementary",
+        "type": "Elementary School District",
+        "city": "Bella Vista",
+        "cd": "4569872"
+      }
+    ],
+    "Black Butte Union Elementary": [
+      {
+        "name": "Black Butte Union Elementary",
+        "type": "Elementary School District",
+        "city": "Shingletown",
+        "cd": "4569880"
+      }
+    ],
+    "Cascade Union Elementary": [
+      {
+        "name": "Cascade Union Elementary",
+        "type": "Elementary School District",
+        "city": "Anderson",
+        "cd": "4569914"
+      }
+    ],
+    "Castle Rock Union Elementary": [
+      {
+        "name": "Castle Rock Union Elementary",
+        "type": "Elementary School District",
+        "city": "Castella",
+        "cd": "4569922"
+      }
+    ],
+    "Columbia Elementary": [
+      {
+        "name": "Columbia Elementary",
+        "type": "Elementary School District",
+        "city": "Redding",
+        "cd": "4569948"
+      }
+    ],
+    "Cottonwood Union Elementary": [
+      {
+        "name": "Cottonwood Union Elementary",
+        "type": "Elementary School District",
+        "city": "Cottonwood",
+        "cd": "4569955"
+      }
+    ],
+    "Enterprise Elementary": [
+      {
+        "name": "Enterprise Elementary",
+        "type": "Elementary School District",
+        "city": "Redding",
+        "cd": "4569971"
+      }
+    ],
+    "Fall River Joint Unified": [
+      {
+        "name": "Fall River Joint Unified",
+        "type": "Unified School District",
+        "city": "Burney",
+        "cd": "4569989"
+      }
+    ],
+    "French Gulch-Whiskeytown Elementary": [
+      {
+        "name": "French Gulch-Whiskeytown Elementary",
+        "type": "Elementary School District",
+        "city": "French Gulch",
+        "cd": "4569997"
+      }
+    ],
+    "Grant Elementary": [
+      {
+        "name": "Grant Elementary",
+        "type": "Elementary School District",
+        "city": "Redding",
+        "cd": "4570003"
+      }
+    ],
+    "Happy Valley Union Elementary": [
+      {
+        "name": "Happy Valley Union Elementary",
+        "type": "Elementary School District",
+        "city": "Anderson",
+        "cd": "4570011"
+      }
+    ],
+    "Igo, Ono, Platina Union Elementary": [
+      {
+        "name": "Igo, Ono, Platina Union Elementary",
+        "type": "Elementary School District",
+        "city": "Igo",
+        "cd": "4570029"
+      }
+    ],
+    "Junction Elementary": [
+      {
+        "name": "Junction Elementary",
+        "type": "Elementary School District",
+        "city": "Palo Cedro",
+        "cd": "4570045"
+      },
+      {
+        "name": "Junction Elementary",
+        "type": "Elementary School District",
+        "city": "Somes Bar",
+        "cd": "4770367"
+      }
+    ],
+    "Millville Elementary": [
+      {
+        "name": "Millville Elementary",
+        "type": "Elementary School District",
+        "city": "Millville",
+        "cd": "4570052"
+      }
+    ],
+    "North Cow Creek Elementary": [
+      {
+        "name": "North Cow Creek Elementary",
+        "type": "Elementary School District",
+        "city": "Palo Cedro",
+        "cd": "4570078"
+      }
+    ],
+    "Oak Run Elementary": [
+      {
+        "name": "Oak Run Elementary",
+        "type": "Elementary School District",
+        "city": "Oak Run",
+        "cd": "4570086"
+      }
+    ],
+    "Pacheco Union Elementary": [
+      {
+        "name": "Pacheco Union Elementary",
+        "type": "Elementary School District",
+        "city": "Redding",
+        "cd": "4570094"
+      }
+    ],
+    "Redding Elementary": [
+      {
+        "name": "Redding Elementary",
+        "type": "Elementary School District",
+        "city": "Redding",
+        "cd": "4570110"
+      }
+    ],
+    "Shasta Union Elementary": [
+      {
+        "name": "Shasta Union Elementary",
+        "type": "Elementary School District",
+        "city": "Shasta",
+        "cd": "4570128"
+      }
+    ],
+    "Shasta Union High": [
+      {
+        "name": "Shasta Union High",
+        "type": "High School District",
+        "city": "Redding",
+        "cd": "4570136"
+      }
+    ],
+    "Whitmore Union Elementary": [
+      {
+        "name": "Whitmore Union Elementary",
+        "type": "Elementary School District",
+        "city": "WHITMORE",
+        "cd": "4570169"
+      }
+    ],
+    "Mountain Union Elementary": [
+      {
+        "name": "Mountain Union Elementary",
+        "type": "Elementary School District",
+        "city": "Montgomery Creek",
+        "cd": "4573700"
+      }
+    ],
+    "Gateway Unified": [
+      {
+        "name": "Gateway Unified",
+        "type": "Unified School District",
+        "city": "Redding",
+        "cd": "4575267"
+      }
+    ],
+    "Sierra-Plumas Joint Unified": [
+      {
+        "name": "Sierra-Plumas Joint Unified",
+        "type": "Unified School District",
+        "city": "Loyalton",
+        "cd": "4670177"
+      }
+    ],
+    "Big Springs Union Elementary": [
+      {
+        "name": "Big Springs Union Elementary",
+        "type": "Elementary School District",
+        "city": "Montague",
+        "cd": "4770185"
+      }
+    ],
+    "Bogus Elementary": [
+      {
+        "name": "Bogus Elementary",
+        "type": "Elementary School District",
+        "city": "Montague",
+        "cd": "4770193"
+      }
+    ],
+    "Butteville Union Elementary": [
+      {
+        "name": "Butteville Union Elementary",
+        "type": "Elementary School District",
+        "city": "Weed",
+        "cd": "4770201"
+      }
+    ],
+    "Delphic Elementary": [
+      {
+        "name": "Delphic Elementary",
+        "type": "Elementary School District",
+        "city": "Montague",
+        "cd": "4770227"
+      }
+    ],
+    "Dunsmuir Elementary": [
+      {
+        "name": "Dunsmuir Elementary",
+        "type": "Elementary School District",
+        "city": "Dunsmuir",
+        "cd": "4770243"
+      }
+    ],
+    "Dunsmuir Joint Union High": [
+      {
+        "name": "Dunsmuir Joint Union High",
+        "type": "High School District",
+        "city": "Dunsmuir",
+        "cd": "4770250"
+      }
+    ],
+    "Gazelle Union Elementary": [
+      {
+        "name": "Gazelle Union Elementary",
+        "type": "Elementary School District",
+        "city": "Gazelle",
+        "cd": "4770318"
+      }
+    ],
+    "Grenada Elementary": [
+      {
+        "name": "Grenada Elementary",
+        "type": "Elementary School District",
+        "city": "Grenada",
+        "cd": "4770326"
+      }
+    ],
+    "Happy Camp Union Elementary": [
+      {
+        "name": "Happy Camp Union Elementary",
+        "type": "Elementary School District",
+        "city": "Happy Camp",
+        "cd": "4770334"
+      }
+    ],
+    "Hornbrook Elementary": [
+      {
+        "name": "Hornbrook Elementary",
+        "type": "Elementary School District",
+        "city": "Hornbrook",
+        "cd": "4770359"
+      }
+    ],
+    "Klamath River Union Elementary": [
+      {
+        "name": "Klamath River Union Elementary",
+        "type": "Elementary School District",
+        "city": "Horse Creek",
+        "cd": "4770375"
+      }
+    ],
+    "Little Shasta Elementary": [
+      {
+        "name": "Little Shasta Elementary",
+        "type": "Elementary School District",
+        "city": "Montague",
+        "cd": "4770383"
+      }
+    ],
+    "McCloud Union Elementary": [
+      {
+        "name": "McCloud Union Elementary",
+        "type": "Elementary School District",
+        "city": "McCloud",
+        "cd": "4770409"
+      }
+    ],
+    "Montague Elementary": [
+      {
+        "name": "Montague Elementary",
+        "type": "Elementary School District",
+        "city": "Montague",
+        "cd": "4770417"
+      }
+    ],
+    "Mt. Shasta Union Elementary": [
+      {
+        "name": "Mt. Shasta Union Elementary",
+        "type": "Elementary School District",
+        "city": "Mount Shasta",
+        "cd": "4770425"
+      }
+    ],
+    "Seiad Elementary": [
+      {
+        "name": "Seiad Elementary",
+        "type": "Elementary School District",
+        "city": "Seiad Valley",
+        "cd": "4770458"
+      }
+    ],
+    "Siskiyou Union High": [
+      {
+        "name": "Siskiyou Union High",
+        "type": "High School District",
+        "city": "Mount Shasta",
+        "cd": "4770466"
+      }
+    ],
+    "Weed Union Elementary": [
+      {
+        "name": "Weed Union Elementary",
+        "type": "Elementary School District",
+        "city": "Weed",
+        "cd": "4770482"
+      }
+    ],
+    "Willow Creek Elementary": [
+      {
+        "name": "Willow Creek Elementary",
+        "type": "Elementary School District",
+        "city": "Montague",
+        "cd": "4770490"
+      }
+    ],
+    "Yreka Union Elementary": [
+      {
+        "name": "Yreka Union Elementary",
+        "type": "Elementary School District",
+        "city": "Yreka",
+        "cd": "4770508"
+      }
+    ],
+    "Yreka Union High": [
+      {
+        "name": "Yreka Union High",
+        "type": "High School District",
+        "city": "Yreka",
+        "cd": "4770516"
+      }
+    ],
+    "Butte Valley Unified": [
+      {
+        "name": "Butte Valley Unified",
+        "type": "Unified School District",
+        "city": "Dorris",
+        "cd": "4773684"
+      }
+    ],
+    "Scott Valley Unified": [
+      {
+        "name": "Scott Valley Unified",
+        "type": "Unified School District",
+        "city": "Fort Jones",
+        "cd": "4776455"
+      }
+    ],
+    "Benicia Unified": [
+      {
+        "name": "Benicia Unified",
+        "type": "Unified School District",
+        "city": "Benicia",
+        "cd": "4870524"
+      }
+    ],
+    "Dixon Unified": [
+      {
+        "name": "Dixon Unified",
+        "type": "Unified School District",
+        "city": "Dixon",
+        "cd": "4870532"
+      }
+    ],
+    "Fairfield-Suisun Unified": [
+      {
+        "name": "Fairfield-Suisun Unified",
+        "type": "Unified School District",
+        "city": "Fairfield",
+        "cd": "4870540"
+      }
+    ],
+    "Travis Unified": [
+      {
+        "name": "Travis Unified",
+        "type": "Unified School District",
+        "city": "Fairfield",
+        "cd": "4870565"
+      }
+    ],
+    "Vacaville Unified": [
+      {
+        "name": "Vacaville Unified",
+        "type": "Unified School District",
+        "city": "Vacaville",
+        "cd": "4870573"
+      }
+    ],
+    "Vallejo City Unified": [
+      {
+        "name": "Vallejo City Unified",
+        "type": "Unified School District",
+        "city": "Vallejo",
+        "cd": "4870581"
+      }
+    ],
+    "Alexander Valley Union Elementary": [
+      {
+        "name": "Alexander Valley Union Elementary",
+        "type": "Elementary School District",
+        "city": "Healdsburg",
+        "cd": "4970599"
+      }
+    ],
+    "West Sonoma County Union High": [
+      {
+        "name": "West Sonoma County Union High",
+        "type": "High School District",
+        "city": "Sebastopol",
+        "cd": "4970607"
+      }
+    ],
+    "Bellevue Union": [
+      {
+        "name": "Bellevue Union",
+        "type": "Elementary School District",
+        "city": "Santa Rosa",
+        "cd": "4970615"
+      }
+    ],
+    "Bennett Valley Union Elementary": [
+      {
+        "name": "Bennett Valley Union Elementary",
+        "type": "Elementary School District",
+        "city": "Santa Rosa",
+        "cd": "4970623"
+      }
+    ],
+    "Cinnabar Elementary": [
+      {
+        "name": "Cinnabar Elementary",
+        "type": "Elementary School District",
+        "city": "Petaluma",
+        "cd": "4970649"
+      }
+    ],
+    "Cloverdale Unified": [
+      {
+        "name": "Cloverdale Unified",
+        "type": "Unified School District",
+        "city": "Cloverdale",
+        "cd": "4970656"
+      }
+    ],
+    "Dunham Elementary": [
+      {
+        "name": "Dunham Elementary",
+        "type": "Elementary School District",
+        "city": "Petaluma",
+        "cd": "4970672"
+      }
+    ],
+    "Forestville Union Elementary": [
+      {
+        "name": "Forestville Union Elementary",
+        "type": "Elementary School District",
+        "city": "Forestville",
+        "cd": "4970680"
+      }
+    ],
+    "Fort Ross Elementary": [
+      {
+        "name": "Fort Ross Elementary",
+        "type": "Elementary School District",
+        "city": "Cazadero",
+        "cd": "4970698"
+      }
+    ],
+    "Geyserville Unified": [
+      {
+        "name": "Geyserville Unified",
+        "type": "Unified School District",
+        "city": "Geyserville",
+        "cd": "4970706"
+      }
+    ],
+    "Gravenstein Union Elementary": [
+      {
+        "name": "Gravenstein Union Elementary",
+        "type": "Elementary School District",
+        "city": "Sebastopol",
+        "cd": "4970714"
+      }
+    ],
+    "Guerneville Elementary": [
+      {
+        "name": "Guerneville Elementary",
+        "type": "Elementary School District",
+        "city": "Guerneville",
+        "cd": "4970722"
+      }
+    ],
+    "Harmony Union Elementary": [
+      {
+        "name": "Harmony Union Elementary",
+        "type": "Elementary School District",
+        "city": "Occidental",
+        "cd": "4970730"
+      }
+    ],
+    "Horicon Elementary": [
+      {
+        "name": "Horicon Elementary",
+        "type": "Elementary School District",
+        "city": "Annapolis",
+        "cd": "4970763"
+      }
+    ],
+    "Kenwood": [
+      {
+        "name": "Kenwood",
+        "type": "Elementary School District",
+        "city": "Kenwood",
+        "cd": "4970789"
+      }
+    ],
+    "Liberty Elementary": [
+      {
+        "name": "Liberty Elementary",
+        "type": "Elementary School District",
+        "city": "Petaluma",
+        "cd": "4970797"
+      },
+      {
+        "name": "Liberty Elementary",
+        "type": "Elementary School District",
+        "city": "Tulare",
+        "cd": "5471985"
+      }
+    ],
+    "Mark West Union Elementary": [
+      {
+        "name": "Mark West Union Elementary",
+        "type": "Elementary School District",
+        "city": "Santa Rosa",
+        "cd": "4970805"
+      }
+    ],
+    "Monte Rio Union Elementary": [
+      {
+        "name": "Monte Rio Union Elementary",
+        "type": "Elementary School District",
+        "city": "Monte Rio",
+        "cd": "4970813"
+      }
+    ],
+    "Montgomery Elementary": [
+      {
+        "name": "Montgomery Elementary",
+        "type": "Elementary School District",
+        "city": "Cazadero",
+        "cd": "4970821"
+      }
+    ],
+    "Oak Grove Union Elementary": [
+      {
+        "name": "Oak Grove Union Elementary",
+        "type": "Elementary School District",
+        "city": "Santa Rosa",
+        "cd": "4970839"
+      }
+    ],
+    "Old Adobe Union": [
+      {
+        "name": "Old Adobe Union",
+        "type": "Elementary School District",
+        "city": "Petaluma",
+        "cd": "4970847"
+      }
+    ],
+    "Petaluma City Elementary": [
+      {
+        "name": "Petaluma City Elementary",
+        "type": "Elementary School District",
+        "city": "Petaluma",
+        "cd": "4970854"
+      }
+    ],
+    "Petaluma Joint Union High": [
+      {
+        "name": "Petaluma Joint Union High",
+        "type": "High School District",
+        "city": "Petaluma",
+        "cd": "4970862"
+      }
+    ],
+    "Piner-Olivet Union Elementary": [
+      {
+        "name": "Piner-Olivet Union Elementary",
+        "type": "Elementary School District",
+        "city": "Santa Rosa",
+        "cd": "4970870"
+      }
+    ],
+    "Rincon Valley Union Elementary": [
+      {
+        "name": "Rincon Valley Union Elementary",
+        "type": "Elementary School District",
+        "city": "Santa Rosa",
+        "cd": "4970896"
+      }
+    ],
+    "Roseland": [
+      {
+        "name": "Roseland",
+        "type": "Elementary School District",
+        "city": "Santa Rosa",
+        "cd": "4970904"
+      }
+    ],
+    "Santa Rosa Elementary": [
+      {
+        "name": "Santa Rosa Elementary",
+        "type": "Elementary School District",
+        "city": "Santa Rosa",
+        "cd": "4970912"
+      }
+    ],
+    "Santa Rosa High": [
+      {
+        "name": "Santa Rosa High",
+        "type": "High School District",
+        "city": "Santa Rosa",
+        "cd": "4970920"
+      }
+    ],
+    "Sebastopol Union Elementary": [
+      {
+        "name": "Sebastopol Union Elementary",
+        "type": "Elementary School District",
+        "city": "Sebastopol",
+        "cd": "4970938"
+      }
+    ],
+    "Sonoma Valley Unified": [
+      {
+        "name": "Sonoma Valley Unified",
+        "type": "Unified School District",
+        "city": "Sonoma",
+        "cd": "4970953"
+      }
+    ],
+    "Twin Hills Union Elementary": [
+      {
+        "name": "Twin Hills Union Elementary",
+        "type": "Elementary School District",
+        "city": "Sebastopol",
+        "cd": "4970961"
+      }
+    ],
+    "Two Rock Union": [
+      {
+        "name": "Two Rock Union",
+        "type": "Elementary School District",
+        "city": "Petaluma",
+        "cd": "4970979"
+      }
+    ],
+    "Waugh Elementary": [
+      {
+        "name": "Waugh Elementary",
+        "type": "Elementary School District",
+        "city": "Petaluma",
+        "cd": "4970995"
+      }
+    ],
+    "West Side Union Elementary": [
+      {
+        "name": "West Side Union Elementary",
+        "type": "Elementary School District",
+        "city": "Healdsburg",
+        "cd": "4971001"
+      }
+    ],
+    "Wilmar Union Elementary": [
+      {
+        "name": "Wilmar Union Elementary",
+        "type": "Elementary School District",
+        "city": "Petaluma",
+        "cd": "4971019"
+      }
+    ],
+    "Wright Elementary": [
+      {
+        "name": "Wright Elementary",
+        "type": "Elementary School District",
+        "city": "Santa Rosa",
+        "cd": "4971035"
+      }
+    ],
+    "Cotati-Rohnert Park Unified": [
+      {
+        "name": "Cotati-Rohnert Park Unified",
+        "type": "Unified School District",
+        "city": "Rohnert Park",
+        "cd": "4973882"
+      }
+    ],
+    "Windsor Unified": [
+      {
+        "name": "Windsor Unified",
+        "type": "Unified School District",
+        "city": "Windsor",
+        "cd": "4975358"
+      }
+    ],
+    "Healdsburg Unified": [
+      {
+        "name": "Healdsburg Unified",
+        "type": "Unified School District",
+        "city": "Healdsburg",
+        "cd": "4975390"
+      }
+    ],
+    "Ceres Unified": [
+      {
+        "name": "Ceres Unified",
+        "type": "Unified School District",
+        "city": "Ceres",
+        "cd": "5071043"
+      }
+    ],
+    "Chatom Union": [
+      {
+        "name": "Chatom Union",
+        "type": "Elementary School District",
+        "city": "Turlock",
+        "cd": "5071050"
+      }
+    ],
+    "Denair Unified": [
+      {
+        "name": "Denair Unified",
+        "type": "Unified School District",
+        "city": "Denair",
+        "cd": "5071068"
+      }
+    ],
+    "Empire Union Elementary": [
+      {
+        "name": "Empire Union Elementary",
+        "type": "Elementary School District",
+        "city": "Modesto",
+        "cd": "5071076"
+      }
+    ],
+    "Gratton Elementary": [
+      {
+        "name": "Gratton Elementary",
+        "type": "Elementary School District",
+        "city": "Denair",
+        "cd": "5071084"
+      }
+    ],
+    "Hart-Ransom Union Elementary": [
+      {
+        "name": "Hart-Ransom Union Elementary",
+        "type": "Elementary School District",
+        "city": "Modesto",
+        "cd": "5071092"
+      }
+    ],
+    "Hickman Community Charter": [
+      {
+        "name": "Hickman Community Charter",
+        "type": "Elementary School District",
+        "city": "Hickman",
+        "cd": "5071100"
+      }
+    ],
+    "Keyes Union": [
+      {
+        "name": "Keyes Union",
+        "type": "Elementary School District",
+        "city": "Keyes",
+        "cd": "5071134"
+      }
+    ],
+    "Knights Ferry Elementary": [
+      {
+        "name": "Knights Ferry Elementary",
+        "type": "Elementary School District",
+        "city": "Knights Ferry",
+        "cd": "5071142"
+      }
+    ],
+    "Modesto City Elementary": [
+      {
+        "name": "Modesto City Elementary",
+        "type": "Elementary School District",
+        "city": "Modesto",
+        "cd": "5071167"
+      }
+    ],
+    "Modesto City High": [
+      {
+        "name": "Modesto City High",
+        "type": "High School District",
+        "city": "Modesto",
+        "cd": "5071175"
+      }
+    ],
+    "Paradise Elementary": [
+      {
+        "name": "Paradise Elementary",
+        "type": "Elementary School District",
+        "city": "Modesto",
+        "cd": "5071209"
+      }
+    ],
+    "Patterson Joint Unified": [
+      {
+        "name": "Patterson Joint Unified",
+        "type": "Unified School District",
+        "city": "Patterson",
+        "cd": "5071217"
+      }
+    ],
+    "Roberts Ferry Union Elementary": [
+      {
+        "name": "Roberts Ferry Union Elementary",
+        "type": "Elementary School District",
+        "city": "Waterford",
+        "cd": "5071233"
+      }
+    ],
+    "Salida Union Elementary": [
+      {
+        "name": "Salida Union Elementary",
+        "type": "Elementary School District",
+        "city": "Salida",
+        "cd": "5071266"
+      }
+    ],
+    "Shiloh Elementary": [
+      {
+        "name": "Shiloh Elementary",
+        "type": "Elementary School District",
+        "city": "Modesto",
+        "cd": "5071274"
+      }
+    ],
+    "Stanislaus Union Elementary": [
+      {
+        "name": "Stanislaus Union Elementary",
+        "type": "Elementary School District",
+        "city": "Modesto",
+        "cd": "5071282"
+      }
+    ],
+    "Sylvan Union Elementary": [
+      {
+        "name": "Sylvan Union Elementary",
+        "type": "Elementary School District",
+        "city": "Modesto",
+        "cd": "5071290"
+      }
+    ],
+    "Valley Home Joint Elementary": [
+      {
+        "name": "Valley Home Joint Elementary",
+        "type": "Elementary School District",
+        "city": "Valley Home",
+        "cd": "5071324"
+      }
+    ],
+    "Newman-Crows Landing Unified": [
+      {
+        "name": "Newman-Crows Landing Unified",
+        "type": "Unified School District",
+        "city": "Newman",
+        "cd": "5073601"
+      }
+    ],
+    "Hughson Unified": [
+      {
+        "name": "Hughson Unified",
+        "type": "Unified School District",
+        "city": "Hughson",
+        "cd": "5075549"
+      }
+    ],
+    "Riverbank Unified": [
+      {
+        "name": "Riverbank Unified",
+        "type": "Unified School District",
+        "city": "Riverbank",
+        "cd": "5075556"
+      }
+    ],
+    "Oakdale Joint Unified": [
+      {
+        "name": "Oakdale Joint Unified",
+        "type": "Unified School District",
+        "city": "Oakdale",
+        "cd": "5075564"
+      }
+    ],
+    "Waterford Unified": [
+      {
+        "name": "Waterford Unified",
+        "type": "Unified School District",
+        "city": "Waterford",
+        "cd": "5075572"
+      }
+    ],
+    "Turlock Unified": [
+      {
+        "name": "Turlock Unified",
+        "type": "Unified School District",
+        "city": "Turlock",
+        "cd": "5075739"
+      }
+    ],
+    "Brittan Elementary": [
+      {
+        "name": "Brittan Elementary",
+        "type": "Elementary School District",
+        "city": "Sutter",
+        "cd": "5171357"
+      }
+    ],
+    "Browns Elementary": [
+      {
+        "name": "Browns Elementary",
+        "type": "Elementary School District",
+        "city": "Rio Oso",
+        "cd": "5171365"
+      }
+    ],
+    "East Nicolaus Joint Union High": [
+      {
+        "name": "East Nicolaus Joint Union High",
+        "type": "High School District",
+        "city": "Nicolaus",
+        "cd": "5171373"
+      }
+    ],
+    "Franklin Elementary": [
+      {
+        "name": "Franklin Elementary",
+        "type": "Elementary School District",
+        "city": "Yuba City",
+        "cd": "5171381"
+      }
+    ],
+    "Live Oak Unified": [
+      {
+        "name": "Live Oak Unified",
+        "type": "Unified School District",
+        "city": "Live Oak",
+        "cd": "5171399"
+      }
+    ],
+    "Marcum-Illinois Union Elementary": [
+      {
+        "name": "Marcum-Illinois Union Elementary",
+        "type": "Elementary School District",
+        "city": "East Nicolaus",
+        "cd": "5171407"
+      }
+    ],
+    "Meridian Elementary": [
+      {
+        "name": "Meridian Elementary",
+        "type": "Elementary School District",
+        "city": "Meridian",
+        "cd": "5171415"
+      }
+    ],
+    "Nuestro Elementary": [
+      {
+        "name": "Nuestro Elementary",
+        "type": "Elementary School District",
+        "city": "Live Oak",
+        "cd": "5171423"
+      }
+    ],
+    "Pleasant Grove Joint Union": [
+      {
+        "name": "Pleasant Grove Joint Union",
+        "type": "Elementary School District",
+        "city": "Pleasant Grove",
+        "cd": "5171431"
+      }
+    ],
+    "Sutter Union High": [
+      {
+        "name": "Sutter Union High",
+        "type": "High School District",
+        "city": "Sutter",
+        "cd": "5171449"
+      }
+    ],
+    "Winship-Robbins": [
+      {
+        "name": "Winship-Robbins",
+        "type": "Elementary School District",
+        "city": "Robbins",
+        "cd": "5171456"
+      }
+    ],
+    "Yuba City Unified": [
+      {
+        "name": "Yuba City Unified",
+        "type": "Unified School District",
+        "city": "Yuba City",
+        "cd": "5171464"
+      }
+    ],
+    "Antelope Elementary": [
+      {
+        "name": "Antelope Elementary",
+        "type": "Elementary School District",
+        "city": "Red Bluff",
+        "cd": "5271472"
+      }
+    ],
+    "Corning Union Elementary": [
+      {
+        "name": "Corning Union Elementary",
+        "type": "Elementary School District",
+        "city": "Corning",
+        "cd": "5271498"
+      }
+    ],
+    "Corning Union High": [
+      {
+        "name": "Corning Union High",
+        "type": "High School District",
+        "city": "Corning",
+        "cd": "5271506"
+      }
+    ],
+    "Evergreen Union": [
+      {
+        "name": "Evergreen Union",
+        "type": "Elementary School District",
+        "city": "Cottonwood",
+        "cd": "5271522"
+      }
+    ],
+    "Flournoy Union Elementary": [
+      {
+        "name": "Flournoy Union Elementary",
+        "type": "Elementary School District",
+        "city": "Flournoy",
+        "cd": "5271530"
+      }
+    ],
+    "Gerber Union Elementary": [
+      {
+        "name": "Gerber Union Elementary",
+        "type": "Elementary School District",
+        "city": "Gerber",
+        "cd": "5271548"
+      }
+    ],
+    "Kirkwood Elementary": [
+      {
+        "name": "Kirkwood Elementary",
+        "type": "Elementary School District",
+        "city": "Corning",
+        "cd": "5271555"
+      }
+    ],
+    "Lassen View Union Elementary": [
+      {
+        "name": "Lassen View Union Elementary",
+        "type": "Elementary School District",
+        "city": "Los Molinos",
+        "cd": "5271563"
+      }
+    ],
+    "Los Molinos Unified": [
+      {
+        "name": "Los Molinos Unified",
+        "type": "Unified School District",
+        "city": "Los Molinos",
+        "cd": "5271571"
+      }
+    ],
+    "Red Bluff Union Elementary": [
+      {
+        "name": "Red Bluff Union Elementary",
+        "type": "Elementary School District",
+        "city": "Red Bluff",
+        "cd": "5271621"
+      }
+    ],
+    "Red Bluff Joint Union High": [
+      {
+        "name": "Red Bluff Joint Union High",
+        "type": "High School District",
+        "city": "Red Bluff",
+        "cd": "5271639"
+      }
+    ],
+    "Reeds Creek Elementary": [
+      {
+        "name": "Reeds Creek Elementary",
+        "type": "Elementary School District",
+        "city": "Red Bluff",
+        "cd": "5271647"
+      }
+    ],
+    "Richfield Elementary": [
+      {
+        "name": "Richfield Elementary",
+        "type": "Elementary School District",
+        "city": "Corning",
+        "cd": "5271654"
+      }
+    ],
+    "Burnt Ranch Elementary": [
+      {
+        "name": "Burnt Ranch Elementary",
+        "type": "Elementary School District",
+        "city": "Burnt Ranch",
+        "cd": "5371662"
+      }
+    ],
+    "Coffee Creek Elementary": [
+      {
+        "name": "Coffee Creek Elementary",
+        "type": "Elementary School District",
+        "city": "Coffee Creek",
+        "cd": "5371670"
+      }
+    ],
+    "Douglas City Elementary": [
+      {
+        "name": "Douglas City Elementary",
+        "type": "Elementary School District",
+        "city": "Douglas City",
+        "cd": "5371696"
+      }
+    ],
+    "Junction City Elementary": [
+      {
+        "name": "Junction City Elementary",
+        "type": "Elementary School District",
+        "city": "Junction City",
+        "cd": "5371738"
+      }
+    ],
+    "Lewiston Elementary": [
+      {
+        "name": "Lewiston Elementary",
+        "type": "Elementary School District",
+        "city": "Lewiston",
+        "cd": "5371746"
+      }
+    ],
+    "Trinity Center Elementary": [
+      {
+        "name": "Trinity Center Elementary",
+        "type": "Elementary School District",
+        "city": "Trinity Center",
+        "cd": "5371761"
+      }
+    ],
+    "Southern Trinity Joint Unified": [
+      {
+        "name": "Southern Trinity Joint Unified",
+        "type": "Unified School District",
+        "city": "Mad River",
+        "cd": "5373833"
+      }
+    ],
+    "Mountain Valley Unified": [
+      {
+        "name": "Mountain Valley Unified",
+        "type": "Unified School District",
+        "city": "Hayfork",
+        "cd": "5375028"
+      }
+    ],
+    "Trinity Alps Unified": [
+      {
+        "name": "Trinity Alps Unified",
+        "type": "Unified School District",
+        "city": "Weaverville",
+        "cd": "5376513"
+      }
+    ],
+    "Allensworth Elementary": [
+      {
+        "name": "Allensworth Elementary",
+        "type": "Elementary School District",
+        "city": "Allensworth",
+        "cd": "5471795"
+      }
+    ],
+    "Alpaugh Unified": [
+      {
+        "name": "Alpaugh Unified",
+        "type": "Unified School District",
+        "city": "Alpaugh",
+        "cd": "5471803"
+      }
+    ],
+    "Alta Vista Elementary": [
+      {
+        "name": "Alta Vista Elementary",
+        "type": "Elementary School District",
+        "city": "Porterville",
+        "cd": "5471811"
+      }
+    ],
+    "Buena Vista Elementary": [
+      {
+        "name": "Buena Vista Elementary",
+        "type": "Elementary School District",
+        "city": "Tulare",
+        "cd": "5471829"
+      }
+    ],
+    "Burton Elementary": [
+      {
+        "name": "Burton Elementary",
+        "type": "Elementary School District",
+        "city": "Porterville",
+        "cd": "5471837"
+      }
+    ],
+    "Columbine Elementary": [
+      {
+        "name": "Columbine Elementary",
+        "type": "Elementary School District",
+        "city": "Delano",
+        "cd": "5471852"
+      }
+    ],
+    "Cutler-Orosi Joint Unified": [
+      {
+        "name": "Cutler-Orosi Joint Unified",
+        "type": "Unified School District",
+        "city": "Orosi",
+        "cd": "5471860"
+      }
+    ],
+    "Ducor Union Elementary": [
+      {
+        "name": "Ducor Union Elementary",
+        "type": "Elementary School District",
+        "city": "Ducor",
+        "cd": "5471894"
+      }
+    ],
+    "Earlimart Elementary": [
+      {
+        "name": "Earlimart Elementary",
+        "type": "Elementary School District",
+        "city": "Earlimart",
+        "cd": "5471902"
+      }
+    ],
+    "Hot Springs Elementary": [
+      {
+        "name": "Hot Springs Elementary",
+        "type": "Elementary School District",
+        "city": "California Hot Springs",
+        "cd": "5471951"
+      }
+    ],
+    "Kings River Union Elementary": [
+      {
+        "name": "Kings River Union Elementary",
+        "type": "Elementary School District",
+        "city": "Kingsburg",
+        "cd": "5471969"
+      }
+    ],
+    "Lindsay Unified": [
+      {
+        "name": "Lindsay Unified",
+        "type": "Unified School District",
+        "city": "Lindsay",
+        "cd": "5471993"
+      }
+    ],
+    "Monson-Sultana Joint Union Elementary": [
+      {
+        "name": "Monson-Sultana Joint Union Elementary",
+        "type": "Elementary School District",
+        "city": "Sultana",
+        "cd": "5472009"
+      }
+    ],
+    "Oak Valley Union Elementary": [
+      {
+        "name": "Oak Valley Union Elementary",
+        "type": "Elementary School District",
+        "city": "Tulare",
+        "cd": "5472017"
+      }
+    ],
+    "Outside Creek Elementary": [
+      {
+        "name": "Outside Creek Elementary",
+        "type": "Elementary School District",
+        "city": "Visalia",
+        "cd": "5472025"
+      }
+    ],
+    "Palo Verde Union Elementary": [
+      {
+        "name": "Palo Verde Union Elementary",
+        "type": "Elementary School District",
+        "city": "Tulare",
+        "cd": "5472033"
+      }
+    ],
+    "Pixley Union Elementary": [
+      {
+        "name": "Pixley Union Elementary",
+        "type": "Elementary School District",
+        "city": "Pixley",
+        "cd": "5472041"
+      }
+    ],
+    "Pleasant View Elementary": [
+      {
+        "name": "Pleasant View Elementary",
+        "type": "Elementary School District",
+        "city": "Porterville",
+        "cd": "5472058"
+      }
+    ],
+    "Richgrove Elementary": [
+      {
+        "name": "Richgrove Elementary",
+        "type": "Elementary School District",
+        "city": "Richgrove",
+        "cd": "5472082"
+      }
+    ],
+    "Rockford Elementary": [
+      {
+        "name": "Rockford Elementary",
+        "type": "Elementary School District",
+        "city": "Porterville",
+        "cd": "5472090"
+      }
+    ],
+    "Saucelito Elementary": [
+      {
+        "name": "Saucelito Elementary",
+        "type": "Elementary School District",
+        "city": "Terra Bella",
+        "cd": "5472108"
+      }
+    ],
+    "Sequoia Union Elementary": [
+      {
+        "name": "Sequoia Union Elementary",
+        "type": "Elementary School District",
+        "city": "Lemon Cove",
+        "cd": "5472116"
+      }
+    ],
+    "Springville Union Elementary": [
+      {
+        "name": "Springville Union Elementary",
+        "type": "Elementary School District",
+        "city": "Springville",
+        "cd": "5472132"
+      }
+    ],
+    "Stone Corral Elementary": [
+      {
+        "name": "Stone Corral Elementary",
+        "type": "Elementary School District",
+        "city": "Visalia",
+        "cd": "5472140"
+      }
+    ],
+    "Strathmore Union Elementary": [
+      {
+        "name": "Strathmore Union Elementary",
+        "type": "Elementary School District",
+        "city": "Strathmore",
+        "cd": "5472157"
+      }
+    ],
+    "Sundale Union Elementary": [
+      {
+        "name": "Sundale Union Elementary",
+        "type": "Elementary School District",
+        "city": "Tulare",
+        "cd": "5472173"
+      }
+    ],
+    "Sunnyside Union Elementary": [
+      {
+        "name": "Sunnyside Union Elementary",
+        "type": "Elementary School District",
+        "city": "Strathmore",
+        "cd": "5472181"
+      }
+    ],
+    "Terra Bella Union Elementary": [
+      {
+        "name": "Terra Bella Union Elementary",
+        "type": "Elementary School District",
+        "city": "Terra Bella",
+        "cd": "5472199"
+      }
+    ],
+    "Three Rivers Union Elementary": [
+      {
+        "name": "Three Rivers Union Elementary",
+        "type": "Elementary School District",
+        "city": "Three Rivers",
+        "cd": "5472207"
+      }
+    ],
+    "Tipton Elementary": [
+      {
+        "name": "Tipton Elementary",
+        "type": "Elementary School District",
+        "city": "Tipton",
+        "cd": "5472215"
+      }
+    ],
+    "Traver Joint Elementary": [
+      {
+        "name": "Traver Joint Elementary",
+        "type": "Elementary School District",
+        "city": "Traver",
+        "cd": "5472223"
+      }
+    ],
+    "Tulare City": [
+      {
+        "name": "Tulare City",
+        "type": "Elementary School District",
+        "city": "Tulare",
+        "cd": "5472231"
+      }
+    ],
+    "Tulare Joint Union High": [
+      {
+        "name": "Tulare Joint Union High",
+        "type": "High School District",
+        "city": "Tulare",
+        "cd": "5472249"
+      }
+    ],
+    "Visalia Unified": [
+      {
+        "name": "Visalia Unified",
+        "type": "Unified School District",
+        "city": "Visalia",
+        "cd": "5472256"
+      }
+    ],
+    "Waukena Joint Union Elementary": [
+      {
+        "name": "Waukena Joint Union Elementary",
+        "type": "Elementary School District",
+        "city": "Tulare",
+        "cd": "5472264"
+      }
+    ],
+    "Woodville Union Elementary": [
+      {
+        "name": "Woodville Union Elementary",
+        "type": "Elementary School District",
+        "city": "Porterville",
+        "cd": "5472298"
+      }
+    ],
+    "Farmersville Unified": [
+      {
+        "name": "Farmersville Unified",
+        "type": "Unified School District",
+        "city": "Farmersville",
+        "cd": "5475325"
+      }
+    ],
+    "Porterville Unified": [
+      {
+        "name": "Porterville Unified",
+        "type": "Unified School District",
+        "city": "Porterville",
+        "cd": "5475523"
+      }
+    ],
+    "Dinuba Unified": [
+      {
+        "name": "Dinuba Unified",
+        "type": "Unified School District",
+        "city": "Dinuba",
+        "cd": "5475531"
+      }
+    ],
+    "Woodlake Unified": [
+      {
+        "name": "Woodlake Unified",
+        "type": "Unified School District",
+        "city": "Woodlake",
+        "cd": "5476794"
+      }
+    ],
+    "Exeter Unified": [
+      {
+        "name": "Exeter Unified",
+        "type": "Unified School District",
+        "city": "Exeter",
+        "cd": "5476836"
+      }
+    ],
+    "Belleview Elementary": [
+      {
+        "name": "Belleview Elementary",
+        "type": "Elementary School District",
+        "city": "Sonora",
+        "cd": "5572306"
+      }
+    ],
+    "Columbia Union": [
+      {
+        "name": "Columbia Union",
+        "type": "Elementary School District",
+        "city": "Columbia",
+        "cd": "5572348"
+      }
+    ],
+    "Curtis Creek Elementary": [
+      {
+        "name": "Curtis Creek Elementary",
+        "type": "Elementary School District",
+        "city": "Sonora",
+        "cd": "5572355"
+      }
+    ],
+    "Jamestown Elementary": [
+      {
+        "name": "Jamestown Elementary",
+        "type": "Elementary School District",
+        "city": "Jamestown",
+        "cd": "5572363"
+      }
+    ],
+    "Sonora Elementary": [
+      {
+        "name": "Sonora Elementary",
+        "type": "Elementary School District",
+        "city": "Sonora",
+        "cd": "5572371"
+      }
+    ],
+    "Sonora Union High": [
+      {
+        "name": "Sonora Union High",
+        "type": "High School District",
+        "city": "Sonora",
+        "cd": "5572389"
+      }
+    ],
+    "Soulsbyville Elementary": [
+      {
+        "name": "Soulsbyville Elementary",
+        "type": "Elementary School District",
+        "city": "Soulsbyville",
+        "cd": "5572397"
+      }
+    ],
+    "Summerville Elementary": [
+      {
+        "name": "Summerville Elementary",
+        "type": "Elementary School District",
+        "city": "Tuolumne",
+        "cd": "5572405"
+      }
+    ],
+    "Summerville Union High": [
+      {
+        "name": "Summerville Union High",
+        "type": "High School District",
+        "city": "Tuolumne",
+        "cd": "5572413"
+      }
+    ],
+    "Twain Harte": [
+      {
+        "name": "Twain Harte",
+        "type": "Elementary School District",
+        "city": "Twain Harte",
+        "cd": "5572421"
+      }
+    ],
+    "Big Oak Flat-Groveland Unified": [
+      {
+        "name": "Big Oak Flat-Groveland Unified",
+        "type": "Unified School District",
+        "city": "Groveland",
+        "cd": "5575184"
+      }
+    ],
+    "Briggs Elementary": [
+      {
+        "name": "Briggs Elementary",
+        "type": "Elementary School District",
+        "city": "Santa Paula",
+        "cd": "5672447"
+      }
+    ],
+    "Fillmore Unified": [
+      {
+        "name": "Fillmore Unified",
+        "type": "Unified School District",
+        "city": "Fillmore",
+        "cd": "5672454"
+      }
+    ],
+    "Hueneme Elementary": [
+      {
+        "name": "Hueneme Elementary",
+        "type": "Elementary School District",
+        "city": "Port Hueneme",
+        "cd": "5672462"
+      }
+    ],
+    "Mesa Union Elementary": [
+      {
+        "name": "Mesa Union Elementary",
+        "type": "Elementary School District",
+        "city": "Somis",
+        "cd": "5672470"
+      }
+    ],
+    "Mupu Elementary": [
+      {
+        "name": "Mupu Elementary",
+        "type": "Elementary School District",
+        "city": "Santa Paula",
+        "cd": "5672504"
+      }
+    ],
+    "Ojai Unified": [
+      {
+        "name": "Ojai Unified",
+        "type": "Unified School District",
+        "city": "Ojai",
+        "cd": "5672520"
+      }
+    ],
+    "Oxnard": [
+      {
+        "name": "Oxnard",
+        "type": "Elementary School District",
+        "city": "Oxnard",
+        "cd": "5672538"
+      }
+    ],
+    "Oxnard Union High": [
+      {
+        "name": "Oxnard Union High",
+        "type": "High School District",
+        "city": "Oxnard",
+        "cd": "5672546"
+      }
+    ],
+    "Pleasant Valley": [
+      {
+        "name": "Pleasant Valley",
+        "type": "Elementary School District",
+        "city": "Camarillo",
+        "cd": "5672553"
+      }
+    ],
+    "Rio Elementary": [
+      {
+        "name": "Rio Elementary",
+        "type": "Elementary School District",
+        "city": "Oxnard",
+        "cd": "5672561"
+      }
+    ],
+    "Santa Clara Elementary": [
+      {
+        "name": "Santa Clara Elementary",
+        "type": "Elementary School District",
+        "city": "Santa Paula",
+        "cd": "5672579"
+      }
+    ],
+    "Simi Valley Unified": [
+      {
+        "name": "Simi Valley Unified",
+        "type": "Unified School District",
+        "city": "Simi Valley",
+        "cd": "5672603"
+      }
+    ],
+    "Somis Union": [
+      {
+        "name": "Somis Union",
+        "type": "Elementary School District",
+        "city": "Somis",
+        "cd": "5672611"
+      }
+    ],
+    "Ventura Unified": [
+      {
+        "name": "Ventura Unified",
+        "type": "Unified School District",
+        "city": "Ventura",
+        "cd": "5672652"
+      }
+    ],
+    "Conejo Valley Unified": [
+      {
+        "name": "Conejo Valley Unified",
+        "type": "Unified School District",
+        "city": "Thousand Oaks",
+        "cd": "5673759"
+      }
+    ],
+    "Oak Park Unified": [
+      {
+        "name": "Oak Park Unified",
+        "type": "Unified School District",
+        "city": "Oak Park",
+        "cd": "5673874"
+      }
+    ],
+    "Moorpark Unified": [
+      {
+        "name": "Moorpark Unified",
+        "type": "Unified School District",
+        "city": "Moorpark",
+        "cd": "5673940"
+      }
+    ],
+    "Santa Paula Unified": [
+      {
+        "name": "Santa Paula Unified",
+        "type": "Unified School District",
+        "city": "Santa Paula",
+        "cd": "5676828"
+      }
+    ],
+    "Davis Joint Unified": [
+      {
+        "name": "Davis Joint Unified",
+        "type": "Unified School District",
+        "city": "Davis",
+        "cd": "5772678"
+      }
+    ],
+    "Esparto Unified": [
+      {
+        "name": "Esparto Unified",
+        "type": "Unified School District",
+        "city": "Esparto",
+        "cd": "5772686"
+      }
+    ],
+    "Winters Joint Unified": [
+      {
+        "name": "Winters Joint Unified",
+        "type": "Unified School District",
+        "city": "Winters",
+        "cd": "5772702"
+      }
+    ],
+    "Woodland Joint Unified": [
+      {
+        "name": "Woodland Joint Unified",
+        "type": "Unified School District",
+        "city": "Woodland",
+        "cd": "5772710"
+      }
+    ],
+    "Camptonville Elementary": [
+      {
+        "name": "Camptonville Elementary",
+        "type": "Elementary School District",
+        "city": "Camptonville",
+        "cd": "5872728"
+      }
+    ],
+    "Marysville Joint Unified": [
+      {
+        "name": "Marysville Joint Unified",
+        "type": "Unified School District",
+        "city": "Marysville",
+        "cd": "5872736"
+      }
+    ],
+    "Plumas Lake Elementary": [
+      {
+        "name": "Plumas Lake Elementary",
+        "type": "Elementary School District",
+        "city": "Plumas Lake",
+        "cd": "5872744"
+      }
+    ],
+    "Wheatland": [
+      {
+        "name": "Wheatland",
+        "type": "Elementary School District",
+        "city": "Wheatland",
+        "cd": "5872751"
+      }
+    ],
+    "Wheatland Union High": [
+      {
+        "name": "Wheatland Union High",
+        "type": "High School District",
+        "city": "Wheatland",
+        "cd": "5872769"
+      }
+    ]
+  }
+}

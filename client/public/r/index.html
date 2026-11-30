@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CIVICAI Resource</title>
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: #f8fafc;
+        color: #0f172a;
+        line-height: 1.6;
+        padding: 16px;
+      }
+      .wrap { max-width: 420px; margin: 0 auto; }
+      .hero {
+        background: linear-gradient(135deg, #5b21b6, #7c3aed);
+        color: white;
+        border-radius: 16px;
+        padding: 20px;
+        margin-bottom: 16px;
+      }
+      .hero small { opacity: 0.8; font-size: 12px; display: block; margin-bottom: 6px; }
+      .hero h1 { font-size: 22px; line-height: 1.3; }
+      .hero p { margin-top: 8px; opacity: 0.92; font-size: 14px; }
+      .card {
+        background: white;
+        border: 1px solid #e2e8f0;
+        border-radius: 16px;
+        padding: 16px;
+        margin-bottom: 16px;
+        box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+      }
+      .content { font-size: 15px; white-space: pre-line; }
+      .links h2 { font-size: 14px; font-weight: 700; margin-bottom: 10px; color: #334155; }
+      .link-btn {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+        color: #5b21b6;
+        background: #f5f3ff;
+        border: 1px solid #ddd6fe;
+        border-radius: 12px;
+        padding: 12px 14px;
+        margin-bottom: 8px;
+        font-weight: 600;
+        font-size: 14px;
+      }
+      .link-btn:hover { background: #ede9fe; }
+      .loading, .error {
+        text-align: center;
+        padding: 48px 16px;
+        color: #64748b;
+      }
+      .error h1 { color: #0f172a; font-size: 20px; margin-bottom: 8px; }
+      .footer {
+        text-align: center;
+        font-size: 12px;
+        color: #94a3b8;
+        padding: 8px 0 24px;
+      }
+      .spinner {
+        width: 32px; height: 32px;
+        border: 3px solid #ddd6fe;
+        border-top-color: #7c3aed;
+        border-radius: 50%;
+        animation: spin 0.8s linear infinite;
+        margin: 0 auto 12px;
+      }
+      @keyframes spin { to { transform: rotate(360deg); } }
+    </style>
+  </head>
+  <body>
+    <div class="wrap" id="app">
+      <div class="loading">
+        <div class="spinner"></div>
+        <p>Loading civic resource…</p>
+      </div>
+    </div>
+
+    <script type="module">
+      import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js";
+      import { getFirestore, doc, getDoc } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js";
+
+      const firebaseConfig = {
+        apiKey: "AIzaSyBP4Zq65uaxi8ihxlW_n5BeJI9taeRUGJg",
+        authDomain: "civicai-31f76.firebaseapp.com",
+        projectId: "civicai-31f76",
+        storageBucket: "civicai-31f76.firebasestorage.app",
+        messagingSenderId: "168481911265",
+        appId: "1:168481911265:web:be334f88488eefcb81a2a0",
+      };
+
+      const app = initializeApp(firebaseConfig);
+      const db = getFirestore(app);
+      const root = document.getElementById("app");
+      const slug = new URLSearchParams(window.location.search).get("id");
+
+      function escapeHtml(text) {
+        const div = document.createElement("div");
+        div.textContent = text;
+        return div.innerHTML;
+      }
+
+      function renderError(message) {
+        root.innerHTML = `
+          <div class="error">
+            <h1>Resource not found</h1>
+            <p>${escapeHtml(message)}</p>
+          </div>
+          <p class="footer">CIVICAI · Pro Youth and Families</p>
+        `;
+      }
+
+      function renderResource(data) {
+        const links = Array.isArray(data.links) ? data.links : [];
+        const linksHtml = links.length
+          ? `<div class="card links"><h2>Official links & resources</h2>${links
+              .map(
+                (l) =>
+                  `<a class="link-btn" href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer">↗ ${escapeHtml(l.label || l.url)}</a>`
+              )
+              .join("")}</div>`
+          : "";
+
+        root.innerHTML = `
+          <div class="hero">
+            <small>CIVICAI · Scanned Resource</small>
+            <h1>${escapeHtml(data.title || "Civic Resource")}</h1>
+            ${data.description ? `<p>${escapeHtml(data.description)}</p>` : ""}
+          </div>
+          <div class="card">
+            <div class="content">${escapeHtml(data.content || "")}</div>
+          </div>
+          ${linksHtml}
+          <p class="footer">CIVICAI · Pro Youth and Families</p>
+        `;
+        document.title = (data.title || "CIVICAI") + " · CIVICAI";
+      }
+
+      if (!slug) {
+        renderError("This QR code is missing a resource ID.");
+      } else {
+        getDoc(doc(db, "qrResources", slug))
+          .then((snap) => {
+            if (!snap.exists()) {
+              renderError("This resource may have been removed or the link is invalid.");
+              return;
+            }
+            renderResource(snap.data());
+          })
+          .catch(() => {
+            renderError("Could not load this resource. Check your internet connection.");
+          });
+      }
+    </script>
+  </body>
+</html>

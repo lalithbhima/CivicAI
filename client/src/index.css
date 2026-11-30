@@ -1,0 +1,225 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(240, 10%, 3.9%);
+  --muted: hsl(240, 4.8%, 95.9%);
+  --muted-foreground: hsl(240, 3.8%, 46.1%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(240, 10%, 3.9%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(240, 10%, 3.9%);
+  --border: hsl(240, 5.9%, 90%);
+  --input: hsl(240, 5.9%, 90%);
+  --primary: hsl(262, 83%, 58%);
+  --primary-foreground: hsl(210, 40%, 98%);
+  --secondary: hsl(188, 95%, 43%);
+  --secondary-foreground: hsl(240, 5.9%, 10%);
+  --accent: hsl(42, 96%, 50%);
+  --accent-foreground: hsl(240, 5.9%, 10%);
+  --success: hsl(142, 76%, 36%);
+  --success-foreground: hsl(355, 7%, 97%);
+  --warning: hsl(0, 84%, 60%);
+  --warning-foreground: hsl(210, 40%, 98%);
+  --destructive: hsl(0, 84.2%, 60.2%);
+  --destructive-foreground: hsl(210, 40%, 98%);
+  --ring: hsl(240, 10%, 3.9%);
+  --radius: 1rem;
+  
+  /* CIVICAI specific colors */
+  --civic-blue: hsl(220, 91%, 52%);
+  --civic-green: hsl(142, 76%, 36%);
+  --civic-purple: hsl(262, 83%, 58%);
+  --civic-orange: hsl(25, 95%, 53%);
+  --civic-yellow: hsl(42, 96%, 50%);
+  --civic-pink: hsl(328, 86%, 70%);
+}
+
+.dark {
+  --background: hsl(240, 10%, 3.9%);
+  --foreground: hsl(0, 0%, 98%);
+  --muted: hsl(240, 3.7%, 15.9%);
+  --muted-foreground: hsl(240, 5%, 64.9%);
+  --popover: hsl(240, 10%, 3.9%);
+  --popover-foreground: hsl(0, 0%, 98%);
+  --card: hsl(240, 10%, 3.9%);
+  --card-foreground: hsl(0, 0%, 98%);
+  --border: hsl(240, 3.7%, 15.9%);
+  --input: hsl(240, 3.7%, 15.9%);
+  --primary: hsl(262, 83%, 58%);
+  --primary-foreground: hsl(210, 40%, 98%);
+  --secondary: hsl(240, 3.7%, 15.9%);
+  --secondary-foreground: hsl(0, 0%, 98%);
+  --accent: hsl(240, 3.7%, 15.9%);
+  --accent-foreground: hsl(0, 0%, 98%);
+  --destructive: hsl(0, 62.8%, 30.6%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --ring: hsl(240, 4.9%, 83.9%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+}
+
+@layer components {
+  /* Responsive app frame: phone-native on small screens, full-width on desktop */
+  .civicai-shell {
+    @apply w-full min-h-screen bg-background relative;
+  }
+
+  .civicai-shell-main {
+    @apply w-full mx-auto px-0 sm:px-0 md:px-6 lg:px-10 xl:px-14;
+    max-width: 80rem; /* ~1280px — keeps ultra-wide readable */
+  }
+
+  @media (min-width: 768px) {
+    .civicai-shell {
+      background:
+        radial-gradient(1200px 600px at 10% -10%, hsl(262 83% 58% / 0.08), transparent 55%),
+        radial-gradient(900px 500px at 90% 0%, hsl(188 95% 43% / 0.08), transparent 50%),
+        var(--background);
+    }
+
+    .civicai-shell > .civicai-shell-main {
+      @apply min-h-screen bg-background shadow-xl border-x border-border;
+    }
+  }
+
+  .civicai-overlay {
+    @apply fixed inset-0 z-50 flex flex-col w-full min-h-screen mx-auto
+      bg-gradient-to-br from-white via-blue-50 to-purple-50
+      md:max-w-3xl lg:max-w-4xl md:my-4 md:rounded-3xl md:shadow-2xl md:border md:border-border;
+    min-height: 100vh;
+  }
+
+  @media (min-width: 768px) {
+    .civicai-overlay {
+      min-height: calc(100vh - 2rem);
+    }
+  }
+
+  .civicai-auth-shell {
+    @apply w-full min-h-screen civic-gradient-primary flex flex-col items-center justify-center p-6 text-white relative overflow-hidden;
+  }
+
+  .civicai-auth-shell > .civicai-auth-panel {
+    @apply w-full max-w-md md:max-w-lg;
+  }
+
+  .civic-card {
+    @apply bg-white dark:bg-card rounded-3xl p-6 shadow-lg border border-gray-100 dark:border-border transition-all duration-300;
+  }
+  
+  .civic-card:hover {
+    @apply transform -translate-y-1 shadow-xl;
+  }
+  
+  .civic-button {
+    @apply px-6 py-3 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105;
+  }
+  
+  .civic-button-primary {
+    @apply bg-primary text-primary-foreground hover:opacity-90;
+  }
+  
+  .civic-button-secondary {
+    @apply bg-secondary text-secondary-foreground hover:bg-secondary/90;
+  }
+  
+  .civic-gradient-primary {
+    @apply bg-gradient-to-r from-primary to-secondary;
+  }
+  
+  .civic-gradient-warm {
+    @apply bg-gradient-to-r from-orange-500 to-pink-500;
+  }
+  
+  .civic-gradient-cool {
+    @apply bg-gradient-to-r from-blue-500 to-purple-500;
+  }
+}
+
+/* Accessibility Suite — toggled via documentElement classes */
+html.a11y-dyslexia body,
+html.a11y-dyslexia {
+  font-family: "Comic Neue", "OpenDyslexic", "Verdana", "Arial", sans-serif !important;
+  letter-spacing: 0.04em;
+  word-spacing: 0.08em;
+  line-height: 1.65;
+}
+
+html.a11y-simplified body {
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+html.a11y-simplified .text-xs,
+html.a11y-simplified .text-\[11px\],
+html.a11y-simplified .text-\[10px\] {
+  font-size: 0.85rem !important;
+  line-height: 1.55 !important;
+}
+
+html.a11y-high-contrast {
+  filter: contrast(1.15);
+}
+
+html.a11y-high-contrast body {
+  background: #000 !important;
+  color: #fff !important;
+}
+
+html.a11y-high-contrast .civic-card,
+html.a11y-high-contrast .bg-white,
+html.a11y-high-contrast .bg-background {
+  background: #111 !important;
+  color: #fff !important;
+  border-color: #fff !important;
+}
+
+html.a11y-captions [data-voice-caption] {
+  display: block !important;
+}
+
+@layer utilities {
+  .animate-bounce-gentle {
+    animation: bounce-gentle 2s infinite;
+  }
+  
+  .animate-pulse-slow {
+    animation: pulse 3s infinite;
+  }
+  
+  .animate-wiggle {
+    animation: wiggle 1s ease-in-out infinite;
+  }
+}
+
+@keyframes bounce-gentle {
+  0%, 100% {
+    transform: translateY(-5%);
+    animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+  }
+  50% {
+    transform: translateY(0);
+    animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+  }
+}
+
+@keyframes wiggle {
+  0%, 7% { transform: rotateZ(0); }
+  15% { transform: rotateZ(-15deg); }
+  20% { transform: rotateZ(10deg); }
+  25% { transform: rotateZ(-10deg); }
+  30% { transform: rotateZ(6deg); }
+  35% { transform: rotateZ(-4deg); }
+  40%, 100% { transform: rotateZ(0); }
+}

@@ -1,0 +1,57 @@
+MODULE|resume-writing|Resume Writing & Professional Presentation|Career Readiness|3
+LESSON|resume-writing|resume-ranking|Rank Resume Formats|ranking
+LESSON|resume-writing|ai-resume-screening|AI & Resume Keywords|reflection
+LESSON|resume-writing|resume-mad-libs|Build Your Resume for ONE Role|builder
+MODULE|time-management|Time Management & Planning|Life Skills|3
+LESSON|time-management|schedule-builder|Sample Schedule + Vlog Challenge|schedule
+LESSON|time-management|time-strategies|Time Management Strategies|info
+LESSON|time-management|burnout-pivot|Burnout & The Art of Pivoting|reflection
+MODULE|government-levels|Types of Government|Civics Foundations|2
+LESSON|government-levels|gov-quiz|Government Action Quiz|quiz
+LESSON|government-levels|who-to-contact|Who Do I Contact?|open-ended
+MODULE|community-research|Community Research|Research Skills|2
+LESSON|community-research|source-ranking|Rank Information Sources — Rancho Cordova|ranking
+LESSON|community-research|research-reflection|Research Strategy Reflection|reflection
+MODULE|legislative-literacy|Legislative Literacy|Policy Skills|2
+LESSON|legislative-literacy|jargon-matching|Political Jargon Matching|matching
+LESSON|legislative-literacy|read-a-bill|Decode a Policy Document|open-ended
+MODULE|professional-outreach|Professional Outreach & Email|Career Readiness|2
+LESSON|professional-outreach|email-ranking|Rank Email Formats|ranking
+LESSON|professional-outreach|email-builder|Draft a Professional Email|builder
+MODULE|civic-engagement|Civic Engagement & Action|Civics Foundations|3
+LESSON|civic-engagement|civic-action-types|Types of Civic Action|info
+LESSON|civic-engagement|civic-obligations|Civic Obligations|info
+LESSON|civic-engagement|civic-reflection|Your Civic Engagement|reflection
+MODULE|voting-civic-power|Voting & Political Impact|Civics Foundations|2
+LESSON|voting-civic-power|voting-importance|Why Voting Matters at Every Level|info
+LESSON|voting-civic-power|impact-without-vote|Impact Politics Before You Can Vote|open-ended
+MODULE|education-governance|Education Governance & Accountability Plans|Education Policy|3
+LESSON|education-governance|edu-structure|Education Organizational Structure|info
+LESSON|education-governance|lcap-explained|Local Accountability & Planning|info
+LESSON|education-governance|edu-reflection|Who Makes Decisions About YOUR School?|open-ended
+MODULE|policy-vs-program|Policy vs. Program|Policy Skills|2
+LESSON|policy-vs-program|policy-program-info|Understanding Policy vs. Program|info
+LESSON|policy-vs-program|policy-program-reflection|Policies That Impact YOUR Life|reflection
+MODULE|policy-project|Policy Project Development|Policy Skills|3
+LESSON|policy-project|smart-goals|SMART Goal Planning|builder
+LESSON|policy-project|need-goal-plan|Need, Goal, Plan & Call to Action|builder
+LESSON|policy-project|allies-sustainability|Allies & Sustainability|builder
+MODULE|public-comment|Public Comment & Advocacy|Advocacy|2
+LESSON|public-comment|public-comment-guide|How to Develop a Public Comment|info
+LESSON|public-comment|public-comment-builder|Write Your Public Comment|builder
+MODULE|interview-leaders|Interviewing Local Leaders|Professional Skills|2
+LESSON|interview-leaders|interview-guide|How to Interview Local Leaders|info
+LESSON|interview-leaders|interview-worksheet|Plan Your Interview|builder
+MODULE|wellness|Wellness & Stress Management|Life Skills|2
+LESSON|wellness|wellness-wheel|8 Dimensions of Wellness|info
+LESSON|wellness|stress-management|Stress Management Menu|builder
+MODULE|civic-seal|State Civic Engagement Recognition|Achievement|2
+LESSON|civic-seal|seal-steps|Steps to Earn Civic Recognition|info
+LESSON|civic-seal|seal-project-plan|Plan Your Civic Engagement Project|builder
+MODULE|elevator-pitch|Elevator Pitch & Networking|Professional Skills|3
+LESSON|elevator-pitch|pitch-guide|4 Steps to Your Elevator Pitch|info
+LESSON|elevator-pitch|pitch-builder|Write Your Elevator Pitch|builder
+LESSON|elevator-pitch|communication-skills|Effective Communication|info
+MODULE|conflict-resolution|Conflict Resolution|Life Skills|2
+LESSON|conflict-resolution|conflict-tips|Conflict Resolution Strategies|info
+LESSON|conflict-resolution|conflict-scenario|Practice a Conflict Scenario|open-ended

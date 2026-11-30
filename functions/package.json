@@ -1,0 +1,14 @@
+{
+  "name": "civicai-functions",
+  "private": true,
+  "main": "index.js",
+  "engines": {
+    "node": "20"
+  },
+  "dependencies": {
+    "edge-tts-universal": "^1.4.0",
+    "firebase-admin": "^13.0.2",
+    "firebase-functions": "^6.3.2",
+    "nodemailer": "^6.10.1"
+  }
+}
